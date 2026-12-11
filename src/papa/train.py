@@ -142,4 +142,4 @@ if __name__ == "__main__":
         sys.exit(f"Uso: python -m papa.train <{'|'.join(EXPERIMENTS)}>")
     run_experiment(sys.argv[1], data.load_splits())
     pd.set_option("display.width", 200)
-    print(experiments.results_table(include_quick=config.QUICK).to_string())
+    print(experiments.results_table(quick=config.QUICK).to_string())

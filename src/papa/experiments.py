@@ -32,42 +32,47 @@ def log_result(row: dict) -> None:
         raise KeyError(f"Columnas desconocidas: {sorted(unknown)}")
     row = {"timestamp": datetime.now().isoformat(timespec="seconds"), "quick": config.QUICK, **row}
 
-    path = config.EXPERIMENTS_DIR / f"{row['exp_id']}.csv"
+    # Las corridas rápidas van a <exp>_quick.csv (ignorado por git): nunca se
+    # mezclan con los resultados reales.
+    suffix = "_quick" if row["quick"] else ""
+    path = config.EXPERIMENTS_DIR / f"{row['exp_id']}{suffix}.csv"
     path.parent.mkdir(parents=True, exist_ok=True)
     pd.DataFrame([row]).reindex(columns=COLUMNS).to_csv(
         path, mode="a", header=not path.exists(), index=False)
 
 
-def load_results(include_quick: bool = False) -> pd.DataFrame:
-    """Todas las filas registradas. Si un (experimento, semilla, partición) se
-    corrió varias veces, vale la última corrida."""
-    files = sorted(config.EXPERIMENTS_DIR.glob("*.csv"))
+def load_results(quick: bool = False) -> pd.DataFrame:
+    """Filas de las corridas reales (o solo de las rápidas, con `quick=True`).
+
+    Si un (experimento, semilla, partición) se corrió varias veces, vale la
+    última corrida.
+    """
+    files = [f for f in sorted(config.EXPERIMENTS_DIR.glob("*.csv"))
+             if f.stem.endswith("_quick") == quick]
     if not files:
         return pd.DataFrame(columns=COLUMNS)
     df = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
-    if not include_quick:
-        df = df[~df["quick"].astype(bool)]
     # Orden estable: con timestamps iguales (mismo segundo) gana la fila escrita después.
     df = df.sort_values("timestamp", kind="stable")
     return df.drop_duplicates(_KEY, keep="last").reset_index(drop=True)
 
 
-def summary(include_quick: bool = False) -> pd.DataFrame:
+def summary(quick: bool = False) -> pd.DataFrame:
     """Media, desviación estándar y número de semillas por experimento y partición."""
-    df = load_results(include_quick)
+    df = load_results(quick)
     out = df.groupby(["exp_id", "split"])[METRICS].agg(["mean", "std"])
     out[("n_seeds", "")] = df.groupby(["exp_id", "split"])["seed"].nunique()
     return out
 
 
-def results_table(include_quick: bool = False) -> pd.DataFrame:
+def results_table(quick: bool = False) -> pd.DataFrame:
     """Tabla principal del informe: laboratorio frente a campo, por experimento.
 
     La caída se calcula por semilla (test − campo, en macro-F1 de 2 clases) y
     luego se promedia, para que su desviación refleje la variación real entre
-    semillas. `include_quick=True` sirve para revisar corridas de prueba.
+    semillas. `quick=True` muestra solo las corridas de prueba.
     """
-    df = load_results(include_quick)
+    df = load_results(quick)
     wide = df.pivot_table(index=["exp_id", "seed"], columns="split", values=["macro_f1", "macro_f1_2c", "pct_pred_healthy"])
     per_seed = pd.DataFrame({
         "F1 macro (prueba, 3 clases)": wide[("macro_f1", "test")],

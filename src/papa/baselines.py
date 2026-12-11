@@ -116,4 +116,4 @@ def run_baselines(splits: pd.DataFrame, seeds: list[int]) -> None:
 if __name__ == "__main__":
     run_baselines(data.load_splits(), config.ACTIVE_SEEDS)
     pd.set_option("display.width", 200)
-    print(experiments.results_table(include_quick=config.QUICK))
+    print(experiments.results_table(quick=config.QUICK))

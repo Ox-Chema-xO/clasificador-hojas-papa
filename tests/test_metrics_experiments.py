@@ -75,3 +75,11 @@ def test_la_ultima_corrida_reemplaza_a_la_anterior(tmp_experiments):
 def test_rechaza_columnas_desconocidas(tmp_experiments):
     with pytest.raises(KeyError):
         experiments.log_result({"exp_id": "E9", "macro_f": 0.5})
+
+
+def test_corridas_rapidas_van_aparte(tmp_experiments):
+    _log("E9", 0, "test", 0.9, 0.9)
+    _log("E9", 0, "test", 0.1, 0.1, quick=True)
+    assert (tmp_experiments / "E9_quick.csv").exists()
+    assert experiments.load_results()["macro_f1"].tolist() == [0.9]
+    assert experiments.load_results(quick=True)["macro_f1"].tolist() == [0.1]

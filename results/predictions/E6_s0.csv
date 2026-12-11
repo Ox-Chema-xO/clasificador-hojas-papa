@@ -1,0 +1,849 @@
+path,split,y_true,y_pred,prob_early_blight,prob_late_blight,prob_healthy
+plantvillage/raw/color/Potato___Early_blight/0267d4ca-522e-4ca0-b1a2-ce925e5b54a2___RS_Early.B 7020.JPG,val,0,0,0.8875607,0.112437926,1.3912897e-06
+plantvillage/raw/color/Potato___Early_blight/089fb289-4bea-48b6-a29a-3a1d268d9dd3___RS_Early.B 8081.JPG,val,0,0,0.9999387,6.130553e-05,3.5200856e-08
+plantvillage/raw/color/Potato___Early_blight/0bbb8bce-2020-416b-8bd6-c160c2db9921___RS_Early.B 8386.JPG,val,0,0,0.998911,0.0009859983,0.00010295253
+plantvillage/raw/color/Potato___Early_blight/0c5b14d9-8b1c-4c39-bb23-1835b5760caa___RS_Early.B 7937.JPG,val,0,0,0.99700755,0.0029897105,2.6822154e-06
+plantvillage/raw/color/Potato___Early_blight/0caf6a39-3f5f-4201-a4d7-3ea35fdf1303___RS_Early.B 6762.JPG,val,0,0,0.9997296,0.00026565802,4.7704884e-06
+plantvillage/raw/color/Potato___Early_blight/0e6b9e09-2bcd-41e0-b001-b80a33a8a78b___RS_Early.B 8694.JPG,val,0,0,0.9185938,0.08140623,7.738935e-09
+plantvillage/raw/color/Potato___Early_blight/0faca7fe-7254-4dfa-8388-bbc776338c9c___RS_Early.B 7929.JPG,val,0,0,0.99999475,5.2645555e-06,4.787041e-08
+plantvillage/raw/color/Potato___Early_blight/10a3920b-dd04-406d-8bbd-f92f221e4dee___RS_Early.B 7035.JPG,val,0,0,0.99837446,0.001600435,2.5166397e-05
+plantvillage/raw/color/Potato___Early_blight/10c438df-8ed7-4de7-94df-83298ebcf373___RS_Early.B 7001.JPG,val,0,0,0.9999231,7.63364e-05,6.3863314e-07
+plantvillage/raw/color/Potato___Early_blight/13cfb9dc-8951-44c0-8c16-e96fd6ccc659___RS_Early.B 7070.JPG,val,0,0,0.99968815,0.0003070491,4.7471317e-06
+plantvillage/raw/color/Potato___Early_blight/15ab8118-01fb-4e9c-83a9-94ab224d6854___RS_Early.B 7962.JPG,val,0,0,0.9999945,5.4766933e-06,6.914139e-09
+plantvillage/raw/color/Potato___Early_blight/16133ed7-f960-44a5-bd03-8e665e777363___RS_Early.B 7504.JPG,val,0,0,0.99652463,0.003465239,1.007447e-05
+plantvillage/raw/color/Potato___Early_blight/1a38f06b-da2a-4c57-bef1-a73254896403___RS_Early.B 9178.JPG,val,0,0,0.9883161,0.010145883,0.0015380188
+plantvillage/raw/color/Potato___Early_blight/1a77c047-7ed8-4f02-bfaf-a19e7a67c3dd___RS_Early.B 7076.JPG,val,0,0,0.99987924,0.00011655219,4.1576927e-06
+plantvillage/raw/color/Potato___Early_blight/1b4304a9-88c2-4c09-bfea-830fa162a35a___RS_Early.B 7188.JPG,val,0,0,0.9933442,0.006607069,4.8769514e-05
+plantvillage/raw/color/Potato___Early_blight/1cb05d87-027d-4bf0-b5c4-4c1a57896ac6___RS_Early.B 7936.JPG,val,0,0,0.99840134,0.001592828,5.826314e-06
+plantvillage/raw/color/Potato___Early_blight/1d2ec63e-acfb-4a80-ba21-853a724fff4a___RS_Early.B 8083.JPG,val,0,0,0.9983199,0.0016799712,8.141823e-08
+plantvillage/raw/color/Potato___Early_blight/1daae61a-7014-4efe-b855-018999a5be9b___RS_Early.B 6852.JPG,val,0,0,0.9934995,0.006243982,0.00025654287
+plantvillage/raw/color/Potato___Early_blight/1e671694-5713-4568-b8ad-06f15688d25e___RS_Early.B 7659.JPG,val,0,0,0.9999666,3.339316e-05,1.7838982e-08
+plantvillage/raw/color/Potato___Early_blight/1f56ef5b-9a3b-4731-bf82-b08aeb84fcb5___RS_Early.B 9032.JPG,val,0,0,0.99997914,2.0815518e-05,1.9122424e-09
+plantvillage/raw/color/Potato___Early_blight/1f830d02-1fc6-41d6-99c6-851e0d2af4ad___RS_Early.B 9182.JPG,val,0,0,0.9912286,0.0075195865,0.0012518156
+plantvillage/raw/color/Potato___Early_blight/21d50c27-900e-4644-ab01-0cc96214d2f6___RS_Early.B 7153.JPG,val,0,0,0.99896157,0.0010141385,2.4346335e-05
+plantvillage/raw/color/Potato___Early_blight/25703c4f-ec40-4099-b249-a4fd07b07752___RS_Early.B 7040.JPG,val,0,0,0.9989373,0.0010532296,9.399547e-06
+plantvillage/raw/color/Potato___Early_blight/2b6f9564-80a2-4db7-a5e6-72be5ef33a71___RS_Early.B 8009.JPG,val,0,0,0.9894415,0.010556796,1.6043839e-06
+plantvillage/raw/color/Potato___Early_blight/2cafa90e-af46-4d0a-9137-9780d816b96a___RS_Early.B 7731.JPG,val,0,0,0.99556184,0.004431006,7.074224e-06
+plantvillage/raw/color/Potato___Early_blight/2e88d4ed-b11b-4123-9e4b-f3c02a65ad39___RS_Early.B 9180.JPG,val,0,0,0.996727,0.0030572484,0.000215717
+plantvillage/raw/color/Potato___Early_blight/2ec0f91e-b8a4-4aeb-9e08-8bd32b492487___RS_Early.B 7502.JPG,val,0,0,0.9999151,8.4567364e-05,4.0096336e-07
+plantvillage/raw/color/Potato___Early_blight/31290247-3f4f-445d-8bad-20d7dccbf979___RS_Early.B 7019.JPG,val,0,0,0.886444,0.113555826,1.8164629e-07
+plantvillage/raw/color/Potato___Early_blight/31d0ecc8-045d-4a4a-ac33-431556c83e4c___RS_Early.B 8692.JPG,val,0,1,0.43195558,0.568034,1.0411502e-05
+plantvillage/raw/color/Potato___Early_blight/336e5156-8947-46a7-a6fb-e993255d9091___RS_Early.B 8085.JPG,val,0,0,0.9998505,0.0001495113,4.039038e-08
+plantvillage/raw/color/Potato___Early_blight/34b0f33c-be8b-4338-9334-5418a5f84f28___RS_Early.B 7532.JPG,val,0,0,0.9998946,0.00010535691,4.556334e-09
+plantvillage/raw/color/Potato___Early_blight/3a97c74a-3d6e-4cd9-86e0-10a8e716e7b5___RS_Early.B 8422.JPG,val,0,0,0.84399676,0.15597923,2.407543e-05
+plantvillage/raw/color/Potato___Early_blight/3d3c01e1-8cde-4c0f-9468-67dd287a2dc0___RS_Early.B 7761.JPG,val,0,0,0.99588144,0.004118622,2.9248404e-09
+plantvillage/raw/color/Potato___Early_blight/40d1ccba-b047-4f89-b469-af79bc233524___RS_Early.B 7006.JPG,val,0,0,0.97152495,0.028381474,9.355296e-05
+plantvillage/raw/color/Potato___Early_blight/419611a4-5597-43d6-ae92-c3c09bc549d7___RS_Early.B 7182.JPG,val,0,0,0.99746954,0.002344164,0.00018634097
+plantvillage/raw/color/Potato___Early_blight/41eccd84-6a67-4b04-ae69-59c1bcf17728___RS_Early.B 7964.JPG,val,0,0,0.9999949,5.058723e-06,1.5424887e-07
+plantvillage/raw/color/Potato___Early_blight/425e5f26-56b0-404d-b537-dc3353ecee09___RS_Early.B 7058.JPG,val,0,0,0.9920494,0.007898016,5.258579e-05
+plantvillage/raw/color/Potato___Early_blight/434ccb1f-7a21-47f4-96b5-3e87bf5fe2a2___RS_Early.B 6760.JPG,val,0,0,0.9954817,0.004505344,1.2906351e-05
+plantvillage/raw/color/Potato___Early_blight/46dc77f0-be88-4887-b1f7-82adff9aaa39___RS_Early.B 7750.JPG,val,0,0,0.99999595,4.055e-06,2.0283942e-08
+plantvillage/raw/color/Potato___Early_blight/4a35b485-4f57-471a-a2cc-d5d7ebd41c40___RS_Early.B 7651.JPG,val,0,0,0.9991935,0.0008047729,1.7978346e-06
+plantvillage/raw/color/Potato___Early_blight/4ab9d59b-57ee-4e22-a6bb-d8152710fd28___RS_Early.B 6857.JPG,val,0,0,0.9821098,0.005117387,0.012772805
+plantvillage/raw/color/Potato___Early_blight/4c7622da-663c-48df-8005-355fff221fe1___RS_Early.B 8432.JPG,val,0,0,0.97609395,0.023855032,5.1006664e-05
+plantvillage/raw/color/Potato___Early_blight/4da46a9d-7709-4528-acc3-a7be6ace3714___RS_Early.B 7187.JPG,val,0,0,0.99972767,0.00022706015,4.527508e-05
+plantvillage/raw/color/Potato___Early_blight/4e478f6a-b8cf-425f-85e8-d80d6aaab8e1___RS_Early.B 9026.JPG,val,0,0,0.999995,4.0175732e-06,1.0020655e-06
+plantvillage/raw/color/Potato___Early_blight/4f20f0e5-b870-414c-99a0-136575a61ce5___RS_Early.B 6724.JPG,val,0,0,0.9961901,0.0037662853,4.35943e-05
+plantvillage/raw/color/Potato___Early_blight/54260e42-8e3f-44c2-b252-c784391ce639___RS_Early.B 7508.JPG,val,0,0,0.9999877,1.173302e-05,6.2820084e-07
+plantvillage/raw/color/Potato___Early_blight/56a6692b-15ba-4097-aba1-ba428b6fefcd___RS_Early.B 7899.JPG,val,0,0,0.99929285,0.00070158794,5.493532e-06
+plantvillage/raw/color/Potato___Early_blight/5720f8b8-4fd7-451f-af18-a48730691c2d___RS_Early.B 7155.JPG,val,0,0,0.97849214,0.021504398,3.5172086e-06
+plantvillage/raw/color/Potato___Early_blight/58a381f9-5315-4865-9b35-43df8fd9bf42___RS_Early.B 9027.JPG,val,0,0,0.99991,8.970711e-05,2.9641706e-07
+plantvillage/raw/color/Potato___Early_blight/59676e33-8884-4359-83d9-e07df07f31a1___RS_Early.B 7041.JPG,val,0,0,0.9969975,0.0030024636,6.624712e-08
+plantvillage/raw/color/Potato___Early_blight/5a7ca2a3-5bfc-47b7-9657-85a6c95a0956___RS_Early.B 7061.JPG,val,0,0,0.999681,0.0003058688,1.3088296e-05
+plantvillage/raw/color/Potato___Early_blight/60418916-8278-448a-af45-21ee8ef60a95___RS_Early.B 7957.JPG,val,0,0,0.9999838,1.6102282e-05,1.0988018e-07
+plantvillage/raw/color/Potato___Early_blight/61d53ca2-a8e2-4e5d-b8cd-3f9608b74fc1___RS_Early.B 6746.JPG,val,0,0,0.9080212,0.06495511,0.027023725
+plantvillage/raw/color/Potato___Early_blight/67468907-b28a-4740-a9f4-ce69b93878c9___RS_Early.B 7142.JPG,val,0,0,0.9897962,0.0100767445,0.00012704701
+plantvillage/raw/color/Potato___Early_blight/68a9df4a-f803-4cf1-bfce-1a637a2befcc___RS_Early.B 7654.JPG,val,0,0,0.99996734,2.6207887e-05,6.4059905e-06
+plantvillage/raw/color/Potato___Early_blight/6a903f3e-0c90-4b97-aad7-bdb1d07cb11e___RS_Early.B 6765.JPG,val,0,0,0.99251735,0.0071176635,0.00036496724
+plantvillage/raw/color/Potato___Early_blight/6ad3d424-3e81-4b18-a029-4a20884c4ada___RS_Early.B 8380.JPG,val,0,0,0.99823004,0.001551096,0.00021879206
+plantvillage/raw/color/Potato___Early_blight/6b8024be-e45f-459f-9817-8d6fb0dda89a___RS_Early.B 6904.JPG,val,0,0,0.99981004,0.00016487317,2.5163074e-05
+plantvillage/raw/color/Potato___Early_blight/6bca5c10-8985-404c-96c3-3f77c2a77d10___RS_Early.B 7527.JPG,val,0,1,0.24303469,0.75696534,2.2127153e-08
+plantvillage/raw/color/Potato___Early_blight/6fc04d72-747b-4a96-912a-db0bd967ece0___RS_Early.B 8002.JPG,val,0,0,0.993979,0.0060210186,1.4040572e-08
+plantvillage/raw/color/Potato___Early_blight/70a2aa43-f50f-448b-bd98-9315f27cf456___RS_Early.B 7927.JPG,val,0,0,0.9999149,8.488384e-05,2.899101e-07
+plantvillage/raw/color/Potato___Early_blight/72013507-bfce-4b7a-b56e-f66a94cb4558___RS_Early.B 7930.JPG,val,0,0,0.9999994,6.436346e-07,1.5336486e-08
+plantvillage/raw/color/Potato___Early_blight/7456db33-766c-4a68-b924-ddf69d579981___RS_Early.B 6723.JPG,val,0,0,0.9666512,0.033090204,0.00025859996
+plantvillage/raw/color/Potato___Early_blight/779e2b0a-0922-41bc-9393-da3750494671___RS_Early.B 8382.JPG,val,0,0,0.99811745,0.0018224418,6.013361e-05
+plantvillage/raw/color/Potato___Early_blight/77c86eac-945e-4942-8eab-1269373d645a___RS_Early.B 7755.JPG,val,0,0,0.98966974,0.010329361,9.892675e-07
+plantvillage/raw/color/Potato___Early_blight/7a84da2c-6c10-483f-9994-69aeedc21a57___RS_Early.B 7534.JPG,val,0,0,0.9997428,0.0002572055,4.631047e-09
+plantvillage/raw/color/Potato___Early_blight/7ace85c1-a488-4df2-8162-b73c17032099___RS_Early.B 7541.JPG,val,0,0,0.9996728,0.0003243381,2.8008267e-06
+plantvillage/raw/color/Potato___Early_blight/82611670-959a-401b-8ed0-4b4fdad5679e___RS_Early.B 8003.JPG,val,0,0,0.99774015,0.0022575778,2.3057914e-06
+plantvillage/raw/color/Potato___Early_blight/835e6cde-b1e2-48e6-b616-e0a4ca05b127___RS_Early.B 7143.JPG,val,0,0,0.9964819,0.0029531808,0.000564893
+plantvillage/raw/color/Potato___Early_blight/8435fd63-0136-44f9-8dd4-6ca27bcddd97___RS_Early.B 7017.JPG,val,0,0,0.99893945,0.0010597124,7.996881e-07
+plantvillage/raw/color/Potato___Early_blight/848336c4-eaad-47e7-8458-5e80d5520d05___RS_Early.B 7729.JPG,val,0,0,0.9935601,0.006436185,3.652359e-06
+plantvillage/raw/color/Potato___Early_blight/8493b49f-1b73-4d5c-b6f9-ae9a41091643___RS_Early.B 6720.JPG,val,0,0,0.99653804,0.0032239016,0.00023812275
+plantvillage/raw/color/Potato___Early_blight/85626b40-beca-4bc0-90ed-fc6090c6b18e___RS_Early.B 8598.JPG,val,0,0,0.9957261,0.004253717,2.019505e-05
+plantvillage/raw/color/Potato___Early_blight/86a65e8c-c7cf-45f7-8619-422eb6f1a40d___RS_Early.B 7745.JPG,val,0,0,0.99997807,2.151555e-05,4.3555758e-07
+plantvillage/raw/color/Potato___Early_blight/87c0254c-c987-4c54-adda-45c5e7346170___RS_Early.B 8848.JPG,val,0,0,0.99965024,0.00033440383,1.538488e-05
+plantvillage/raw/color/Potato___Early_blight/8994b76b-6e1e-42d3-b07c-99abca3fa35b___RS_Early.B 7762.JPG,val,0,0,0.9906759,0.009324045,3.9873626e-08
+plantvillage/raw/color/Potato___Early_blight/89d4dba2-3d9c-46fe-bac3-6be833b01351___RS_Early.B 6749.JPG,val,0,0,0.90789807,0.05171296,0.04038895
+plantvillage/raw/color/Potato___Early_blight/8d015dcf-e4da-41b7-9d81-8d160000accf___RS_Early.B 7264.JPG,val,0,0,0.99994385,5.6018627e-05,8.70045e-08
+plantvillage/raw/color/Potato___Early_blight/8df7a062-73d6-468e-8354-baa641dd69b3___RS_Early.B 7072.JPG,val,0,0,0.98432434,0.015671795,3.8523517e-06
+plantvillage/raw/color/Potato___Early_blight/8f0e2872-e5c6-43b2-97f9-269da00cd400___RS_Early.B 8089.JPG,val,0,0,0.99982905,0.0001709052,3.930208e-09
+plantvillage/raw/color/Potato___Early_blight/8f9aef15-0a7e-4b1f-883f-30b8cbc72fe4___RS_Early.B 7898.JPG,val,0,0,0.99998534,1.4292353e-05,3.2999952e-07
+plantvillage/raw/color/Potato___Early_blight/906218cf-65e8-4713-841f-01707a9dd20c___RS_Early.B 7270.JPG,val,0,0,0.99998593,1.4109102e-05,1.2710028e-08
+plantvillage/raw/color/Potato___Early_blight/907f26c5-5996-41b3-877b-7de6122699a9___RS_Early.B 7758.JPG,val,0,0,0.99974686,0.0002529493,1.9894104e-07
+plantvillage/raw/color/Potato___Early_blight/9125d133-5b86-4363-8fbe-79c813ac8795___RS_Early.B 6748.JPG,val,0,2,0.017281195,0.10200166,0.88071716
+plantvillage/raw/color/Potato___Early_blight/91721448-8786-49f6-a66d-d410fe714676___RS_Early.B 7725.JPG,val,0,0,0.9932987,0.006691358,9.9462895e-06
+plantvillage/raw/color/Potato___Early_blight/91a21acf-c95a-4ffc-90f2-8c64456f4032___RS_Early.B 7139.JPG,val,0,0,0.9899304,0.01003422,3.5395653e-05
+plantvillage/raw/color/Potato___Early_blight/93c6b48d-cde9-4e8b-bbfb-1a9c06234419___RS_Early.B 7000.JPG,val,0,0,0.9731242,0.026630834,0.00024504427
+plantvillage/raw/color/Potato___Early_blight/95cd8c85-b3b1-4d90-828d-1c93ea98977a___RS_Early.B 9109.JPG,val,0,0,0.99634665,0.0035152452,0.00013819306
+plantvillage/raw/color/Potato___Early_blight/95fba7f6-23a4-4c3c-a2b9-335c5b4c3810___RS_Early.B 7743.JPG,val,0,0,0.99991333,8.483692e-05,1.8426066e-06
+plantvillage/raw/color/Potato___Early_blight/9cd81447-0701-4969-86aa-5f20269923c5___RS_Early.B 8790.JPG,val,0,0,0.96518487,0.034794725,2.0325242e-05
+plantvillage/raw/color/Potato___Early_blight/9db872fc-f367-4dfa-b1f7-23490bb4552b___RS_Early.B 8842.JPG,val,0,0,0.9999248,7.495356e-05,2.9430717e-07
+plantvillage/raw/color/Potato___Early_blight/9e506566-6697-4444-a2f3-a3931d34bbf3___RS_Early.B 6899.JPG,val,0,0,0.99965036,0.00030529697,4.438037e-05
+plantvillage/raw/color/Potato___Early_blight/a29ed5b2-153c-4f0e-a633-f698c9ff51d2___RS_Early.B 8840.JPG,val,0,0,0.9999943,5.600946e-06,8.211622e-08
+plantvillage/raw/color/Potato___Early_blight/a38df468-bb4a-4bb3-9ee9-a2dffae718e9___RS_Early.B 8690.JPG,val,0,1,0.45610747,0.5438923,1.7185393e-07
+plantvillage/raw/color/Potato___Early_blight/a50c5f93-a5db-4eaf-9d82-2e420d2351e7___RS_Early.B 7060.JPG,val,0,0,0.9988588,0.0010137833,0.00012735819
+plantvillage/raw/color/Potato___Early_blight/a5b278e7-448e-40ae-80c2-d286f2681d10___RS_Early.B 7900.JPG,val,0,0,0.99979156,0.000205238,3.2195303e-06
+plantvillage/raw/color/Potato___Early_blight/a6fef9f4-0006-4faa-95ab-3aadde49b229___RS_Early.B 8783.JPG,val,0,0,0.9989365,0.001060467,3.09145e-06
+plantvillage/raw/color/Potato___Early_blight/a9659799-4093-4d84-855e-2f4382729c01___RS_Early.B 8784.JPG,val,0,0,0.9937085,0.006286108,5.3094273e-06
+plantvillage/raw/color/Potato___Early_blight/aa342b8f-88f5-4d9d-9740-4b1b4147c590___RS_Early.B 7939.JPG,val,0,0,0.99969804,0.00029844983,3.5427395e-06
+plantvillage/raw/color/Potato___Early_blight/af79e762-c2f7-4e37-926b-ce27dbc52fc4___RS_Early.B 6858.JPG,val,0,0,0.9983347,0.0015711049,9.428742e-05
+plantvillage/raw/color/Potato___Early_blight/b21bc878-7b63-481e-a6d1-7e972627210e___RS_Early.B 7656.JPG,val,0,0,0.9999974,2.5947552e-06,1.4243463e-08
+plantvillage/raw/color/Potato___Early_blight/b2e21749-afe2-4392-8d5d-23088d37873c___RS_Early.B 9028.JPG,val,0,0,0.9999385,6.029247e-05,1.2341739e-06
+plantvillage/raw/color/Potato___Early_blight/b2e6d502-8a02-4493-ae91-34bad50b6040___RS_Early.B 7537.JPG,val,0,0,0.9974043,0.0025859028,9.720232e-06
+plantvillage/raw/color/Potato___Early_blight/b328c22c-c9c6-41fd-9bac-daf2f26143b1___RS_Early.B 6854.JPG,val,0,0,0.9982424,0.0014057423,0.0003518772
+plantvillage/raw/color/Potato___Early_blight/b3d44557-f696-4fc9-b144-dec4f4ba9452___RS_Early.B 9110.JPG,val,0,0,0.9962907,0.0037076888,1.6198727e-06
+plantvillage/raw/color/Potato___Early_blight/b805f812-ef18-47ed-9756-1f5a5dd05b5d___RS_Early.B 7746.JPG,val,0,0,0.99975115,0.00023558106,1.32773475e-05
+plantvillage/raw/color/Potato___Early_blight/b8803558-9e0f-404e-80b3-c78d0bc7f6d0___RS_Early.B 7548.JPG,val,0,0,0.9792869,0.019690664,0.0010224011
+plantvillage/raw/color/Potato___Early_blight/b95c05a8-2d70-4af5-a384-5b5b4450b7c6___RS_Early.B 7724.JPG,val,0,0,0.9995396,0.00042325608,3.71782e-05
+plantvillage/raw/color/Potato___Early_blight/bac19c19-ab8b-466a-a317-56c1f35fb082___RS_Early.B 7141.JPG,val,0,0,0.9901933,0.009726734,7.9864854e-05
+plantvillage/raw/color/Potato___Early_blight/bb07a1b7-b9ad-4016-a013-9ff0e4636d4a___RS_Early.B 7156.JPG,val,0,0,0.9965706,0.0034105193,1.888998e-05
+plantvillage/raw/color/Potato___Early_blight/bb569e8c-4f57-481f-86d9-291ebd67336e___RS_Early.B 7543.JPG,val,0,0,0.9096726,0.08896877,0.0013585736
+plantvillage/raw/color/Potato___Early_blight/bc7552e4-3901-41b8-8bef-727eeca4270e___RS_Early.B 7942.JPG,val,0,0,0.99983215,0.00016760123,1.9001118e-07
+plantvillage/raw/color/Potato___Early_blight/bcc2199e-a6c6-4e0d-a7a7-f7c4b25f2c04___RS_Early.B 7007.JPG,val,0,0,0.9512456,0.04682398,0.0019304183
+plantvillage/raw/color/Potato___Early_blight/bcf169b0-dea7-49eb-b976-4a2d1f36c574___RS_Early.B 7870.JPG,val,0,0,0.99866986,0.0013299092,2.9079493e-07
+plantvillage/raw/color/Potato___Early_blight/bd4c7de8-0616-45d4-a060-54b8329a9462___RS_Early.B 6902.JPG,val,0,0,0.9984478,0.0014559153,9.6307376e-05
+plantvillage/raw/color/Potato___Early_blight/bea108c2-bdf1-484d-807c-fa9431f4dc95___RS_Early.B 7265.JPG,val,0,0,0.9995426,0.00045722886,2.0632841e-07
+plantvillage/raw/color/Potato___Early_blight/c28107c6-ea57-4044-bb6e-508d6d360cd7___RS_Early.B 7057.JPG,val,0,0,0.99990356,9.394953e-05,2.541497e-06
+plantvillage/raw/color/Potato___Early_blight/c3d68a2f-0c7a-4060-bfc4-8baf01d3f2fe___RS_Early.B 8010.JPG,val,0,0,0.9974438,0.0025562262,1.26389175e-08
+plantvillage/raw/color/Potato___Early_blight/c42b5e69-2673-42ef-8e14-a785fea3aad6___RS_Early.B 9107.JPG,val,0,0,0.9908749,0.0042278655,0.004897198
+plantvillage/raw/color/Potato___Early_blight/c653b79e-4f42-4a9e-8c5c-7a85483a3c29___RS_Early.B 9108.JPG,val,0,0,0.99323964,0.006748485,1.1803546e-05
+plantvillage/raw/color/Potato___Early_blight/c74c801d-a6e5-44dc-a7e8-f3a5f39a300e___RS_Early.B 7864.JPG,val,0,0,0.9997081,0.00028777192,3.9929864e-06
+plantvillage/raw/color/Potato___Early_blight/c91060f7-f9dd-4930-ad0a-8a4a6bd803d2___RS_Early.B 7869.JPG,val,0,0,0.99989796,0.00010145355,6.3357237e-07
+plantvillage/raw/color/Potato___Early_blight/ca1bc7af-3220-4b45-b76d-8f950128c489___RS_Early.B 7266.JPG,val,0,0,0.9998857,0.00011431298,5.0089245e-08
+plantvillage/raw/color/Potato___Early_blight/caef0735-6517-4194-b124-5916815e4a71___RS_Early.B 7956.JPG,val,0,0,0.99998164,1.8244933e-05,1.0239907e-07
+plantvillage/raw/color/Potato___Early_blight/cceeec9d-e0d9-4512-a1f0-faa5dc6bbf40___RS_Early.B 8381.JPG,val,0,0,0.9858137,0.009681099,0.004505234
+plantvillage/raw/color/Potato___Early_blight/d06681cc-3ed1-4af2-ae40-2597eaea3dd4___RS_Early.B 8691.JPG,val,0,0,0.90896225,0.09103767,7.661286e-08
+plantvillage/raw/color/Potato___Early_blight/d1184bb1-defe-44b3-aa71-d03fe11bf535___RS_Early.B 8787.JPG,val,0,0,0.937446,0.06253103,2.2984888e-05
+plantvillage/raw/color/Potato___Early_blight/d24073c7-875b-4e86-b8cd-58853f13c191___RS_Early.B 6761.JPG,val,0,0,0.9998884,0.000111209636,3.4933043e-07
+plantvillage/raw/color/Potato___Early_blight/d2dcbc63-47c6-4a67-914b-cb1e117b58b0___RS_Early.B 7159.JPG,val,0,0,0.97767377,0.022309614,1.6697051e-05
+plantvillage/raw/color/Potato___Early_blight/d435f2db-74fc-4b82-9dd8-9ffdc51650c6___RS_Early.B 9181.JPG,val,0,0,0.97141755,0.026061783,0.0025206911
+plantvillage/raw/color/Potato___Early_blight/d50dde4d-fe2f-4e8c-b336-69be71e34ce8___RS_Early.B 6905.JPG,val,0,0,0.9991166,0.0008473091,3.6080706e-05
+plantvillage/raw/color/Potato___Early_blight/d59c5aa9-8d45-45db-be3e-0276e24641f5___RS_Early.B 7897.JPG,val,0,0,0.9995459,0.00045370488,3.0849586e-07
+plantvillage/raw/color/Potato___Early_blight/d5c51ec6-506e-4b85-b774-66f6a5493c90___RS_Early.B 7071.JPG,val,0,0,0.99875784,0.0012034106,3.885465e-05
+plantvillage/raw/color/Potato___Early_blight/db4dbc48-209d-4615-95cd-1d7ee7f1d7e0___RS_Early.B 7545.JPG,val,0,0,0.9443386,0.055475984,0.00018542753
+plantvillage/raw/color/Potato___Early_blight/db60c4cf-30f1-460c-a345-3045f192f725___RS_Early.B 6722.JPG,val,0,0,0.9904536,0.009226413,0.0003199953
+plantvillage/raw/color/Potato___Early_blight/dc6516c4-a74c-465f-85a1-55608ee518da___RS_Early.B 8843.JPG,val,0,0,0.99958426,0.0004134083,2.3343139e-06
+plantvillage/raw/color/Potato___Early_blight/dcc46f93-d842-496d-980b-4b29a00551d5___RS_Early.B 8424.JPG,val,0,0,0.98914987,0.010719721,0.00013036844
+plantvillage/raw/color/Potato___Early_blight/dd1e0739-c899-4c1e-99c8-fd83a6d55694___RS_Early.B 7862.JPG,val,0,0,0.9998909,0.00010861821,5.2365976e-07
+plantvillage/raw/color/Potato___Early_blight/e00d7014-a909-4d98-892b-da96a2be9a2e___RS_Early.B 7535.JPG,val,0,0,0.9999596,3.454067e-05,5.812851e-06
+plantvillage/raw/color/Potato___Early_blight/e3779bc5-a8e2-4be6-8e15-4a4713ab9531___RS_Early.B 8431.JPG,val,0,0,0.9887628,0.011211349,2.5880987e-05
+plantvillage/raw/color/Potato___Early_blight/e4bd2479-dd2f-41ce-9544-4f1804c4ab8b___RS_Early.B 8601.JPG,val,0,0,0.9987931,0.0010013572,0.00020548387
+plantvillage/raw/color/Potato___Early_blight/e57ca76e-a4c3-40f2-a673-9f48b3b357ae___RS_Early.B 7539.JPG,val,0,0,0.9999496,4.9612954e-05,8.749597e-07
+plantvillage/raw/color/Potato___Early_blight/e8db5472-3858-478a-b1ae-9198329a49a5___RS_Early.B 7528.JPG,val,0,0,0.9999957,4.2845622e-06,3.659562e-08
+plantvillage/raw/color/Potato___Early_blight/ec6b34ed-69c6-466a-81a9-4ca18eb25275___RS_Early.B 7038.JPG,val,0,0,0.9994135,0.0005861422,4.0870506e-07
+plantvillage/raw/color/Potato___Early_blight/ee584747-fea1-4d16-9c03-40bfc9bcf1c7___RS_Early.B 8600.JPG,val,0,0,0.9996612,0.0003291643,9.597465e-06
+plantvillage/raw/color/Potato___Early_blight/ef722b35-2ab8-409d-a971-b3a853a72cb3___RS_Early.B 7184.JPG,val,0,0,0.9988224,0.0011119934,6.5582244e-05
+plantvillage/raw/color/Potato___Early_blight/f3360814-9e4c-46b0-85ed-73fc77ef7810___RS_Early.B 7550.JPG,val,0,0,0.9985251,0.0014709106,4.0512755e-06
+plantvillage/raw/color/Potato___Early_blight/f48fc3b4-b7e7-4ad5-a651-0bf61a5173ff___RS_Early.B 8597.JPG,val,0,0,0.9988944,0.0009805651,0.00012497747
+plantvillage/raw/color/Potato___Early_blight/f5fca019-b28f-4000-9d5e-b0b5fd061304___RS_Early.B 7503.JPG,val,0,0,0.999859,0.0001210157,2.0060688e-05
+plantvillage/raw/color/Potato___Early_blight/f89d5362-f38f-4acf-8fca-2ea154c07cce___RS_Early.B 7018.JPG,val,0,0,0.99808025,0.0019193664,3.1052437e-07
+plantvillage/raw/color/Potato___Early_blight/f980fef9-bcf5-47fd-8426-2c503dc35f88___RS_Early.B 6745.JPG,val,0,0,0.9758936,0.020663962,0.0034423813
+plantvillage/raw/color/Potato___Early_blight/fdc691b0-2b15-4cb6-8f5d-c4e5654389e0___RS_Early.B 7935.JPG,val,0,0,0.99999595,4.108499e-06,1.4611841e-08
+plantvillage/raw/color/Potato___Late_blight/00b1f292-23dd-44d4-aad3-c1ffb6a6ad5a___RS_LB 4479.JPG,val,1,1,0.012193064,0.95654774,0.03125917
+plantvillage/raw/color/Potato___Late_blight/01a8cc9f-074a-4866-87c8-bb5a9e3895b4___RS_LB 2968.JPG,val,1,1,0.0031758198,0.9928973,0.0039269486
+plantvillage/raw/color/Potato___Late_blight/02c8ff21-4e0a-4326-ba8f-089e5cb45b74___RS_LB 4089.JPG,val,1,1,0.0017028046,0.9800506,0.018246539
+plantvillage/raw/color/Potato___Late_blight/0651be8e-a2d1-4b8a-97b8-1dc89d79fd26___RS_LB 3261.JPG,val,1,1,0.0027542312,0.9846416,0.01260412
+plantvillage/raw/color/Potato___Late_blight/08ddae0c-5328-4183-b16e-c980f197e471___RS_LB 2845.JPG,val,1,1,8.9581175e-05,0.8650042,0.13490623
+plantvillage/raw/color/Potato___Late_blight/0b092cda-db8c-489d-8c46-23ac3835310d___RS_LB 4480.JPG,val,1,1,0.1677909,0.83156604,0.00064301136
+plantvillage/raw/color/Potato___Late_blight/0b2bdc8e-90fd-4bb4-bedb-485502fe8a96___RS_LB 4906.JPG,val,1,1,0.082985,0.89761454,0.01940043
+plantvillage/raw/color/Potato___Late_blight/0c83302d-4233-4e98-8ecf-755a970495bb___RS_LB 4904.JPG,val,1,1,0.2501235,0.74933434,0.0005421868
+plantvillage/raw/color/Potato___Late_blight/0f1fb568-1b12-45ef-ad99-c59fa9075693___RS_LB 3242.JPG,val,1,1,0.00041576425,0.99950576,7.8480676e-05
+plantvillage/raw/color/Potato___Late_blight/0fe7786d-0e2f-4705-839d-898f1d9214b0___RS_LB 2836.JPG,val,1,1,0.00057584594,0.8720834,0.12734076
+plantvillage/raw/color/Potato___Late_blight/1338edcb-9e0e-458c-845e-206b869f9199___RS_LB 3205.JPG,val,1,1,0.0072491565,0.95911163,0.03363914
+plantvillage/raw/color/Potato___Late_blight/13b1b19c-6720-4238-b384-4c86ea119ace___RS_LB 2765.JPG,val,1,1,7.875081e-06,0.9999887,3.4213617e-06
+plantvillage/raw/color/Potato___Late_blight/152ffbeb-7dda-4313-a792-9faf68c017bf___RS_LB 2830.JPG,val,1,1,0.00034215345,0.62732327,0.3723346
+plantvillage/raw/color/Potato___Late_blight/1757f48b-435b-4c4a-9de6-47b959ed1e67___RS_LB 5295.JPG,val,1,1,0.0028185383,0.9949292,0.0022522516
+plantvillage/raw/color/Potato___Late_blight/1a5f4258-21df-4334-a933-2ef073c932ba___RS_LB 3089.JPG,val,1,1,2.6342304e-05,0.9999485,2.5202635e-05
+plantvillage/raw/color/Potato___Late_blight/1a674846-9d13-4a7f-ba03-8931c5dd3d2c___RS_LB 2768.JPG,val,1,1,0.00022862092,0.9993217,0.0004497288
+plantvillage/raw/color/Potato___Late_blight/1b8f80ae-38a2-4d08-ae92-f80ff4459a73___RS_LB 2554.JPG,val,1,1,4.118483e-05,0.9990031,0.0009556962
+plantvillage/raw/color/Potato___Late_blight/1cffe6a1-6fb3-4506-846c-478148a2b678___RS_LB 4380.JPG,val,1,1,0.0037284908,0.99613637,0.00013513103
+plantvillage/raw/color/Potato___Late_blight/1d4acd15-f2b9-4a2e-87da-9d5a2cc6a642___RS_LB 2752.JPG,val,1,1,0.0012078849,0.9953863,0.0034059028
+plantvillage/raw/color/Potato___Late_blight/20e59080-5a86-4aa8-b5b1-d886a4b273b7___RS_LB 3165.JPG,val,1,1,0.004776125,0.97953665,0.015687248
+plantvillage/raw/color/Potato___Late_blight/23e2a413-2191-4a94-a305-c12b4ed24aa3___RS_LB 2555.JPG,val,1,1,8.074601e-05,0.9981192,0.0017999912
+plantvillage/raw/color/Potato___Late_blight/2482a11a-46b1-4e06-9b5c-4af0089b3259___RS_LB 4087.JPG,val,1,2,0.0012981893,0.23259433,0.7661075
+plantvillage/raw/color/Potato___Late_blight/2572d994-464a-461e-a0c8-597dc2229c09___RS_LB 2763.JPG,val,1,1,1.14822996e-07,0.99991465,8.5255146e-05
+plantvillage/raw/color/Potato___Late_blight/2f7b6898-a342-42a5-a0e5-a9f2bad7eaf1___RS_LB 2831.JPG,val,1,1,0.00021447748,0.96953636,0.03024909
+plantvillage/raw/color/Potato___Late_blight/31c96e0d-0a6a-42b4-bd7a-0faf2c8e462d___RS_LB 5298.JPG,val,1,1,0.00093809416,0.99580353,0.0032584693
+plantvillage/raw/color/Potato___Late_blight/36555aa6-0ca3-412c-be9f-50f12500861f___RS_LB 3907.JPG,val,1,1,0.0004670907,0.9988354,0.0006974721
+plantvillage/raw/color/Potato___Late_blight/36d3502f-32cd-4ef9-b63d-575db1c18cf8___RS_LB 4908.JPG,val,1,1,0.028179053,0.9581486,0.013672425
+plantvillage/raw/color/Potato___Late_blight/37075adc-dd51-4a5b-8a6c-0649cb98516b___RS_LB 2678.JPG,val,1,1,0.00050167285,0.9994941,4.255563e-06
+plantvillage/raw/color/Potato___Late_blight/3a0033d6-2efc-4926-a9eb-3969d815d630___RS_LB 5144.JPG,val,1,1,1.7852592e-05,0.999982,7.936354e-08
+plantvillage/raw/color/Potato___Late_blight/3b241fa8-12f2-4c80-afe2-0a4cdc8f34a1___RS_LB 5138.JPG,val,1,1,0.0016979583,0.9980684,0.00023365159
+plantvillage/raw/color/Potato___Late_blight/3cfeea97-88e1-42e6-b760-0fa125613e9c___RS_LB 4406.JPG,val,1,1,0.0013777979,0.99434376,0.004278418
+plantvillage/raw/color/Potato___Late_blight/3d4ddc33-b13b-4f7e-8689-1cf82532ef8e___RS_LB 3162.JPG,val,1,1,0.020223487,0.9703903,0.009386214
+plantvillage/raw/color/Potato___Late_blight/3d544e81-b7f3-4853-bb65-c78b125d1a6a___RS_LB 3238.JPG,val,1,1,1.8567234e-05,0.99843293,0.0015484737
+plantvillage/raw/color/Potato___Late_blight/3e81c41f-5b6b-4458-8aa8-6a544a8e678c___RS_LB 4963.JPG,val,1,1,0.06792326,0.8816536,0.050423127
+plantvillage/raw/color/Potato___Late_blight/3f3bd8d4-82d4-456c-a3fc-068a63710d52___RS_LB 4971.JPG,val,1,1,0.117010996,0.8829887,3.3504844e-07
+plantvillage/raw/color/Potato___Late_blight/4043044d-1e8d-4861-9152-99660fdffa9e___RS_LB 4438.JPG,val,1,1,0.0012067509,0.99879056,2.7224116e-06
+plantvillage/raw/color/Potato___Late_blight/41e3b4c0-7aec-4d49-a84c-f37ed2637407___RS_LB 4377.JPG,val,1,1,0.00047282426,0.99952626,9.958031e-07
+plantvillage/raw/color/Potato___Late_blight/43396f0d-f05b-4dce-a209-9edcbd62d39c___RS_LB 4407.JPG,val,1,1,0.0015142953,0.9793362,0.019149436
+plantvillage/raw/color/Potato___Late_blight/43dde1e0-8c73-45af-8fbf-d500e450a154___RS_LB 3270.JPG,val,1,1,5.480428e-06,0.99994755,4.694201e-05
+plantvillage/raw/color/Potato___Late_blight/440adc9e-3f21-4373-ab9a-ed003c3588f3___RS_LB 4152.JPG,val,1,1,0.008494463,0.8129666,0.178539
+plantvillage/raw/color/Potato___Late_blight/461f1af8-a71f-446d-b59c-b7f31dde1c74___RS_LB 2833.JPG,val,1,1,7.292272e-05,0.67264634,0.3272808
+plantvillage/raw/color/Potato___Late_blight/4664efe7-50ae-4a32-b818-2ec7f3881471___RS_LB 4478.JPG,val,1,1,0.10115341,0.89870673,0.00013985705
+plantvillage/raw/color/Potato___Late_blight/468629f7-6ca2-4823-9a39-d42b4d92c4bb___RS_LB 5312.JPG,val,1,1,0.045267753,0.8150158,0.13971637
+plantvillage/raw/color/Potato___Late_blight/49d18379-215d-427e-8662-9cde649d4a33___RS_LB 3163.JPG,val,1,1,0.0012771324,0.9762091,0.022513779
+plantvillage/raw/color/Potato___Late_blight/4a34ce1c-9fde-4707-947a-58432a695741___RS_LB 3277.JPG,val,1,1,1.544591e-05,0.9999387,4.571822e-05
+plantvillage/raw/color/Potato___Late_blight/4a911e79-f9c0-4ba1-aa80-567d653df61c___RS_LB 4038.JPG,val,1,1,0.0017622927,0.9771054,0.021132251
+plantvillage/raw/color/Potato___Late_blight/4c846678-1c22-4734-b2bf-fb774bf3bb13___RS_LB 4090.JPG,val,1,1,0.0060781296,0.9659078,0.028014021
+plantvillage/raw/color/Potato___Late_blight/4ca06863-f89b-497c-bd3a-9bca78f02942___RS_LB 3088.JPG,val,1,1,1.3833499e-05,0.9999733,1.288255e-05
+plantvillage/raw/color/Potato___Late_blight/4d56ef9d-bc69-489c-92de-d2fad01d762d___RS_LB 3890.JPG,val,1,2,0.007434954,0.4453154,0.5472496
+plantvillage/raw/color/Potato___Late_blight/4d96b41e-8e2e-4a0d-b9a2-0ab8456e4074___RS_LB 3893.JPG,val,1,1,0.0008244105,0.97431,0.024865637
+plantvillage/raw/color/Potato___Late_blight/523537e5-5795-40f6-ad49-9394aeca3f2e___RS_LB 3848.JPG,val,1,1,0.00034220115,0.993522,0.006135832
+plantvillage/raw/color/Potato___Late_blight/52c6891d-e627-4ebf-a080-3e8051531f5a___RS_LB 4092.JPG,val,1,1,0.021603951,0.9125849,0.06581112
+plantvillage/raw/color/Potato___Late_blight/53367bb0-3f38-4c90-a71d-05592341e4aa___RS_LB 4149.JPG,val,1,1,0.008021207,0.57926697,0.41271183
+plantvillage/raw/color/Potato___Late_blight/53e33b6d-9fc5-441b-b638-3bf067f92a99___RS_LB 2753.JPG,val,1,1,2.0652997e-05,0.999979,3.1523848e-07
+plantvillage/raw/color/Potato___Late_blight/541591d3-3560-4540-ac2c-9749936e80ae___RS_LB 2553.JPG,val,1,1,0.0001027055,0.9992873,0.00061005587
+plantvillage/raw/color/Potato___Late_blight/547d3544-5e37-484b-a853-254376c49081___RS_LB 2556.JPG,val,1,1,0.00013333392,0.99875355,0.001113086
+plantvillage/raw/color/Potato___Late_blight/55c87fde-32cc-474c-a25a-1846d39aa6f4___RS_LB 2683.JPG,val,1,1,0.00023079164,0.99976784,1.3793675e-06
+plantvillage/raw/color/Potato___Late_blight/58334b81-9aab-4b5c-b655-f7078a81135b___RS_LB 3846.JPG,val,1,1,0.0001801348,0.99979025,2.9727158e-05
+plantvillage/raw/color/Potato___Late_blight/5a42a288-8be0-4985-9ca5-105f75c8ee01___RS_LB 3275.JPG,val,1,1,4.2679736e-07,0.9999994,9.238752e-08
+plantvillage/raw/color/Potato___Late_blight/5ad9dba9-ed81-437e-8d5d-1d6660514462___RS_LB 4439.JPG,val,1,1,7.359537e-05,0.99992394,2.4493847e-06
+plantvillage/raw/color/Potato___Late_blight/5e0acf9e-2d13-40bb-912c-e32a844fdd78___RS_LB 5292.JPG,val,1,1,0.0076711876,0.9906241,0.0017046937
+plantvillage/raw/color/Potato___Late_blight/66473aff-3438-4a8c-8c05-5fed8a4255ae___RS_LB 4473.JPG,val,1,1,0.002140164,0.99785954,2.2279164e-07
+plantvillage/raw/color/Potato___Late_blight/68882ae5-79b6-4681-9e06-af8ae5999779___RS_LB 3952.JPG,val,1,1,0.0012506976,0.99543625,0.0033129982
+plantvillage/raw/color/Potato___Late_blight/6d51bd53-2556-410c-b151-547c83a06287___RS_LB 3276.JPG,val,1,1,4.9743903e-05,0.99691015,0.0030400532
+plantvillage/raw/color/Potato___Late_blight/6f2f2f80-80f5-4f0b-86f6-a0d9b0fa4cbc___RS_LB 4034.JPG,val,1,1,0.0004112336,0.99928063,0.00030823186
+plantvillage/raw/color/Potato___Late_blight/6f669c56-c863-4c71-be49-8d020d3f7d3d___RS_LB 5128.JPG,val,1,1,0.013779027,0.985531,0.000689933
+plantvillage/raw/color/Potato___Late_blight/7460b5a9-4356-40b3-acf6-e61601a63b62___RS_LB 4965.JPG,val,1,1,0.06363175,0.936345,2.325518e-05
+plantvillage/raw/color/Potato___Late_blight/755c96cf-1bfa-4d35-9ad2-c04dba9f64c8___RS_LB 3262.JPG,val,1,1,0.0038019663,0.91988826,0.07630972
+plantvillage/raw/color/Potato___Late_blight/782bc9dd-286b-46ee-b896-fa5520f57b0c___RS_LB 4408.JPG,val,1,1,0.00031098374,0.9982672,0.0014218774
+plantvillage/raw/color/Potato___Late_blight/78f43f26-36e5-43c2-9b87-a08d8a0b8a11___RS_LB 2843.JPG,val,1,1,0.00012105758,0.96876734,0.031111604
+plantvillage/raw/color/Potato___Late_blight/794fae1d-55b2-4275-8fce-174728963813___RS_LB 2841.JPG,val,1,1,1.8601919e-05,0.9865138,0.013467627
+plantvillage/raw/color/Potato___Late_blight/7a0b26a9-4abe-4e84-ad20-699b0c0cd27e___RS_LB 4376.JPG,val,1,1,0.000536558,0.99946123,2.2771796e-06
+plantvillage/raw/color/Potato___Late_blight/80e39105-97cd-4368-9e3a-b5498ae1c0a2___RS_LB 4474.JPG,val,1,1,0.008700442,0.99129945,7.222327e-08
+plantvillage/raw/color/Potato___Late_blight/841a4e5a-7aa6-4b32-a2b2-436874a48fdb___RS_LB 4469.JPG,val,1,1,0.017841278,0.85439396,0.12776479
+plantvillage/raw/color/Potato___Late_blight/85d29f87-cb27-4ffa-9ad8-9c47f9a53b33___RS_LB 4437.JPG,val,1,1,0.0004028907,0.9995716,2.5513746e-05
+plantvillage/raw/color/Potato___Late_blight/87c99be5-a930-410f-8529-e79e030cba0c___RS_LB 5294.JPG,val,1,1,0.024488749,0.9706349,0.0048763826
+plantvillage/raw/color/Potato___Late_blight/8c894440-a022-41a8-9545-51ff4286d29f___RS_LB 5126.JPG,val,1,1,0.021783149,0.9782151,1.7656785e-06
+plantvillage/raw/color/Potato___Late_blight/8f93f47b-2ee7-482b-9e18-20af5eb98d79___RS_LB 4889.JPG,val,1,1,0.01671397,0.95714355,0.026142491
+plantvillage/raw/color/Potato___Late_blight/919150bd-372b-44e0-a70e-a13e60dccbce___RS_LB 3263.JPG,val,1,1,0.00035865387,0.99488896,0.004752437
+plantvillage/raw/color/Potato___Late_blight/9254f86d-5d83-4217-a7f5-84d08e1b93ee___RS_LB 4037.JPG,val,1,1,0.19497944,0.7680277,0.03699285
+plantvillage/raw/color/Potato___Late_blight/939a9a98-cbc9-4b83-bb47-395f26d7fddd___RS_LB 4293.JPG,val,1,1,0.1886586,0.75044274,0.060898624
+plantvillage/raw/color/Potato___Late_blight/94ebce3c-2945-44a4-aa81-1abe8e4beea2___RS_LB 3953.JPG,val,1,1,0.020624422,0.9769496,0.0024259593
+plantvillage/raw/color/Potato___Late_blight/958a4438-2ced-4d8c-af73-871376cf6ed5___RS_LB 4483.JPG,val,1,1,0.010616076,0.96060634,0.028777666
+plantvillage/raw/color/Potato___Late_blight/9996efa6-219d-4f07-aa12-dc8ca40609b9___RS_LB 2840.JPG,val,1,1,0.0002668272,0.9562265,0.043506604
+plantvillage/raw/color/Potato___Late_blight/9bdce182-987e-4996-8cc8-34694b4e24e9___RS_LB 2837.JPG,val,1,2,0.00020370935,0.11585638,0.88393986
+plantvillage/raw/color/Potato___Late_blight/9c6155e6-eb4b-4ef9-bcd5-812803cb16d9___RS_LB 3268.JPG,val,1,1,0.0016052634,0.99236166,0.0060329745
+plantvillage/raw/color/Potato___Late_blight/9caba61f-ea63-4ea5-9d85-1f22b6a1a006___RS_LB 4451.JPG,val,1,1,0.053559948,0.9464353,4.7035196e-06
+plantvillage/raw/color/Potato___Late_blight/9e979a65-61bf-4d07-a444-7c22ae1a58b1___RS_LB 4886.JPG,val,1,1,0.14178228,0.834621,0.023596693
+plantvillage/raw/color/Potato___Late_blight/a0c129b8-4fb3-406d-b2f6-1309fec50c70___RS_LB 5139.JPG,val,1,1,0.00028849492,0.9997111,3.188282e-07
+plantvillage/raw/color/Potato___Late_blight/a1f3508d-496b-4dd5-a820-d30acafd7d9b___RS_LB 2970.JPG,val,1,1,9.354822e-05,0.98698133,0.012925153
+plantvillage/raw/color/Potato___Late_blight/a3389c1f-d888-430d-bcf7-a546247ad6d2___RS_LB 3092.JPG,val,1,1,0.00022085322,0.9997534,2.5702737e-05
+plantvillage/raw/color/Potato___Late_blight/a3e80876-49cd-4856-9253-8df14fc36dcd___RS_LB 3851.JPG,val,1,1,4.378331e-05,0.97452545,0.025430694
+plantvillage/raw/color/Potato___Late_blight/a6f75dd1-c290-4116-be6a-e3c94e40aa2a___RS_LB 3265.JPG,val,1,1,5.4789736e-05,0.92511886,0.07482633
+plantvillage/raw/color/Potato___Late_blight/a838f0ba-745a-4c0b-9895-f3349a6cee4a___RS_LB 4959.JPG,val,1,1,0.08714805,0.5770781,0.33577392
+plantvillage/raw/color/Potato___Late_blight/a84f32fc-ec8a-42e9-9f43-9efcf6493199___RS_LB 4884.JPG,val,1,1,0.0063401563,0.98031574,0.013344142
+plantvillage/raw/color/Potato___Late_blight/a88a6388-09fa-4cfc-a82e-94d5fd3b4972___RS_LB 2748.JPG,val,1,1,0.04320652,0.9528823,0.00391116
+plantvillage/raw/color/Potato___Late_blight/a9c8a264-33be-48f1-bd1d-2cc6c9c8e247___RS_LB 4888.JPG,val,1,1,0.15203547,0.77525795,0.072706565
+plantvillage/raw/color/Potato___Late_blight/ac35ccac-2c52-4af5-b0e3-3325f45e2c97___RS_LB 2749.JPG,val,1,1,0.0008826411,0.9991086,8.727183e-06
+plantvillage/raw/color/Potato___Late_blight/acf05b32-0d7e-423c-96b2-f78b6fdf975d___RS_LB 5309.JPG,val,1,1,0.0005959765,0.99647456,0.00292949
+plantvillage/raw/color/Potato___Late_blight/ad628434-32ce-4365-90b0-f394d98fbe00___RS_LB 4905.JPG,val,1,1,0.0057496,0.9933642,0.0008862662
+plantvillage/raw/color/Potato___Late_blight/ae20cc4e-fe37-48f0-9566-2d2efc5afd38___RS_LB 4290.JPG,val,1,1,0.2068992,0.7333181,0.059782695
+plantvillage/raw/color/Potato___Late_blight/ae966e38-73b3-47c1-9421-20ac2f570f46___RS_LB 3240.JPG,val,1,1,2.181917e-06,0.9999715,2.6388925e-05
+plantvillage/raw/color/Potato___Late_blight/ae9e4c46-171c-460c-a37f-ddf13c260411___RS_LB 4961.JPG,val,1,2,0.018609311,0.3103038,0.67108685
+plantvillage/raw/color/Potato___Late_blight/b0db9fbb-ff7f-4b5c-901c-19c7797c1d4a___RS_LB 2969.JPG,val,1,1,0.0056154043,0.99309903,0.0012855203
+plantvillage/raw/color/Potato___Late_blight/b2492a9e-c038-48a7-8524-8f0aca7dc870___RS_LB 4291.JPG,val,1,1,0.4142266,0.5390668,0.04670652
+plantvillage/raw/color/Potato___Late_blight/b294595b-8950-4e5b-8dfc-2ad9ca2c5e0a___RS_LB 4475.JPG,val,1,1,0.005404634,0.9945945,8.617689e-07
+plantvillage/raw/color/Potato___Late_blight/b3e1ec14-6de4-4afc-9ceb-254469c8ce15___RS_LB 3910.JPG,val,1,1,0.07483332,0.9246688,0.00049791264
+plantvillage/raw/color/Potato___Late_blight/b41284a3-27e9-4f0c-8946-4deb0b8fc238___RS_LB 2839.JPG,val,1,1,0.0023053708,0.9428311,0.05486352
+plantvillage/raw/color/Potato___Late_blight/b5442887-db0b-4b94-a6f1-18505731a599___RS_LB 4969.JPG,val,1,0,0.63985157,0.3601413,7.075148e-06
+plantvillage/raw/color/Potato___Late_blight/b65fddcf-cc40-4632-a0c4-70fff2f68009___RS_LB 4481.JPG,val,1,1,0.08535778,0.91425353,0.0003886926
+plantvillage/raw/color/Potato___Late_blight/b9302a2f-a369-4b05-aed6-632287f42ed7___RS_LB 4452.JPG,val,1,1,0.0029505042,0.9970488,7.158121e-07
+plantvillage/raw/color/Potato___Late_blight/bc91cb1b-aece-4108-92db-839a106351a5___RS_LB 3087.JPG,val,1,1,1.564163e-05,0.99992573,5.8615384e-05
+plantvillage/raw/color/Potato___Late_blight/c0a69909-e94c-4155-a008-20b5445c56d7___RS_LB 3909.JPG,val,1,1,0.03578119,0.9627673,0.0014514521
+plantvillage/raw/color/Potato___Late_blight/c0aeb29d-b504-47b5-aa5f-940a4f3b4e89___RS_LB 2972.JPG,val,1,1,0.0015545867,0.9976501,0.0007952692
+plantvillage/raw/color/Potato___Late_blight/c206ebe3-c06e-4eb9-a537-a719cfa1e3c0___RS_LB 5140.JPG,val,1,1,0.0001660331,0.99983025,3.6997121e-06
+plantvillage/raw/color/Potato___Late_blight/c3cd2ad3-174e-48b4-a7a5-ce63be745fd5___RS_LB 3243.JPG,val,1,1,5.473936e-05,0.99634427,0.0036010148
+plantvillage/raw/color/Potato___Late_blight/c6842cfb-6996-4a51-bc0a-7e2f89a903f0___RS_LB 3911.JPG,val,1,1,0.0036054703,0.9963714,2.3149376e-05
+plantvillage/raw/color/Potato___Late_blight/cbb653f7-72fd-4499-9d90-efdcd8c30077___RS_LB 2764.JPG,val,1,1,7.70735e-07,0.9999455,5.373096e-05
+plantvillage/raw/color/Potato___Late_blight/cd38f533-9b7d-4afd-bbd9-9ee5ab2aa3e8___RS_LB 2680.JPG,val,1,1,4.3215645e-05,0.99995506,1.702787e-06
+plantvillage/raw/color/Potato___Late_blight/ced49a2c-c7b3-4c10-9475-2b004afebff1___RS_LB 4436.JPG,val,1,1,0.00032051664,0.99967754,1.8796491e-06
+plantvillage/raw/color/Potato___Late_blight/cf336796-9b96-4156-adc4-6fbeaebf2a6a___RS_LB 3207.JPG,val,1,1,2.7881068e-05,0.99982685,0.00014523951
+plantvillage/raw/color/Potato___Late_blight/d2ff230f-99a5-4dc5-968c-246d772788af___RS_LB 3279.JPG,val,1,1,0.0063542877,0.99352723,0.00011843836
+plantvillage/raw/color/Potato___Late_blight/d42061d8-9da0-4190-8dd0-d3629f0cfa53___RS_LB 3954.JPG,val,1,1,0.15613244,0.84303856,0.0008289792
+plantvillage/raw/color/Potato___Late_blight/d438f9b3-2952-425e-8c5f-a92a21b35f5f___RS_LB 4470.JPG,val,1,1,0.0013396309,0.99343985,0.005220457
+plantvillage/raw/color/Potato___Late_blight/d4486c3c-6d93-4d08-a3f5-7f4ae1f7ef3b___RS_LB 2829.JPG,val,1,1,0.00046189246,0.63216996,0.36736813
+plantvillage/raw/color/Potato___Late_blight/d5bf2575-1e57-4792-81a1-5770e701be1b___RS_LB 3209.JPG,val,1,1,9.8640376e-05,0.99807215,0.0018291925
+plantvillage/raw/color/Potato___Late_blight/d71490c0-7315-4301-b9cd-19de9357a2f7___RS_LB 3203.JPG,val,1,1,3.7413833e-05,0.99991417,4.8418304e-05
+plantvillage/raw/color/Potato___Late_blight/d752ca70-320b-4d33-970f-8f3eead9141e___RS_LB 3166.JPG,val,1,1,0.0069128647,0.9874172,0.0056699566
+plantvillage/raw/color/Potato___Late_blight/d7e7afff-cb91-4209-bf42-ce579f273cce___RS_LB 4468.JPG,val,1,2,0.02059379,0.27636364,0.7030426
+plantvillage/raw/color/Potato___Late_blight/d80e59e3-a88d-4c32-8dd1-a23a6fed45ae___RS_LB 2846.JPG,val,1,1,1.0709608e-05,0.9996978,0.0002914486
+plantvillage/raw/color/Potato___Late_blight/d992e6d3-25c9-4bbb-a806-8bc1455e5c40___RS_LB 4968.JPG,val,1,1,0.084396586,0.9156006,2.8833117e-06
+plantvillage/raw/color/Potato___Late_blight/dbad8fb5-90a0-4bcc-902e-7b7b632d0233___RS_LB 4036.JPG,val,1,1,1.629112e-05,0.99960774,0.00037599372
+plantvillage/raw/color/Potato___Late_blight/df40ffa7-8efd-4720-8786-a30b9011dcfc___RS_LB 4150.JPG,val,1,1,0.13414448,0.66578627,0.20006925
+plantvillage/raw/color/Potato___Late_blight/df60df5b-a619-4b38-926d-6372c0f6329a___RS_LB 5308.JPG,val,1,1,0.00082099024,0.9963766,0.002802452
+plantvillage/raw/color/Potato___Late_blight/e0460bd7-100c-411f-ae0b-f69bfe360313___RS_LB 5310.JPG,val,1,1,0.0009025694,0.97221273,0.026884696
+plantvillage/raw/color/Potato___Late_blight/e0c879c8-ebf3-43d0-9693-7a747fb5ba75___RS_LB 3956.JPG,val,1,1,0.030602716,0.95414174,0.0152555695
+plantvillage/raw/color/Potato___Late_blight/e2326741-ee59-4e3c-86bf-9e81ccf50b6b___RS_LB 4147.JPG,val,1,1,0.14611574,0.48918563,0.36469868
+plantvillage/raw/color/Potato___Late_blight/e2ce6696-9f6e-445c-a6c6-c765d659447a___RS_LB 4960.JPG,val,1,1,0.00040263866,0.7988327,0.20076463
+plantvillage/raw/color/Potato___Late_blight/e439b96c-2ff6-4d53-b8f0-1ed720536b0c___RS_LB 4449.JPG,val,1,1,0.309514,0.6904541,3.1892447e-05
+plantvillage/raw/color/Potato___Late_blight/e749122f-0dcc-4613-87a9-5347a51a7b58___RS_LB 4409.JPG,val,1,1,0.006896869,0.99053943,0.0025636463
+plantvillage/raw/color/Potato___Late_blight/e9429874-1098-43af-bc38-0acc0b93f4f9___RS_LB 2682.JPG,val,1,1,0.00010527221,0.99989235,2.3283715e-06
+plantvillage/raw/color/Potato___Late_blight/eb34280e-0cfb-4166-a9b8-a15892c9ff5c___RS_LB 4450.JPG,val,1,1,0.050675943,0.9493158,8.23715e-06
+plantvillage/raw/color/Potato___Late_blight/ee09546f-d7cd-4af9-9445-41745638c9c3___RS_LB 4471.JPG,val,1,1,0.0067250873,0.984193,0.009081912
+plantvillage/raw/color/Potato___Late_blight/f2676f08-798e-4291-8aa2-0655ca54cb07___RS_LB 4292.JPG,val,1,1,0.03938505,0.8614263,0.0991887
+plantvillage/raw/color/Potato___Late_blight/f46c0317-fc28-4b5b-a09d-b52ef54fae67___RS_LB 3889.JPG,val,1,1,0.0009650883,0.99860746,0.00042752613
+plantvillage/raw/color/Potato___Late_blight/f5ad9b49-ea3a-46c0-8a54-d4e0aa76eda4___RS_LB 4379.JPG,val,1,1,7.372839e-06,0.9999926,4.6801638e-08
+plantvillage/raw/color/Potato___Late_blight/f68e448a-c2f5-4638-a7cb-45e73083ae4a___RS_LB 3892.JPG,val,1,1,0.014310514,0.9846087,0.0010807897
+plantvillage/raw/color/Potato___Late_blight/f7438ce7-c12a-40df-83a1-1ab0cde13bb0___RS_LB 3847.JPG,val,1,1,0.0019130494,0.9964418,0.0016451242
+plantvillage/raw/color/Potato___Late_blight/fabf3179-8fba-4551-93fe-28e7f6c0efc3___RS_LB 3269.JPG,val,1,1,0.0075802244,0.9919234,0.0004963998
+plantvillage/raw/color/Potato___Late_blight/fb91b663-6a03-4165-8125-afc96e41ab5c___RS_LB 5130.JPG,val,1,1,0.001261529,0.9987338,4.697125e-06
+plantvillage/raw/color/Potato___Late_blight/fc9b06c8-7c63-445d-9858-a5a0c7be719b___RS_LB 3273.JPG,val,1,1,6.53098e-05,0.9984175,0.0015171436
+plantvillage/raw/color/Potato___Late_blight/fdc86644-2491-4ace-b7e3-190e1d68ebba___RS_LB 5129.JPG,val,1,1,0.00023302002,0.99976677,2.0704772e-07
+plantvillage/raw/color/Potato___healthy/046641c1-f837-49eb-b5f2-4109910a027c___RS_HL 1878.JPG,val,2,2,9.578877e-07,0.0015347274,0.99846435
+plantvillage/raw/color/Potato___healthy/1dcfeaa9-006d-470c-b3e5-d67609d07d4e___RS_HL 1808.JPG,val,2,2,4.9319537e-05,0.013241327,0.9867093
+plantvillage/raw/color/Potato___healthy/22322780-95b4-4b45-b626-26b22965d55e___RS_HL 1880.JPG,val,2,2,5.977659e-07,3.852972e-05,0.9999609
+plantvillage/raw/color/Potato___healthy/23f4d3b1-23f4-43fb-96c2-dae37224ec74___RS_HL 1803.JPG,val,2,2,1.5453565e-05,0.0048847417,0.99509984
+plantvillage/raw/color/Potato___healthy/2e0b8b4b-e900-408b-b760-730690bbd382___RS_HL 1901.JPG,val,2,2,1.17696845e-05,6.667853e-05,0.99992156
+plantvillage/raw/color/Potato___healthy/38faf81d-c83b-42ca-b4c3-e3bbfa070589___RS_HL 1805.JPG,val,2,2,1.3291114e-05,0.0021553412,0.9978314
+plantvillage/raw/color/Potato___healthy/3a1dbeee-089c-43f0-8f51-a92d3687a515___RS_HL 1754.JPG,val,2,2,5.379584e-05,0.0044219787,0.9955243
+plantvillage/raw/color/Potato___healthy/3edf7c3f-73e0-439c-870d-76cfd7c3bc45___RS_HL 1859.JPG,val,2,2,2.8187e-05,0.0006576417,0.9993142
+plantvillage/raw/color/Potato___healthy/415ac4a2-8f16-4052-880e-1e1f208965f0___RS_HL 1884.JPG,val,2,2,4.4693566e-06,0.00044949187,0.999546
+plantvillage/raw/color/Potato___healthy/57e262fc-e0ba-44db-a967-5ba6f1826e49___RS_HL 1897.JPG,val,2,2,2.6367632e-05,0.0018299186,0.9981437
+plantvillage/raw/color/Potato___healthy/5df30492-0b54-474d-8883-bba9474ca88f___RS_HL 1801.JPG,val,2,2,2.9487299e-05,0.022121372,0.9778491
+plantvillage/raw/color/Potato___healthy/60e9a878-13e0-4345-964c-fd807cd20bbb___RS_HL 1876.JPG,val,2,2,5.6185263e-06,0.0001315318,0.9998628
+plantvillage/raw/color/Potato___healthy/683b04ad-7941-4819-9965-ba32c725eb22___RS_HL 1861.JPG,val,2,2,9.731797e-06,7.752589e-05,0.99991274
+plantvillage/raw/color/Potato___healthy/6f4b9acd-f34d-4771-a6bc-2001de2dd1d3___RS_HL 1898.JPG,val,2,2,2.395661e-06,0.000507384,0.99949014
+plantvillage/raw/color/Potato___healthy/799b10e8-ba67-4e08-9abe-748789572ad1___RS_HL 1881.JPG,val,2,2,1.717157e-05,9.141725e-05,0.9998914
+plantvillage/raw/color/Potato___healthy/849aa978-c7b9-4344-9ca8-129219a65f8e___RS_HL 1874.JPG,val,2,2,3.393153e-05,0.0008721933,0.9990939
+plantvillage/raw/color/Potato___healthy/882798ca-67c3-45a3-86cf-4aed69388145___RS_HL 1750.JPG,val,2,2,4.605665e-06,0.0016098763,0.99838555
+plantvillage/raw/color/Potato___healthy/9c620128-2872-4bbb-bc14-d5b785242cf6___RS_HL 1751.JPG,val,2,2,5.8337733e-05,0.00545352,0.9944882
+plantvillage/raw/color/Potato___healthy/b35b9f8b-daca-4d12-a5be-defe68d0acc5___RS_HL 1903.JPG,val,2,2,8.915298e-05,0.0015418136,0.99836904
+plantvillage/raw/color/Potato___healthy/b4031970-60ea-4739-9fed-6c81be1bad1c___RS_HL 1752.JPG,val,2,2,2.2321014e-05,0.007962246,0.99201536
+plantvillage/raw/color/Potato___healthy/b8b7b98a-eb1a-4213-9b0b-aeef4df427e8___RS_HL 1858.JPG,val,2,2,2.539804e-05,0.0002704831,0.99970406
+plantvillage/raw/color/Potato___healthy/d325e580-5faa-4aea-927d-2700f52cc343___RS_HL 1872.JPG,val,2,2,7.669329e-05,0.0007276574,0.99919564
+plantvillage/raw/color/Potato___healthy/e51367c1-d582-45e3-acf6-b0e652b43d3a___RS_HL 1873.JPG,val,2,2,0.0005013759,0.0017808907,0.99771774
+plantvillage/raw/color/Potato___healthy/ff700844-68ad-4e99-8427-58a39c07f817___RS_HL 1860.JPG,val,2,2,3.259037e-05,0.00037482198,0.9995926
+plantvillage/raw/color/Potato___Early_blight/02578b86-b234-4ac0-9bc3-691b5610e2bf___RS_Early.B 7562.JPG,test,0,0,0.9971214,0.0028026914,7.5873344e-05
+plantvillage/raw/color/Potato___Early_blight/04ee51b6-07e2-4182-84f8-46b22c8938a2___RS_Early.B 8091.JPG,test,0,0,0.99579334,0.004206662,3.136519e-08
+plantvillage/raw/color/Potato___Early_blight/04fd2a46-ddd4-4b0b-8f19-5ecca482a7d5___RS_Early.B 7273.JPG,test,0,0,0.993897,0.0044782,0.0016247899
+plantvillage/raw/color/Potato___Early_blight/0898bffc-57aa-4fdb-92d1-fd6a03d2a011___RS_Early.B 6946.JPG,test,0,0,0.99656516,0.0033741666,6.072819e-05
+plantvillage/raw/color/Potato___Early_blight/08bbd7f1-169d-4e38-946f-8d91589b263e___RS_Early.B 7106.JPG,test,0,0,0.9963169,0.0036827498,3.0816247e-07
+plantvillage/raw/color/Potato___Early_blight/0a8a68ee-f587-4dea-beec-79d02e7d3fa4___RS_Early.B 8461.JPG,test,0,0,0.9913038,0.008682799,1.340453e-05
+plantvillage/raw/color/Potato___Early_blight/12a7bc09-8d7f-4790-8046-6e3f12f71399___RS_Early.B 7973.JPG,test,0,0,0.9971974,0.0027990958,3.3912838e-06
+plantvillage/raw/color/Potato___Early_blight/13e2be1d-56bc-40c6-b5d1-e3bafc1b111e___RS_Early.B 8830.JPG,test,0,0,0.99998236,1.7690758e-05,3.6522614e-08
+plantvillage/raw/color/Potato___Early_blight/1797b5ac-ed8b-4b35-bd01-f8a14d34d6e1___RS_Early.B 8812.JPG,test,0,0,0.99965656,0.00034318803,2.7275888e-07
+plantvillage/raw/color/Potato___Early_blight/1a2970b6-bafd-4812-93bc-57ff969e1045___RS_Early.B 7330.JPG,test,0,0,0.8643575,0.056860015,0.07878253
+plantvillage/raw/color/Potato___Early_blight/1c4e0445-375a-4c5d-b6fd-6123d22f009f___RS_Early.B 7972.JPG,test,0,0,0.9989318,0.0010487146,1.9456753e-05
+plantvillage/raw/color/Potato___Early_blight/221c911f-e483-407c-b672-21150d09d57e___RS_Early.B 7678.JPG,test,0,0,0.99987864,0.000121190285,9.1202e-08
+plantvillage/raw/color/Potato___Early_blight/24a34259-1c47-4e87-ac83-5decf37b42e4___RS_Early.B 6896.JPG,test,0,0,0.9991406,0.0008502257,9.151903e-06
+plantvillage/raw/color/Potato___Early_blight/2a9d3616-0bf1-4d98-b649-0a46d36dab7c___RS_Early.B 6703.JPG,test,0,0,0.99868804,0.0012925086,1.9350997e-05
+plantvillage/raw/color/Potato___Early_blight/2c0e712a-fb21-44b6-bbe1-7c67cec7b965___RS_Early.B 7084.JPG,test,0,0,0.9999291,6.866843e-05,2.2991862e-06
+plantvillage/raw/color/Potato___Early_blight/2c310eaf-dbf4-4e8f-a8d8-ed8e0b51067a___RS_Early.B 6897.JPG,test,0,0,0.99907136,0.0007387616,0.00018987776
+plantvillage/raw/color/Potato___Early_blight/2c48971d-9f73-401d-a62a-f3729d08b6c2___RS_Early.B 7463.JPG,test,0,0,0.9998115,0.00018843559,1.336005e-07
+plantvillage/raw/color/Potato___Early_blight/2cf993b6-98e7-4678-aea5-9177ea3b63bd___RS_Early.B 7692.JPG,test,0,0,0.9996954,0.00030418218,5.055441e-07
+plantvillage/raw/color/Potato___Early_blight/31d5d932-9eb3-45d1-bc85-40ef64d7a688___RS_Early.B 7255.JPG,test,0,0,0.914103,0.08589074,6.324687e-06
+plantvillage/raw/color/Potato___Early_blight/33019904-ac3b-4083-a192-ce4092758ddd___RS_Early.B 8344.JPG,test,0,0,0.99928576,0.00066692557,4.7280042e-05
+plantvillage/raw/color/Potato___Early_blight/334fd34b-f4aa-4cc2-9ac9-8b85df65b96c___RS_Early.B 6773.JPG,test,0,0,0.92280656,0.076767795,0.00042564917
+plantvillage/raw/color/Potato___Early_blight/37471260-d7b4-4ccd-901e-974332ef2eb9___RS_Early.B 7967.JPG,test,0,0,0.99937576,0.0006208357,3.4584878e-06
+plantvillage/raw/color/Potato___Early_blight/37c72e1c-7981-4d84-9587-f5014b609230___RS_Early.B 7457.JPG,test,0,0,0.97838634,0.021613616,1.5765177e-07
+plantvillage/raw/color/Potato___Early_blight/37d94308-8783-4657-9ca6-eaca86e1015a___RS_Early.B 7825.JPG,test,0,0,0.99999106,6.6511902e-06,2.2962345e-06
+plantvillage/raw/color/Potato___Early_blight/3b090cee-ba51-44c2-9cc6-4581db95070e___RS_Early.B 7789.JPG,test,0,0,0.9718096,0.028189668,7.280599e-07
+plantvillage/raw/color/Potato___Early_blight/3de47a70-4a74-462f-8b56-2088507be4ef___RS_Early.B 8832.JPG,test,0,0,0.9997961,0.0002000764,3.8221083e-06
+plantvillage/raw/color/Potato___Early_blight/41f4502c-34aa-45a5-b593-7191f7a62f96___RS_Early.B 8774.JPG,test,0,0,0.98884296,0.009108953,0.002048003
+plantvillage/raw/color/Potato___Early_blight/477c3ef0-ab1e-44fb-852d-6b3ce74c93a2___RS_Early.B 7257.JPG,test,0,0,0.6146076,0.38537276,1.9638004e-05
+plantvillage/raw/color/Potato___Early_blight/4af8e9e9-077d-4c7b-859d-626f74d3b1ff___RS_Early.B 7738.JPG,test,0,0,0.99892765,0.0010264628,4.581469e-05
+plantvillage/raw/color/Potato___Early_blight/4b484f0f-82dc-45d1-a5b6-72c8a6a96323___RS_Early.B 7262.JPG,test,0,0,0.95080143,0.049197156,1.4502704e-06
+plantvillage/raw/color/Potato___Early_blight/4b7b3611-d9b9-40c8-b0f5-d730fcd76679___RS_Early.B 6937.JPG,test,0,0,0.9998385,0.00015393844,7.464803e-06
+plantvillage/raw/color/Potato___Early_blight/4b925312-1973-41cf-afdf-9090d02dd539___RS_Early.B 7913.JPG,test,0,0,0.9995129,0.0004871151,1.0214833e-09
+plantvillage/raw/color/Potato___Early_blight/4eb1fee6-e288-4c32-841d-9fc1d1824508___RS_Early.B 8446.JPG,test,0,0,0.9999571,4.2059288e-05,7.881537e-07
+plantvillage/raw/color/Potato___Early_blight/51f13c93-c8b6-4542-a81b-cb1a2e83f179___RS_Early.B 7684.JPG,test,0,0,0.99967873,0.00031309767,8.247994e-06
+plantvillage/raw/color/Potato___Early_blight/520475a1-5acf-433f-a306-cff6ec1a99ef___RS_Early.B 9159.JPG,test,0,0,0.9996928,0.00029259842,1.4627577e-05
+plantvillage/raw/color/Potato___Early_blight/541f3dc9-a330-4caf-97f3-88bec1b60c53___RS_Early.B 7767.JPG,test,0,0,0.9999908,8.266526e-06,9.787253e-07
+plantvillage/raw/color/Potato___Early_blight/544b5324-f697-4af8-90d4-47b7b86691c6___RS_Early.B 7028.JPG,test,0,0,0.99952924,0.00045829953,1.2509739e-05
+plantvillage/raw/color/Potato___Early_blight/55daa016-a408-4de3-a79e-53d0ec53ea16___RS_Early.B 7686.JPG,test,0,0,0.99961686,0.00037826537,4.868197e-06
+plantvillage/raw/color/Potato___Early_blight/583fa343-d5be-414b-bd95-f674313bd882___RS_Early.B 7681.JPG,test,0,0,0.9997173,0.0002800417,2.6503778e-06
+plantvillage/raw/color/Potato___Early_blight/5c3363d5-5873-40f5-b179-37ab6df0328c___RS_Early.B 8828.JPG,test,0,0,0.99968255,0.00031470793,2.6847224e-06
+plantvillage/raw/color/Potato___Early_blight/5de34904-b1e6-48ef-9daf-73d80f5cc6c3___RS_Early.B 8345.JPG,test,0,0,0.99993324,6.2262596e-05,4.5180923e-06
+plantvillage/raw/color/Potato___Early_blight/5f209b64-4a3c-4fd4-9151-83db4125e7fc___RS_Early.B 7284.JPG,test,0,0,0.96340555,0.033392597,0.0032018393
+plantvillage/raw/color/Potato___Early_blight/610fd102-fd1b-45c3-978b-68c65d432382___RS_Early.B 7819.JPG,test,0,0,0.9991322,0.00082097144,4.685652e-05
+plantvillage/raw/color/Potato___Early_blight/61da9830-ebfd-483a-88dd-a66fcff4c457___RS_Early.B 7817.JPG,test,0,0,0.99984276,0.00015285058,4.457784e-06
+plantvillage/raw/color/Potato___Early_blight/61f4f7c5-cebe-471a-9be9-b595255b7fb4___RS_Early.B 7029.JPG,test,0,0,0.99920255,0.0007958306,1.7189474e-06
+plantvillage/raw/color/Potato___Early_blight/6319585f-ed2f-4657-ae79-a23db65d0fce___RS_Early.B 7033.JPG,test,0,0,0.99996626,3.250182e-05,1.1893965e-06
+plantvillage/raw/color/Potato___Early_blight/65f6e2f1-300b-42f0-bcc8-467753411947___RS_Early.B 7591.JPG,test,0,0,0.99361175,0.006344092,4.4161443e-05
+plantvillage/raw/color/Potato___Early_blight/66c5930d-2169-4ec1-9919-28088d5447f7___RS_Early.B 8822.JPG,test,0,0,0.99936205,0.00062682765,1.105471e-05
+plantvillage/raw/color/Potato___Early_blight/677662b1-2c4e-4d93-b4fd-950815b9d2c8___RS_Early.B 8813.JPG,test,0,0,0.999941,5.5059438e-05,3.9706965e-06
+plantvillage/raw/color/Potato___Early_blight/686938d8-5fcc-4482-850f-0e8720206046___RS_Early.B 7769.JPG,test,0,0,0.99999905,9.536298e-07,5.9253167e-09
+plantvillage/raw/color/Potato___Early_blight/6bb48ab5-6f0d-4bd8-a3c0-bf2b6d5ed936___RS_Early.B 7281.JPG,test,0,0,0.9929224,0.007035648,4.1926058e-05
+plantvillage/raw/color/Potato___Early_blight/6cd05602-f131-47a3-a7ef-f328a13e4f1e___RS_Early.B 7079.JPG,test,0,0,0.99954516,0.00044879265,6.082582e-06
+plantvillage/raw/color/Potato___Early_blight/6f37a2b1-e63c-4d82-aec2-9ff036473867___RS_Early.B 7585.JPG,test,0,0,0.9979906,0.002008577,8.776471e-07
+plantvillage/raw/color/Potato___Early_blight/6f75cbf6-25c5-4b56-911d-c8a6ffa242d4___RS_Early.B 7914.JPG,test,0,0,0.9982108,0.0017891164,6.918654e-08
+plantvillage/raw/color/Potato___Early_blight/72f7fa2c-974f-42af-99c3-fd4739d64050___RS_Early.B 8772.JPG,test,0,0,0.99154186,0.0073719006,0.0010862267
+plantvillage/raw/color/Potato___Early_blight/73845010-b5b2-4604-8055-388c4222592a___RS_Early.B 6767.JPG,test,0,0,0.90982014,0.08987167,0.00030826696
+plantvillage/raw/color/Potato___Early_blight/7584a5b8-b701-4255-9dde-a60b6442cc37___RS_Early.B 9154.JPG,test,0,0,0.96487445,0.033866193,0.001259338
+plantvillage/raw/color/Potato___Early_blight/78313ae7-3589-4d23-a5b6-0457e500bd1a___RS_Early.B 6768.JPG,test,0,0,0.9972282,0.0026999435,7.174508e-05
+plantvillage/raw/color/Potato___Early_blight/7f0c3ad4-67f7-4a6e-81da-5cdbe1c5ff8b___RS_Early.B 8453.JPG,test,0,0,0.9152949,0.08379186,0.0009132559
+plantvillage/raw/color/Potato___Early_blight/7fb3dc5c-f90b-46fe-8eb6-2d21038976ff___RS_Early.B 7256.JPG,test,0,1,0.42357808,0.576322,9.989376e-05
+plantvillage/raw/color/Potato___Early_blight/83e334ee-bd8c-4aa5-bb8e-bc64d99bd5e2___RS_Early.B 7329.JPG,test,0,0,0.94897264,0.05090807,0.00011918639
+plantvillage/raw/color/Potato___Early_blight/8a9f0340-d5d1-479b-9dc5-d8df11685951___RS_Early.B 7024.JPG,test,0,0,0.9983419,0.0016519561,6.0468324e-06
+plantvillage/raw/color/Potato___Early_blight/8e384f1d-1a56-4fcc-8e06-a65ee86270a8___RS_Early.B 7278.JPG,test,0,0,0.97774315,0.021804225,0.00045255158
+plantvillage/raw/color/Potato___Early_blight/8f78af6a-aec1-4e63-a27b-bada4a56d636___RS_Early.B 7643.JPG,test,0,0,0.9879688,0.0120173255,1.3938831e-05
+plantvillage/raw/color/Potato___Early_blight/8ff3274d-02b2-4859-9415-982aa4ec7d8c___RS_Early.B 7465.JPG,test,0,0,0.9998418,0.00015791402,2.0284675e-07
+plantvillage/raw/color/Potato___Early_blight/900514b4-8768-4370-bc53-998e390644db___RS_Early.B 7788.JPG,test,0,0,0.9918216,0.008176097,2.2094582e-06
+plantvillage/raw/color/Potato___Early_blight/902d81fd-7e78-44b6-b71b-efa61e018c65___RS_Early.B 8100.JPG,test,0,0,0.9978586,0.0021414615,1.6030324e-08
+plantvillage/raw/color/Potato___Early_blight/93eaec77-3e91-415a-a029-c054a42c18aa___RS_Early.B 8296.JPG,test,0,0,0.99947923,0.0005206626,1.7458134e-07
+plantvillage/raw/color/Potato___Early_blight/94eb2aa6-7f9e-4a5a-b519-2106984e9a7d___RS_Early.B 8770.JPG,test,0,0,0.9483165,0.04994066,0.0017427552
+plantvillage/raw/color/Potato___Early_blight/95a4df95-bec8-4c93-bb07-48b0118f99be___RS_Early.B 7740.JPG,test,0,0,0.9981719,0.0018228891,5.127915e-06
+plantvillage/raw/color/Potato___Early_blight/96ab8c2b-9067-4af7-821c-b14a3c7e618f___RS_Early.B 8816.JPG,test,0,0,0.99725926,0.0026526516,8.804651e-05
+plantvillage/raw/color/Potato___Early_blight/993bc916-4517-45cf-a5bd-90ee95dd35fd___RS_Early.B 8452.JPG,test,0,0,0.99958223,0.0003878816,2.9952223e-05
+plantvillage/raw/color/Potato___Early_blight/9badd590-45ed-4636-9590-b12342ea8a84___RS_Early.B 6944.JPG,test,0,0,0.99986875,0.00012889713,2.401199e-06
+plantvillage/raw/color/Potato___Early_blight/9bef32f0-dc02-4223-a378-6a41c6bfc7a9___RS_Early.B 8444.JPG,test,0,0,0.999728,0.0001064747,0.00016554941
+plantvillage/raw/color/Potato___Early_blight/9c77f930-5d28-4b1f-8274-30c2c2dc82fb___RS_Early.B 8347.JPG,test,0,0,0.9997832,0.00021026589,6.564668e-06
+plantvillage/raw/color/Potato___Early_blight/9cb0c796-fde2-406b-87fe-3926b722f8f7___RS_Early.B 8300.JPG,test,0,0,0.9746962,0.02530239,1.3568795e-06
+plantvillage/raw/color/Potato___Early_blight/9cba8b9a-68a7-483a-bc77-6bacbbe7fc46___RS_Early.B 7588.JPG,test,0,0,0.9960621,0.003929371,8.511124e-06
+plantvillage/raw/color/Potato___Early_blight/9ce9c6dc-b20c-47f8-91e0-31886945c4bb___RS_Early.B 8094.JPG,test,0,0,0.8750957,0.12489611,8.16178e-06
+plantvillage/raw/color/Potato___Early_blight/9d2f37ae-aa02-4b04-b0cb-9fe125cfdbe2___RS_Early.B 7691.JPG,test,0,0,0.99955755,0.0004415218,9.55291e-07
+plantvillage/raw/color/Potato___Early_blight/9e092cd4-dcd4-4f9b-a901-48ac13a6deb0___RS_Early.B 8343.JPG,test,0,0,0.9997743,0.00022525746,5.043916e-07
+plantvillage/raw/color/Potato___Early_blight/a10b278a-fcce-4cf4-aada-254e89050be5___RS_Early.B 7524.JPG,test,0,0,0.9497231,0.049595352,0.00068156194
+plantvillage/raw/color/Potato___Early_blight/a3fe02f0-6d49-4e9a-ba9a-ac26e8b65ca9___RS_Early.B 7560.JPG,test,0,0,0.99955267,0.00042071458,2.6580854e-05
+plantvillage/raw/color/Potato___Early_blight/a4168403-2458-4f28-84f7-949050905878___RS_Early.B 8450.JPG,test,0,0,0.999972,2.5513062e-05,2.470985e-06
+plantvillage/raw/color/Potato___Early_blight/a5e73fd4-6d3e-4037-b440-f4e5234e4459___RS_Early.B 7645.JPG,test,0,0,0.90948373,0.09050805,8.23424e-06
+plantvillage/raw/color/Potato___Early_blight/a85029ca-881b-45a8-bb64-d8c77492a49d___RS_Early.B 8833.JPG,test,0,0,0.99999475,5.188109e-06,2.3096651e-09
+plantvillage/raw/color/Potato___Early_blight/aaa394b2-f7d5-41a5-97eb-acc4068ef72d___RS_Early.B 9155.JPG,test,0,0,0.9931484,0.0063294484,0.00052215916
+plantvillage/raw/color/Potato___Early_blight/ab0878eb-0310-4788-b2d7-14102cdd241e___RS_Early.B 7026.JPG,test,0,0,0.99228704,0.0074074063,0.00030551825
+plantvillage/raw/color/Potato___Early_blight/ab23a940-3124-4101-b562-08ca34a8334b___RS_Early.B 7790.JPG,test,0,0,0.98031884,0.0196415,3.959822e-05
+plantvillage/raw/color/Potato___Early_blight/ac40d7e9-e650-40f1-b894-22f495febefd___RS_Early.B 7276.JPG,test,0,0,0.9766703,0.017103361,0.006226249
+plantvillage/raw/color/Potato___Early_blight/af3bb3a3-e022-45f3-b209-6b3b53f13a47___RS_Early.B 7333.JPG,test,0,0,0.9506869,0.048681393,0.00063167524
+plantvillage/raw/color/Potato___Early_blight/b29e0fdf-c39f-4b3a-b12f-c693374f15cf___RS_Early.B 8820.JPG,test,0,0,0.99458295,0.005350217,6.68663e-05
+plantvillage/raw/color/Potato___Early_blight/b2b7758e-f201-4d9c-bc27-d53bb09b2dac___RS_Early.B 7025.JPG,test,0,0,0.99888736,0.0010572128,5.5498127e-05
+plantvillage/raw/color/Potato___Early_blight/b6b4aa28-edc4-4e9f-bc0d-bd4b0ec085a2___RS_Early.B 7559.JPG,test,0,0,0.99757344,0.0023862743,4.0354105e-05
+plantvillage/raw/color/Potato___Early_blight/b76550de-8e3a-46f1-b06f-6bd4ed3dc8a5___RS_Early.B 8456.JPG,test,0,0,0.9990553,0.00092848396,1.6196167e-05
+plantvillage/raw/color/Potato___Early_blight/b7712e86-f508-4485-8a42-5dd447f3b510___RS_Early.B 7103.JPG,test,0,0,0.9996024,0.00039638745,1.3199392e-06
+plantvillage/raw/color/Potato___Early_blight/b83aea19-9485-412f-808d-c0a590d75388___RS_Early.B 6951.JPG,test,0,0,0.9623813,0.03760316,1.5656118e-05
+plantvillage/raw/color/Potato___Early_blight/ba5dfd98-89d6-49d5-b398-beb05cb9d8ad___RS_Early.B 7824.JPG,test,0,0,0.99992526,7.207619e-05,2.5865909e-06
+plantvillage/raw/color/Potato___Early_blight/ba96aab6-adb5-4021-b6ad-3305f50aec12___RS_Early.B 7317.JPG,test,0,0,0.611719,0.3880746,0.00020634235
+plantvillage/raw/color/Potato___Early_blight/beb20b26-07f9-4215-8264-dca1283514ac___RS_Early.B 7644.JPG,test,0,0,0.9949418,0.005051237,7.0368988e-06
+plantvillage/raw/color/Potato___Early_blight/c0d9fcd4-79cb-43e4-82bc-1e48e9e2a572___RS_Early.B 7279.JPG,test,0,0,0.9927463,0.0071990574,5.4649565e-05
+plantvillage/raw/color/Potato___Early_blight/c10de41b-4c38-41c4-b278-600071051453___RS_Early.B 8093.JPG,test,0,0,0.89861465,0.10133701,4.8311023e-05
+plantvillage/raw/color/Potato___Early_blight/c3ce9bae-e62a-4dd9-afa0-f020c48b87cc___RS_Early.B 6704.JPG,test,0,0,0.99889874,0.0010151542,8.6139524e-05
+plantvillage/raw/color/Potato___Early_blight/c43a5fd7-c60c-4a04-9835-bd35b551ec44___RS_Early.B 6701.JPG,test,0,0,0.99720806,0.0027851926,6.826967e-06
+plantvillage/raw/color/Potato___Early_blight/c53efbea-fddd-481d-aec5-14fd3c3e1723___RS_Early.B 7796.JPG,test,0,0,0.9838448,0.016151631,3.5001847e-06
+plantvillage/raw/color/Potato___Early_blight/c5a12e34-99ea-443e-a67e-3f2651508773___RS_Early.B 7647.JPG,test,0,0,0.96240824,0.037591375,4.2538926e-07
+plantvillage/raw/color/Potato___Early_blight/c7067769-af82-46d6-8f42-d7a184e3f59a___RS_Early.B 7916.JPG,test,0,0,0.9779308,0.022069003,2.0381212e-07
+plantvillage/raw/color/Potato___Early_blight/c71ad6f9-6258-4602-84dc-ecf75296672c___RS_Early.B 7525.JPG,test,0,0,0.92291665,0.07665189,0.00043144723
+plantvillage/raw/color/Potato___Early_blight/ccec0636-2984-4164-aad7-34b1b84ec42b___RS_Early.B 7766.JPG,test,0,0,0.99998987,9.987408e-06,6.058783e-08
+plantvillage/raw/color/Potato___Early_blight/cd025ad0-9486-4ee6-b545-c9040dc4e1c7___RS_Early.B 8821.JPG,test,0,0,0.99925154,0.00074669096,1.7998227e-06
+plantvillage/raw/color/Potato___Early_blight/ce9d9a96-23cc-4d24-ab68-3932cba59ae2___RS_Early.B 7080.JPG,test,0,0,0.99864143,0.001321185,3.7398157e-05
+plantvillage/raw/color/Potato___Early_blight/cf3169aa-b842-46ed-bb1a-3e02b6858c86___RS_Early.B 7566.JPG,test,0,0,0.9934495,0.0060884887,0.00046195084
+plantvillage/raw/color/Potato___Early_blight/cf761f3d-755a-42b2-83cb-729443246c6a___RS_Early.B 7319.JPG,test,0,0,0.9791173,0.020877508,5.2293162e-06
+plantvillage/raw/color/Potato___Early_blight/cff1ed1b-51ec-4d44-ab1f-7a3dc1ec9ea9___RS_Early.B 7100.JPG,test,0,0,0.99955815,0.0004415463,2.8774724e-07
+plantvillage/raw/color/Potato___Early_blight/d031102c-679d-4323-a5ee-4c52ed2d5740___RS_Early.B 6947.JPG,test,0,0,0.9955942,0.0033018666,0.0011038803
+plantvillage/raw/color/Potato___Early_blight/d6ffc732-27cc-4391-9820-be9d386fb245___RS_Early.B 7032.JPG,test,0,0,0.9999169,7.894235e-05,4.131899e-06
+plantvillage/raw/color/Potato___Early_blight/d84ba2ee-6ef5-45b7-a15a-b677b99cd3f6___RS_Early.B 6772.JPG,test,0,0,0.99844474,0.0015521725,3.0445774e-06
+plantvillage/raw/color/Potato___Early_blight/d998c614-017c-4f90-8e39-f8c500d21218___RS_Early.B 8292.JPG,test,0,0,0.96662736,0.03335828,1.4256135e-05
+plantvillage/raw/color/Potato___Early_blight/d9b34eaa-9d54-41fe-9ea2-335fe0b572ee___RS_Early.B 7735.JPG,test,0,0,0.99812704,0.0018601082,1.28182255e-05
+plantvillage/raw/color/Potato___Early_blight/da3115aa-a34b-42b2-97a9-9a1922770c8d___RS_Early.B 6708.JPG,test,0,0,0.97690284,0.022345923,0.00075127184
+plantvillage/raw/color/Potato___Early_blight/da4c4f0f-ea7b-489a-8ac1-f8c63ff59bc4___RS_Early.B 8818.JPG,test,0,0,0.99998295,1.6998549e-05,5.8502874e-08
+plantvillage/raw/color/Potato___Early_blight/dc2775b9-e62e-4fe5-921f-e1cf5c4e2fe4___RS_Early.B 6942.JPG,test,0,0,0.998459,0.001408193,0.00013289007
+plantvillage/raw/color/Potato___Early_blight/dd875158-7897-4f5d-ada1-46e7e382ea96___RS_Early.B 7912.JPG,test,0,0,0.99560887,0.004391135,4.6415952e-08
+plantvillage/raw/color/Potato___Early_blight/ddc6aed7-43bd-49bc-88d0-6f942acb362a___RS_Early.B 7328.JPG,test,0,0,0.956764,0.042705927,0.0005301322
+plantvillage/raw/color/Potato___Early_blight/deb1d849-ecf2-4451-8ff7-ca6b0bbbf434___RS_Early.B 7677.JPG,test,0,0,0.99921525,0.00078197545,2.791392e-06
+plantvillage/raw/color/Potato___Early_blight/e0326fde-a613-4ec2-bc3b-e1d2154bdbcd___RS_Early.B 7679.JPG,test,0,0,0.9999428,5.7107532e-05,9.3061054e-08
+plantvillage/raw/color/Potato___Early_blight/e3007682-ad4b-4a62-b64d-ebb0c4537077___RS_Early.B 7772.JPG,test,0,0,0.99999154,7.5836037e-06,8.381105e-07
+plantvillage/raw/color/Potato___Early_blight/e6d7262c-803d-4346-a36d-4f384196e21c___RS_Early.B 6893.JPG,test,0,0,0.9990395,0.0009528969,7.5776625e-06
+plantvillage/raw/color/Potato___Early_blight/ec9a34ed-90de-417e-bf87-31e748c8c770___RS_Early.B 7968.JPG,test,0,0,0.9995565,0.00041536606,2.8123399e-05
+plantvillage/raw/color/Potato___Early_blight/ed78ac4f-ce50-4de8-b508-ad07b9d99176___RS_Early.B 7313.JPG,test,0,0,0.93163353,0.06746284,0.0009036872
+plantvillage/raw/color/Potato___Early_blight/edc5f476-dd30-4fab-a8a1-71faf6210420___RS_Early.B 7315.JPG,test,0,0,0.9778788,0.020191671,0.001929506
+plantvillage/raw/color/Potato___Early_blight/ede5199d-4bf1-4bd0-a460-2168350ed05a___RS_Early.B 8773.JPG,test,0,0,0.9994068,0.00058030296,1.2809202e-05
+plantvillage/raw/color/Potato___Early_blight/eec2262a-d16b-42e1-99bd-6891ef392988___RS_Early.B 7085.JPG,test,0,0,0.99989665,0.00010303604,3.544672e-07
+plantvillage/raw/color/Potato___Early_blight/ef5b06f0-4c81-4e47-9ec3-499af1571d9e___RS_Early.B 8455.JPG,test,0,0,0.9982803,0.0016937739,2.5945907e-05
+plantvillage/raw/color/Potato___Early_blight/efa2f117-a774-4fcc-8445-142742aa7816___RS_Early.B 7458.JPG,test,0,0,0.98428714,0.015712552,2.4233347e-07
+plantvillage/raw/color/Potato___Early_blight/f164ce92-d109-47ca-9f75-380a7f16155a___RS_Early.B 7104.JPG,test,0,0,0.99983907,0.00016078923,6.3560684e-08
+plantvillage/raw/color/Potato___Early_blight/f194debe-e829-4bfb-af09-681e50358f50___RS_Early.B 7739.JPG,test,0,0,0.9998392,0.00015077682,1.00027155e-05
+plantvillage/raw/color/Potato___Early_blight/f217f3ba-56fa-4f97-bf9a-07697e08e845___RS_Early.B 9161.JPG,test,0,0,0.9999274,7.242617e-05,1.0496816e-07
+plantvillage/raw/color/Potato___Early_blight/f2e7be26-b7d3-4e99-8630-8b1650192b02___RS_Early.B 7275.JPG,test,0,0,0.9834698,0.012826845,0.003703322
+plantvillage/raw/color/Potato___Early_blight/f3483bdf-7adf-40fe-b478-044b7c9daff2___RS_Early.B 7034.JPG,test,0,0,0.99998987,9.271102e-06,8.2661825e-07
+plantvillage/raw/color/Potato___Early_blight/f5ec7cce-c3cc-4b4a-b716-d70175b1dcd2___RS_Early.B 7520.JPG,test,0,0,0.9650558,0.034179017,0.000765098
+plantvillage/raw/color/Potato___Early_blight/f686133a-e89a-4242-a52d-02f32ffd5275___RS_Early.B 8295.JPG,test,0,0,0.99961424,0.00038252672,3.2527128e-06
+plantvillage/raw/color/Potato___Early_blight/f6d020f8-8578-4c96-afc2-a1e97adb1ea9___RS_Early.B 7521.JPG,test,0,0,0.7249385,0.27495077,0.00011071104
+plantvillage/raw/color/Potato___Early_blight/f813e04e-a4f1-4c7f-a56d-cf0829801acb___RS_Early.B 8836.JPG,test,0,0,0.99997425,2.5052266e-05,6.911606e-07
+plantvillage/raw/color/Potato___Early_blight/fc1ab935-21b3-42e7-a870-02fd71c5d845___RS_Early.B 6894.JPG,test,0,0,0.8882168,0.10369555,0.008087752
+plantvillage/raw/color/Potato___Early_blight/fc603fb2-e2a0-4990-8a75-0e4f80f40694___RS_Early.B 7584.JPG,test,0,0,0.9589409,0.04097976,7.938837e-05
+plantvillage/raw/color/Potato___Early_blight/fc73fc01-6a63-4b3b-bfed-74625c5b4b05___RS_Early.B 6945.JPG,test,0,0,0.9686391,0.030955585,0.00040535815
+plantvillage/raw/color/Potato___Early_blight/fc87399a-b45c-4b0f-a6c9-54f0e4f9d3c5___RS_Early.B 7277.JPG,test,0,0,0.94360906,0.04327056,0.013120325
+plantvillage/raw/color/Potato___Early_blight/fcbf4e6c-ba09-40f5-97c2-063bb20844bc___RS_Early.B 6938.JPG,test,0,0,0.9998111,0.0001857671,3.0707863e-06
+plantvillage/raw/color/Potato___Late_blight/0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB 4640.JPG,test,1,1,7.851746e-07,0.99999905,1.1942771e-07
+plantvillage/raw/color/Potato___Late_blight/00695906-210d-4a9d-822e-986a17384115___RS_LB 4026.JPG,test,1,1,0.0013515713,0.7565548,0.24209364
+plantvillage/raw/color/Potato___Late_blight/0085ef03-aec3-431a-99a1-de286e10c0cf___RS_LB 2949.JPG,test,1,1,0.0002923075,0.96983945,0.029868241
+plantvillage/raw/color/Potato___Late_blight/0114b195-844c-4978-93a9-b0d5aae010f1___RS_LB 2738.JPG,test,1,1,3.8480735e-05,0.9999609,5.628417e-07
+plantvillage/raw/color/Potato___Late_blight/0450570b-44d1-4290-956d-5d970164a2e2___RS_LB 5160.JPG,test,1,1,0.000295002,0.9993624,0.00034261914
+plantvillage/raw/color/Potato___Late_blight/04b964fd-7033-4cdf-88ef-b1acbcd8183a___RS_LB 2783.JPG,test,1,2,0.0006668094,0.42414752,0.57518566
+plantvillage/raw/color/Potato___Late_blight/04bbcc55-93d3-4a19-9137-8de036a8a4db___RS_LB 2647.JPG,test,1,1,2.7244421e-05,0.99555933,0.004413375
+plantvillage/raw/color/Potato___Late_blight/04ce7b2d-5e41-43c6-9e11-e1bc4f5e4cca___RS_LB 3224.JPG,test,1,1,1.959719e-05,0.9910432,0.008937222
+plantvillage/raw/color/Potato___Late_blight/04fe5855-ec9c-40b3-9893-ca8addc236bd___RS_LB 4913.JPG,test,1,1,0.029336909,0.89654243,0.074120626
+plantvillage/raw/color/Potato___Late_blight/06554e38-28ce-429d-b8e9-520e61e3c58f___RS_LB 2692.JPG,test,1,1,0.0035725439,0.6957094,0.30071807
+plantvillage/raw/color/Potato___Late_blight/140cad58-de9c-44b8-afb4-af5751e2e012___RS_LB 3247.JPG,test,1,1,3.9278824e-05,0.99995136,9.244585e-06
+plantvillage/raw/color/Potato___Late_blight/16e37160-9dca-4110-a914-955304e7daf5___RS_LB 3033.JPG,test,1,1,0.00029860728,0.99963224,6.905639e-05
+plantvillage/raw/color/Potato___Late_blight/17d846d2-f2b7-4ba2-847c-7561159334a3___RS_LB 2695.JPG,test,1,1,0.00076643704,0.7589928,0.24024071
+plantvillage/raw/color/Potato___Late_blight/19323229-6fdc-4231-bd3e-a46ddcff2111___RS_LB 3196.JPG,test,1,1,7.724093e-06,0.99966216,0.0003301294
+plantvillage/raw/color/Potato___Late_blight/19393f68-e96c-4c93-b4d1-39e1c54e53b1___RS_LB 4051.JPG,test,1,1,0.00091793964,0.8579582,0.14112386
+plantvillage/raw/color/Potato___Late_blight/1ab62af3-c0a5-4fab-bb62-e06d6f7ddb59___RS_LB 2908.JPG,test,1,1,0.00022466246,0.9997749,4.4207914e-07
+plantvillage/raw/color/Potato___Late_blight/1b8ae46e-1202-4715-8ad1-fd18046c42d3___RS_LB 3880.JPG,test,1,1,0.0038876664,0.99553597,0.000576449
+plantvillage/raw/color/Potato___Late_blight/1c207156-339d-4ec9-9153-9edb3bc95b5f___RS_LB 4833.JPG,test,1,1,0.005934189,0.9940002,6.570178e-05
+plantvillage/raw/color/Potato___Late_blight/1cd0b065-e637-4307-9e0a-9c20dc44cc59___RS_LB 4784.JPG,test,1,1,0.1364029,0.86359584,1.2435718e-06
+plantvillage/raw/color/Potato___Late_blight/1e3e04cc-3778-4d78-b8f9-d60faa0534b0___RS_LB 5246.JPG,test,1,1,9.279315e-06,0.99958616,0.00040458032
+plantvillage/raw/color/Potato___Late_blight/1e69b122-3920-4c4a-bfff-a18f3d6c3f89___RS_LB 4766.JPG,test,1,1,0.0009143244,0.99902034,6.534917e-05
+plantvillage/raw/color/Potato___Late_blight/2269e6d9-bb15-49f1-8349-2f0126165960___RS_LB 3197.JPG,test,1,1,0.00017143914,0.99977833,5.029862e-05
+plantvillage/raw/color/Potato___Late_blight/2425fba0-8d06-4f05-9d0c-258c39777a37___RS_LB 4915.JPG,test,1,1,0.009876827,0.9857443,0.004378934
+plantvillage/raw/color/Potato___Late_blight/265e32dc-44f3-40f8-8c5d-8bc223dd0f52___RS_LB 4859.JPG,test,1,1,0.0025536453,0.9974318,1.4482867e-05
+plantvillage/raw/color/Potato___Late_blight/2846161c-9ac0-4ef3-b563-aee344dac80d___RS_LB 4851.JPG,test,1,1,0.00037763896,0.99957746,4.486792e-05
+plantvillage/raw/color/Potato___Late_blight/296e6201-4b46-4449-9edb-c7659d36cf92___RS_LB 4052.JPG,test,1,2,0.00054468383,0.0134550845,0.98600024
+plantvillage/raw/color/Potato___Late_blight/29a30aec-e060-43f2-bd81-27d8ad1cebf2___RS_LB 4911.JPG,test,1,1,0.06616944,0.5960068,0.33782375
+plantvillage/raw/color/Potato___Late_blight/29d84246-f2a5-4c18-8ddc-2f2d38046ae2___RS_LB 2625.JPG,test,1,1,1.6328502e-05,0.9999598,2.3785444e-05
+plantvillage/raw/color/Potato___Late_blight/2af683b8-ad55-450d-9047-630b85a2d128___RS_LB 4614.JPG,test,1,1,0.00017021349,0.9998294,4.0320353e-07
+plantvillage/raw/color/Potato___Late_blight/2b974785-090d-4dae-81a2-ce3ebc2a1c68___RS_LB 4634.JPG,test,1,1,1.2015331e-06,0.9999981,7.36591e-07
+plantvillage/raw/color/Potato___Late_blight/2d736aa6-79a6-42b0-9e92-d859bcd72824___RS_LB 5244.JPG,test,1,1,3.6913585e-05,0.99994004,2.3022163e-05
+plantvillage/raw/color/Potato___Late_blight/3112e625-f1d9-428b-a77e-23c6f28e44f8___RS_LB 3035.JPG,test,1,1,0.0016588746,0.99823135,0.00010978931
+plantvillage/raw/color/Potato___Late_blight/319335dc-6a48-4fe4-932b-326f1455f3cd___RS_LB 4703.JPG,test,1,1,0.0004076826,0.9995753,1.706909e-05
+plantvillage/raw/color/Potato___Late_blight/3221ccec-f264-4046-8252-77a8a357562b___RS_LB 4637.JPG,test,1,1,1.71528e-05,0.9999747,8.149029e-06
+plantvillage/raw/color/Potato___Late_blight/33551627-5824-42b9-9547-4df44590fee1___RS_LB 4848.JPG,test,1,1,0.00024378095,0.9972192,0.0025369367
+plantvillage/raw/color/Potato___Late_blight/33938ff2-ee2c-4571-96dd-6229a0cb4e0c___RS_LB 5184.JPG,test,1,1,0.002916281,0.9942688,0.0028148843
+plantvillage/raw/color/Potato___Late_blight/3456a2d1-59d1-4111-9cc8-16a6b12e973e___RS_LB 5249.JPG,test,1,1,0.0029539557,0.98877734,0.008268661
+plantvillage/raw/color/Potato___Late_blight/350662fe-0ebf-4e6b-9ff9-6ceaf9d22067___RS_LB 3877.JPG,test,1,1,0.04820918,0.94980353,0.001987208
+plantvillage/raw/color/Potato___Late_blight/35621849-08fd-442a-a94e-139b2657106e___RS_LB 4055.JPG,test,1,2,0.00048091,0.22809973,0.7714193
+plantvillage/raw/color/Potato___Late_blight/3888aab7-b07f-439b-80cc-c7f49004a67c___RS_LB 4156.JPG,test,1,1,0.00035488067,0.99964,5.079917e-06
+plantvillage/raw/color/Potato___Late_blight/38fa4c3b-0541-4d14-80e7-84a1153b9e5f___RS_LB 4713.JPG,test,1,1,0.00020993242,0.9993406,0.0004495165
+plantvillage/raw/color/Potato___Late_blight/3a728bc7-b08d-4a11-bb49-b25d803c3336___RS_LB 4074.JPG,test,1,1,0.037309345,0.95676756,0.005923187
+plantvillage/raw/color/Potato___Late_blight/3f0fd699-1ce7-437e-a899-662a51d59974___RS_LB 2904.JPG,test,1,1,1.434449e-05,0.99998546,2.297583e-07
+plantvillage/raw/color/Potato___Late_blight/420b4d84-d621-4a64-a8bd-30042f1a6609___RS_LB 2778.JPG,test,1,1,0.0003573768,0.9666813,0.032961328
+plantvillage/raw/color/Potato___Late_blight/42b19bb3-68b6-4c46-a626-f7480718360a___RS_LB 4686.JPG,test,1,1,0.0008443865,0.9991442,1.1460439e-05
+plantvillage/raw/color/Potato___Late_blight/42cd0719-199a-40a8-aaa0-228bb80e1832___RS_LB 4440.JPG,test,1,1,0.0010815681,0.99882525,9.310749e-05
+plantvillage/raw/color/Potato___Late_blight/430b0d0d-c0aa-4e5b-9826-34251466f735___RS_LB 4718.JPG,test,1,1,0.0017562456,0.9982134,3.0365294e-05
+plantvillage/raw/color/Potato___Late_blight/44722935-fb60-4ecf-8503-f8258aa4e3e7___RS_LB 3225.JPG,test,1,1,8.8841525e-06,0.99979335,0.00019776264
+plantvillage/raw/color/Potato___Late_blight/49835c13-105d-4afb-95dd-b4ee15f3d287___RS_LB 4099.JPG,test,1,1,0.14122556,0.858758,1.6501584e-05
+plantvillage/raw/color/Potato___Late_blight/50abdfe1-411f-4afe-8f78-1ffb7816792f___RS_LB 2694.JPG,test,1,2,0.00037283284,0.4142603,0.58536685
+plantvillage/raw/color/Potato___Late_blight/516099d5-5399-4d6e-916d-014a84a02a18___RS_LB 4118.JPG,test,1,1,0.013216762,0.93476707,0.052016236
+plantvillage/raw/color/Potato___Late_blight/51eb7a7a-99b4-47c4-be2f-2de9f4e5e985___RS_LB 5182.JPG,test,1,2,0.00084275054,0.23106709,0.7680902
+plantvillage/raw/color/Potato___Late_blight/551f74c9-3212-4a08-8f5e-a101b4195e1e___RS_LB 2593.JPG,test,1,1,1.6680968e-06,0.9999924,5.9942054e-06
+plantvillage/raw/color/Potato___Late_blight/5576794b-902c-4df2-ae8d-da30faa37d5d___RS_LB 4443.JPG,test,1,1,0.0017284587,0.99825627,1.5219664e-05
+plantvillage/raw/color/Potato___Late_blight/55987838-6174-4182-be76-78ddd50890fb___RS_LB 4714.JPG,test,1,1,4.6494006e-06,0.9999906,4.813697e-06
+plantvillage/raw/color/Potato___Late_blight/573c1cb5-fb43-4b19-886d-638a87bc134b___RS_LB 4007.JPG,test,1,1,0.11089319,0.8880417,0.0010650677
+plantvillage/raw/color/Potato___Late_blight/5a2996c9-ed8f-4c8d-bab3-b68a833b7811___RS_LB 4786.JPG,test,1,1,0.06105681,0.93853605,0.0004071899
+plantvillage/raw/color/Potato___Late_blight/5b816f46-32b8-4a67-9e73-760e3358bd06___RS_LB 3226.JPG,test,1,1,2.5291678e-05,0.99995244,2.2266144e-05
+plantvillage/raw/color/Potato___Late_blight/5e92b00d-92ed-4de5-b3f7-0d14a076cf02___RS_LB 4004.JPG,test,1,1,0.0018706432,0.99312216,0.005007125
+plantvillage/raw/color/Potato___Late_blight/63dc685e-676c-4c9c-8f83-8f54bc7d6139___RS_LB 4117.JPG,test,1,1,0.002597317,0.9910192,0.0063835555
+plantvillage/raw/color/Potato___Late_blight/668455c6-f7cf-4dc3-a4a8-858e7d4b55c9___RS_LB 3878.JPG,test,1,1,0.00011860769,0.9335711,0.06631019
+plantvillage/raw/color/Potato___Late_blight/6750f885-4754-4e76-91d0-a5e77c86e9fd___RS_LB 4865.JPG,test,1,1,0.004578948,0.9953933,2.7790038e-05
+plantvillage/raw/color/Potato___Late_blight/6fc1834e-7909-4177-9480-6cd9f23109b4___RS_LB 4023.JPG,test,1,2,0.0005406455,0.19228488,0.8071745
+plantvillage/raw/color/Potato___Late_blight/718aefec-0eba-48fe-9798-f45d3d24fade___RS_LB 4119.JPG,test,1,1,0.0004949859,0.98311317,0.01639176
+plantvillage/raw/color/Potato___Late_blight/71f6c664-3b77-45ef-a1de-e00685c78add___RS_LB 4441.JPG,test,1,1,9.745321e-05,0.99982566,7.6881115e-05
+plantvillage/raw/color/Potato___Late_blight/7260ba74-3187-4a62-8962-cbea92def2f2___RS_LB 4769.JPG,test,1,1,0.0006996948,0.99924064,5.9629492e-05
+plantvillage/raw/color/Potato___Late_blight/727dd407-7a8b-4edb-9697-726ae947bd63___RS_LB 2646.JPG,test,1,1,1.679772e-05,0.9993623,0.0006209582
+plantvillage/raw/color/Potato___Late_blight/762a9cd9-7da1-4885-b677-870da1e41768___RS_LB 2592.JPG,test,1,1,1.4201571e-05,0.99997616,9.691328e-06
+plantvillage/raw/color/Potato___Late_blight/76ee26db-ef55-43b9-9179-6b9ba15dc21a___RS_LB 4058.JPG,test,1,1,4.095848e-05,0.99977237,0.00018666647
+plantvillage/raw/color/Potato___Late_blight/77164347-18bd-4466-aca9-0f61e6a36468___RS_LB 4155.JPG,test,1,1,0.000250099,0.999749,8.675794e-07
+plantvillage/raw/color/Potato___Late_blight/77e2a857-e169-42f4-9886-708024781837___RS_LB 4705.JPG,test,1,1,0.017290557,0.95684606,0.025863403
+plantvillage/raw/color/Potato___Late_blight/77f5fdf0-42c5-4af9-92d8-366e6a3a2017___RS_LB 4071.JPG,test,1,1,0.034967534,0.964889,0.00014347682
+plantvillage/raw/color/Potato___Late_blight/792d4339-f459-4ef6-aef9-431c64c95cc1___RS_LB 3251.JPG,test,1,1,2.5472305e-05,0.9999678,6.647396e-06
+plantvillage/raw/color/Potato___Late_blight/793aaf75-3085-4bbb-bace-33a9593c3c94___RS_LB 4847.JPG,test,1,1,0.0001373566,0.99982256,4.0189974e-05
+plantvillage/raw/color/Potato___Late_blight/7b5a2c96-f276-477a-8e7e-3325b02719a7___RS_LB 4613.JPG,test,1,1,0.00064344355,0.99935204,4.5711417e-06
+plantvillage/raw/color/Potato___Late_blight/7c0ff85c-0a94-4ba3-9abf-010ba81a4780___RS_LB 4003.JPG,test,1,1,0.0048241983,0.9867758,0.008399873
+plantvillage/raw/color/Potato___Late_blight/7ce28b45-467c-4962-a030-f621b4bc76a8___RS_LB 2644.JPG,test,1,1,0.00060579093,0.98800373,0.011390532
+plantvillage/raw/color/Potato___Late_blight/7efcdebc-93be-4168-9965-2b2be46823d8___RS_LB 3249.JPG,test,1,1,0.00013881676,0.9998264,3.4791443e-05
+plantvillage/raw/color/Potato___Late_blight/805f68c3-b0a9-4072-8ef6-4c48d804e888___RS_LB 5159.JPG,test,1,1,6.553777e-06,0.999992,1.4423097e-06
+plantvillage/raw/color/Potato___Late_blight/8192a596-e2e9-4451-a33d-a92a26a739ee___RS_LB 2624.JPG,test,1,1,0.00023215449,0.99738973,0.0023781033
+plantvillage/raw/color/Potato___Late_blight/84559c6d-0589-4d8d-8fc3-a818b067f85c___RS_LB 4608.JPG,test,1,1,7.0084956e-05,0.99992955,3.709812e-07
+plantvillage/raw/color/Potato___Late_blight/84e85005-c647-4381-8762-c487074c9571___RS_LB 5186.JPG,test,1,1,0.0026645842,0.94907296,0.048262384
+plantvillage/raw/color/Potato___Late_blight/8797bc6a-f738-4caf-9569-797fdf28cd24___RS_LB 2903.JPG,test,1,1,2.0797506e-05,0.99997926,1.5513424e-09
+plantvillage/raw/color/Potato___Late_blight/889b0741-2110-47a9-a2d2-90194e5d7676___RS_LB 4787.JPG,test,1,0,0.7486198,0.2512384,0.0001417795
+plantvillage/raw/color/Potato___Late_blight/8cd26c99-237b-4910-98ae-3e930c760f56___RS_LB 4061.JPG,test,1,1,0.00015452487,0.9995371,0.0003083757
+plantvillage/raw/color/Potato___Late_blight/8eb5691c-0098-45f6-a782-e297ed340bc0___RS_LB 4153.JPG,test,1,1,0.0005189061,0.99948066,4.6346702e-07
+plantvillage/raw/color/Potato___Late_blight/8f634ae3-010a-4a08-aae9-2aa43bc73a0a___RS_LB 4069.JPG,test,1,1,0.09131298,0.7518318,0.15685517
+plantvillage/raw/color/Potato___Late_blight/90302aa5-644e-4857-b60f-92f6aed488fa___RS_LB 3246.JPG,test,1,1,0.0036294688,0.99628,9.047007e-05
+plantvillage/raw/color/Potato___Late_blight/908546cd-34b8-4502-ab09-0c5bb7c1d87b___RS_LB 4912.JPG,test,1,1,0.0022565192,0.9962261,0.0015174169
+plantvillage/raw/color/Potato___Late_blight/96879d98-11ca-40c7-9708-9ca8f235f407___RS_LB 2739.JPG,test,1,1,9.9135344e-05,0.999899,1.7907507e-06
+plantvillage/raw/color/Potato___Late_blight/96a70433-9204-4a41-acad-d39932559068___RS_LB 3200.JPG,test,1,1,0.0001397122,0.9998503,1.0048645e-05
+plantvillage/raw/color/Potato___Late_blight/98a806fd-2839-4069-b40b-08522c34ccdc___RS_LB 3032.JPG,test,1,1,0.00020615252,0.99638957,0.0034042525
+plantvillage/raw/color/Potato___Late_blight/9a726ce3-7b21-48de-b522-25d19f3c10e3___RS_LB 4765.JPG,test,1,1,3.3118835e-05,0.9999659,9.583993e-07
+plantvillage/raw/color/Potato___Late_blight/9c3ad8d7-58cb-4e7d-85c0-22f5cf105906___RS_LB 4680.JPG,test,1,1,0.0113213,0.98708284,0.001595858
+plantvillage/raw/color/Potato___Late_blight/a440233c-0ef8-408f-8ebb-1c12e8bc4464___RS_LB 4768.JPG,test,1,1,0.00018566095,0.9998117,2.60691e-06
+plantvillage/raw/color/Potato___Late_blight/a5aabda7-209a-4e1e-966c-de2a1ccc7869___RS_LB 5046.JPG,test,1,1,0.0053611435,0.9839212,0.010717778
+plantvillage/raw/color/Potato___Late_blight/a6b27bfe-0e60-4984-98ca-af4b2316dfff___RS_LB 3881.JPG,test,1,1,7.328626e-05,0.99953175,0.00039502658
+plantvillage/raw/color/Potato___Late_blight/aa246de3-c183-4133-b4a9-2eba3fe3ae56___RS_LB 2951.JPG,test,1,1,0.00014160997,0.9847344,0.015123969
+plantvillage/raw/color/Potato___Late_blight/ac42817b-71f9-4336-ad8b-bdfb4b27a64a___RS_LB 4782.JPG,test,1,1,0.22111344,0.778879,7.48868e-06
+plantvillage/raw/color/Potato___Late_blight/acd7a42b-15eb-40e4-823c-49eff6b4e95e___RS_LB 4636.JPG,test,1,1,1.4343977e-06,0.99999785,7.3124215e-07
+plantvillage/raw/color/Potato___Late_blight/aceeb511-1332-4d25-b9fe-64d53445396a___RS_LB 4837.JPG,test,1,1,0.0005421068,0.99945766,2.6815917e-07
+plantvillage/raw/color/Potato___Late_blight/b101bc59-5734-4c39-896f-de29d98b1dce___RS_LB 4702.JPG,test,1,1,0.002329278,0.99433774,0.0033329304
+plantvillage/raw/color/Potato___Late_blight/b14b93eb-5c1b-4df8-a30f-17afd953e7fc___RS_LB 4101.JPG,test,1,1,0.04483872,0.95515525,6.0198527e-06
+plantvillage/raw/color/Potato___Late_blight/b22a71a5-31a9-40c5-a3df-313e52748a61___RS_LB 4610.JPG,test,1,1,3.4681812e-05,0.9999653,5.113485e-08
+plantvillage/raw/color/Potato___Late_blight/b367b969-aec9-4555-9ea2-0a982b38be62___RS_LB 4682.JPG,test,1,1,0.00039971375,0.9994837,0.00011652563
+plantvillage/raw/color/Potato___Late_blight/b469e38c-ef99-4ed1-b294-1e65727138fb___RS_LB 4056.JPG,test,1,1,0.0016820363,0.80204844,0.19626954
+plantvillage/raw/color/Potato___Late_blight/b64e4518-147a-4a75-9f9b-33db8902aa12___RS_LB 3202.JPG,test,1,1,0.0008491683,0.9989502,0.00020066007
+plantvillage/raw/color/Potato___Late_blight/b86274d3-554a-495d-8304-76484e3c4d15___RS_LB 4442.JPG,test,1,1,0.00087898533,0.9989962,0.00012477857
+plantvillage/raw/color/Potato___Late_blight/b8b4064f-208a-46f9-b13e-5096fdbdb429___RS_LB 2591.JPG,test,1,1,3.3674908e-07,0.99998,1.9704823e-05
+plantvillage/raw/color/Potato___Late_blight/b9ad8d86-aadb-44b4-9bba-d6adb446afd7___RS_LB 5188.JPG,test,1,2,3.634298e-05,0.059914395,0.9400493
+plantvillage/raw/color/Potato___Late_blight/b9aecfc3-98d5-467a-8773-ee2905918c71___RS_LB 5161.JPG,test,1,1,8.957434e-05,0.9998098,0.000100593265
+plantvillage/raw/color/Potato___Late_blight/bb4aa884-a811-4229-bfc0-1df1e7330877___RS_LB 5049.JPG,test,1,1,0.0409843,0.94534963,0.013666066
+plantvillage/raw/color/Potato___Late_blight/bd586e94-fa36-4aed-be05-7a0028d40118___RS_LB 2650.JPG,test,1,1,6.4421197e-06,0.99994946,4.4061533e-05
+plantvillage/raw/color/Potato___Late_blight/bd94e2a1-d503-417b-8552-f252a5665476___RS_LB 4006.JPG,test,1,1,0.104308225,0.89429665,0.0013951753
+plantvillage/raw/color/Potato___Late_blight/be6b5fab-c3de-4d33-b7fc-87bf794d8705___RS_LB 4850.JPG,test,1,1,7.82285e-06,0.9999881,4.0811196e-06
+plantvillage/raw/color/Potato___Late_blight/bf6ce80d-ca31-4d72-b56a-dbd6e6f2847a___RS_LB 4022.JPG,test,1,2,0.014949322,0.37814635,0.6069043
+plantvillage/raw/color/Potato___Late_blight/c1389cbc-d327-478b-92b3-550c3210ed5a___RS_LB 4025.JPG,test,1,2,0.00046771183,0.4186934,0.58083886
+plantvillage/raw/color/Potato___Late_blight/c4263e49-60ed-4f6b-aa78-cc9f3117ce73___RS_LB 4100.JPG,test,1,1,0.0034790803,0.99650806,1.284424e-05
+plantvillage/raw/color/Potato___Late_blight/c66982eb-dd83-487a-98c6-2aefdf5d7be0___RS_LB 4683.JPG,test,1,1,0.0006738951,0.9992995,2.6557831e-05
+plantvillage/raw/color/Potato___Late_blight/c7adbae8-04db-489d-b9e6-c12de387d25c___RS_LB 2697.JPG,test,1,1,9.915174e-05,0.9239139,0.07598702
+plantvillage/raw/color/Potato___Late_blight/c84a1cfc-5e19-46df-a315-c7fb6a61e60f___RS_LB 4103.JPG,test,1,1,0.05169392,0.9482562,4.985406e-05
+plantvillage/raw/color/Potato___Late_blight/c970a188-e4e6-43cd-aff7-d0ac40d378dc___RS_LB 4834.JPG,test,1,1,0.020232238,0.9797602,7.539689e-06
+plantvillage/raw/color/Potato___Late_blight/ccdf64d2-81fe-429e-8041-05b5a9ce50c9___RS_LB 5052.JPG,test,1,1,0.0024415653,0.9218495,0.075708956
+plantvillage/raw/color/Potato___Late_blight/cd0b4621-eccd-434a-8bc1-d3a6d24a2f05___RS_LB 5250.JPG,test,1,1,0.00023537474,0.9997247,3.9962466e-05
+plantvillage/raw/color/Potato___Late_blight/d378a0c5-d275-44a4-9f00-f7f180270f4d___RS_LB 2781.JPG,test,1,1,9.644444e-05,0.9144336,0.085469864
+plantvillage/raw/color/Potato___Late_blight/d3cbf715-a2a3-4024-ac5d-c6ae21a77720___RS_LB 2735.JPG,test,1,1,1.1947719e-05,0.99998796,1.1726533e-07
+plantvillage/raw/color/Potato___Late_blight/d5f14365-91a1-41e4-95a5-9ae88c3ff4d6___RS_LB 5163.JPG,test,1,1,8.493882e-05,0.998197,0.001718076
+plantvillage/raw/color/Potato___Late_blight/d6a4ae30-77a6-458c-99e4-c817e7234aa3___RS_LB 4706.JPG,test,1,1,0.0005398026,0.9948953,0.004564986
+plantvillage/raw/color/Potato___Late_blight/d8580222-d6c2-4519-94f2-f59c2d613d8b___RS_LB 4158.JPG,test,1,1,0.000121320474,0.99986994,8.692452e-06
+plantvillage/raw/color/Potato___Late_blight/d94eae91-7d2e-4394-b892-8c8c7fa9cf11___RS_LB 4864.JPG,test,1,1,0.012886121,0.98430437,0.0028095494
+plantvillage/raw/color/Potato___Late_blight/dd36e5d1-434f-41ce-8f7b-6528e9adc77d___RS_LB 4060.JPG,test,1,1,3.1648515e-06,0.99999046,6.3683965e-06
+plantvillage/raw/color/Potato___Late_blight/dd55ba8d-a425-4b06-9996-bbf315d71e6e___RS_LB 2737.JPG,test,1,1,9.91702e-05,0.9998939,6.8827453e-06
+plantvillage/raw/color/Potato___Late_blight/df5eb1ff-9261-45ab-ae3f-bf942cdf1a72___RS_LB 2947.JPG,test,1,1,1.0640475e-06,0.99981207,0.00018684042
+plantvillage/raw/color/Potato___Late_blight/e19d0007-3013-419d-a46a-0b1919f05cc4___RS_LB 4057.JPG,test,1,1,1.1142683e-06,0.9999943,4.6697164e-06
+plantvillage/raw/color/Potato___Late_blight/e25a378e-0aa3-4ac6-b0b1-281a500b9502___RS_LB 4835.JPG,test,1,1,0.0104568545,0.9895377,5.3971016e-06
+plantvillage/raw/color/Potato___Late_blight/e2d4d58b-8754-4c63-b888-8355ddbcb989___RS_LB 4863.JPG,test,1,1,0.0031257875,0.99687284,1.4688127e-06
+plantvillage/raw/color/Potato___Late_blight/e36ccebd-29c6-466d-b46f-41fa38f6e9c0___RS_LB 5047.JPG,test,1,1,0.00031541142,0.9983557,0.0013289154
+plantvillage/raw/color/Potato___Late_blight/e9642678-b019-4ac2-a960-66fcccb2ccaa___RS_LB 2948.JPG,test,1,1,2.305328e-06,0.9998036,0.00019414866
+plantvillage/raw/color/Potato___Late_blight/ec53a246-df50-44c1-a87c-c8296f25f20c___RS_LB 4717.JPG,test,1,1,0.00050684053,0.9994265,6.672641e-05
+plantvillage/raw/color/Potato___Late_blight/ec5974a3-4c73-4129-a372-8ddec73eb246___RS_LB 3034.JPG,test,1,1,3.165993e-06,0.99999154,5.2366127e-06
+plantvillage/raw/color/Potato___Late_blight/ec958877-f479-4c8c-a947-3686039f8921___RS_LB 2587.JPG,test,1,1,0.0001582843,0.9998035,3.830586e-05
+plantvillage/raw/color/Potato___Late_blight/ee1e965f-2bee-4a7a-8356-1118c9e41cd3___RS_LB 4120.JPG,test,1,1,0.008075574,0.92999625,0.061928216
+plantvillage/raw/color/Potato___Late_blight/ef49abc4-4b8e-4438-88a9-b3acfdb52014___RS_LB 2623.JPG,test,1,1,8.9173324e-07,0.99996924,2.9889186e-05
+plantvillage/raw/color/Potato___Late_blight/f27d1c83-25e9-4ab8-8970-3ddfd2a4c6fc___RS_LB 3230.JPG,test,1,1,7.950001e-06,0.9999653,2.6651183e-05
+plantvillage/raw/color/Potato___Late_blight/f95a6bbd-39a3-48e7-a612-8833c2b7b3ff___RS_LB 2784.JPG,test,1,1,4.2439027e-05,0.9759724,0.023985084
+plantvillage/raw/color/Potato___Late_blight/fdb7d904-91df-4f00-85bd-0fb038723329___RS_LB 2628.JPG,test,1,1,1.6853658e-06,0.9999939,4.3629434e-06
+plantvillage/raw/color/Potato___Late_blight/fe3eb287-4bb0-4a6f-b50e-253370bd19dd___RS_LB 4073.JPG,test,1,1,0.014918869,0.98390996,0.0011712047
+plantvillage/raw/color/Potato___Late_blight/fe4bbe61-ddd7-464f-8aa6-e292b8686c70___RS_LB 2902.JPG,test,1,1,6.257332e-06,0.9999938,5.7802957e-08
+plantvillage/raw/color/Potato___healthy/04481ca2-f94c-457e-b785-1ac05800b7ec___RS_HL 1930.JPG,test,2,2,0.00018896407,0.008859407,0.99095166
+plantvillage/raw/color/Potato___healthy/1106c3fc-92cb-41a6-a6c6-8f08b9b45108___RS_HL 1914.JPG,test,2,2,5.7767666e-06,0.00035459636,0.99963963
+plantvillage/raw/color/Potato___healthy/111cd9d8-4d27-4225-be9e-d29b21cf56b9___RS_HL 5419.JPG,test,2,2,6.7409936e-05,0.07102468,0.92890793
+plantvillage/raw/color/Potato___healthy/144d2475-21ab-4bdc-a67c-9672a9b711e6___RS_HL 5376.JPG,test,2,2,6.031041e-07,0.003248508,0.99675095
+plantvillage/raw/color/Potato___healthy/163ada72-4288-4f85-a3c1-feed23c8d1de___RS_HL 1940.JPG,test,2,2,1.2495406e-05,0.0019727426,0.9980147
+plantvillage/raw/color/Potato___healthy/1b434c52-7be4-40c4-90d5-13220f1a3eba___RS_HL 5418.JPG,test,2,2,0.00010745288,0.07631634,0.9235762
+plantvillage/raw/color/Potato___healthy/2d98cbc8-cbe6-423c-b2ab-3f7f8bcea5d5___RS_HL 1945.JPG,test,2,2,9.814624e-05,0.0041141827,0.9957877
+plantvillage/raw/color/Potato___healthy/3a00204c-5e53-4e5d-95a6-f8819031744e___RS_HL 5420.JPG,test,2,2,0.0001631145,0.053881973,0.9459549
+plantvillage/raw/color/Potato___healthy/45bc0b37-ca59-4a89-8531-705af42a6fd5___RS_HL 1946.JPG,test,2,2,0.00026404485,0.0016132904,0.99812263
+plantvillage/raw/color/Potato___healthy/46b2555a-c0a6-48c2-af13-0816e147e4de___RS_HL 1943.JPG,test,2,2,4.3614855e-06,0.00049306866,0.99950254
+plantvillage/raw/color/Potato___healthy/533abd3a-3e1d-42d0-ae9c-5189282b78af___RS_HL 5369.JPG,test,2,2,2.256839e-06,0.003032014,0.9969657
+plantvillage/raw/color/Potato___healthy/762672f4-17e6-4fd6-84f1-3bcb091b3ca5___RS_HL 5417.JPG,test,2,2,9.752687e-06,0.0033634661,0.99662685
+plantvillage/raw/color/Potato___healthy/8665efd2-fa3d-45f8-b1c0-746c99fb7d1e___RS_HL 1924.JPG,test,2,2,3.9607497e-05,0.0051921764,0.99476826
+plantvillage/raw/color/Potato___healthy/a5050bde-febc-4931-b31d-45c9652df318___RS_HL 5373.JPG,test,2,2,1.17562e-05,0.0028530732,0.99713516
+plantvillage/raw/color/Potato___healthy/ad9b6cf4-e065-496d-91c7-5713ce14e19e___RS_HL 1926.JPG,test,2,2,6.1332657e-06,0.0016621707,0.9983317
+plantvillage/raw/color/Potato___healthy/b89db9d3-a413-4781-bc88-5f6c2085ab5f___RS_HL 1909.JPG,test,2,2,2.1616422e-06,0.00031536137,0.99968255
+plantvillage/raw/color/Potato___healthy/d1752ed4-a0a7-4075-917d-205c0e785dcf___RS_HL 1911.JPG,test,2,2,1.3141275e-05,0.0028863493,0.99710053
+plantvillage/raw/color/Potato___healthy/de9a8669-d437-40f0-aa56-fe2d8276a1e0___RS_HL 1910.JPG,test,2,2,0.00064460014,0.0022903096,0.9970651
+plantvillage/raw/color/Potato___healthy/e34e563f-7a4a-4b44-bdf2-b6f96cbcd929___RS_HL 5370.JPG,test,2,2,2.5140125e-06,0.0056087743,0.99438864
+plantvillage/raw/color/Potato___healthy/fd92bd9c-02cb-4599-8673-9316159504a1___RS_HL 1927.JPG,test,2,2,1.2570656e-05,0.00057090516,0.9994166
+plantdoc/train/Potato leaf early blight/00009.jpg,field,0,1,0.39117607,0.5666283,0.04219566
+plantdoc/train/Potato leaf early blight/0042241.jpg,field,0,0,0.99632686,0.0036655683,7.569371e-06
+plantdoc/train/Potato leaf early blight/0061.jpg,field,0,1,0.011773503,0.98820287,2.370124e-05
+plantdoc/train/Potato leaf early blight/1024_x_576_-_alternaria_early_infection_symptoms_spreading.jpg,field,0,0,0.99633455,0.0033254458,0.00034003574
+plantdoc/train/Potato leaf early blight/1024px-Phytophthora_infestans_potato_%27Dor%C3%A9%27%2C_aardappelziekte_Dor%C3%A9.jpg,field,0,1,0.24539725,0.75448984,0.00011294757
+plantdoc/train/Potato leaf early blight/1200px-Late_blight_on_potato_leaf_2.jpg,field,0,1,0.011888955,0.98809004,2.0993857e-05
+plantdoc/train/Potato leaf early blight/1573852-Early-Blight-e1515624612559.jpg,field,0,0,0.8415904,0.15837412,3.5551133e-05
+plantdoc/train/Potato leaf early blight/15hrt15a1f1.jpg,field,0,1,0.017806772,0.98213035,6.2860585e-05
+plantdoc/train/Potato leaf early blight/20080710-early%2Bblight%2Blesions%2Bwith%2Byellow%2Bhaloes.jpg,field,0,0,0.9958281,0.004111934,5.9935355e-05
+plantdoc/train/Potato leaf early blight/20100816earlyblight.jpg,field,0,0,0.99330235,0.006682948,1.464861e-05
+plantdoc/train/Potato leaf early blight/21-late%20blight-early%20symptoms%20potato.jpg,field,0,1,0.0057770647,0.9930634,0.001159523
+plantdoc/train/Potato leaf early blight/2643371-version%3D1.0%26t%3D1260361493000.jpg,field,0,0,0.9466115,0.04177412,0.011614368
+plantdoc/train/Potato leaf early blight/27013702151_95bd415ba9_o.jpg,field,0,0,0.72674584,0.27325293,1.1932465e-06
+plantdoc/train/Potato leaf early blight/2D1A9552.jpg,field,0,1,0.12931284,0.8618283,0.008858833
+plantdoc/train/Potato leaf early blight/2OBH_29_Gardening_early_blight.jpg,field,0,1,0.3637645,0.63623375,1.7605399e-06
+plantdoc/train/Potato leaf early blight/36-early-blight-concentric-rings.jpg,field,0,1,0.022068834,0.9779309,2.8194583e-07
+plantdoc/train/Potato leaf early blight/3785483636_d888419c98_o.jpg,field,0,1,0.025993522,0.973887,0.000119423974
+plantdoc/train/Potato leaf early blight/500px-Tomato_Early_Blight_Leaf.jpg,field,0,0,0.6362666,0.3636242,0.00010923418
+plantdoc/train/Potato leaf early blight/5688742112_147f33b89d_Phytophthora-Infestans.jpg,field,0,1,0.030607713,0.9693459,4.632159e-05
+plantdoc/train/Potato leaf early blight/80109626.jpg,field,0,1,0.00019969667,0.9997999,3.0573906e-07
+plantdoc/train/Potato leaf early blight/87A_Pot_Early.jpg,field,0,1,0.2812494,0.59481156,0.12393913
+plantdoc/train/Potato leaf early blight/AF_news_p4_p5_p6_Blight.jpg,field,0,1,0.0011943221,0.9985043,0.00030134304
+plantdoc/train/Potato leaf early blight/AGS-154646-S-5801.jpg,field,0,1,0.10857412,0.89047354,0.0009523399
+plantdoc/train/Potato leaf early blight/B2650214-Potato_leaf_blight-SPL.jpg,field,0,1,0.0006542654,0.99912816,0.00021755615
+plantdoc/train/Potato leaf early blight/Blght.jpg,field,0,1,0.00045948286,0.99954057,2.4445233e-08
+plantdoc/train/Potato leaf early blight/Blight-leaf-.jpg,field,0,1,0.37307182,0.6269143,1.3804432e-05
+plantdoc/train/Potato leaf early blight/Close-up-view-of-blight-lesion-on-leaf-of-potato-c-Blackthorn-Arable-615x346.jpg,field,0,1,0.07930887,0.8969942,0.023697002
+plantdoc/train/Potato leaf early blight/EB%20lesions1_opt.jpeg.jpg,field,0,0,0.99983275,0.00016726443,4.802103e-08
+plantdoc/train/Potato leaf early blight/Early%20Blight%20-%20Potatoes.ashx?w=350.jpg,field,0,0,0.66028625,0.33961982,9.3948205e-05
+plantdoc/train/Potato leaf early blight/Early-Blight-Leaves-56a348bf3df78cf7727cb35e.jpg,field,0,1,0.0013033255,0.9982424,0.00045436094
+plantdoc/train/Potato leaf early blight/Early-Blight-UK-A.jpg,field,0,0,0.8290868,0.1682015,0.00271171
+plantdoc/train/Potato leaf early blight/Early_Blight_of_Tomato177.jpg,field,0,1,0.0042474065,0.99575233,1.9064693e-07
+plantdoc/train/Potato leaf early blight/Early_blight_on_tomato_leaves_7871930010-Fairfax.jpg,field,0,1,0.009843093,0.9880987,0.0020582927
+plantdoc/train/Potato leaf early blight/IMG_0014.jpg,field,0,1,0.14702936,0.85181916,0.001151467
+plantdoc/train/Potato leaf early blight/IMG_0020.jpg,field,0,1,0.00012451426,0.98905355,0.010822018
+plantdoc/train/Potato leaf early blight/IMG_0022.jpg,field,0,1,0.17678027,0.8141245,0.009095204
+plantdoc/train/Potato leaf early blight/IMG_9055.JPG.jpg,field,0,0,0.92092335,0.07899509,8.1547274e-05
+plantdoc/train/Potato leaf early blight/Leaves-with-early-blight-need-to-be-removed-225x300.jpg,field,0,0,0.98843914,0.011479305,8.154517e-05
+plantdoc/train/Potato leaf early blight/PHYTIN23.img.jpg,field,0,0,0.9368758,0.05898697,0.0041371994
+plantdoc/train/Potato leaf early blight/Potato-Blight-Infecting-Leaves.jpg,field,0,1,0.00038890122,0.9995672,4.381465e-05
+plantdoc/train/Potato leaf early blight/Potato-Blight-on-Leaves.jpg,field,0,1,0.16843326,0.83143115,0.0001355523
+plantdoc/train/Potato leaf early blight/Potato-blight-leaves-B.jpg,field,0,0,0.91679716,0.08319527,7.578623e-06
+plantdoc/train/Potato leaf early blight/Potato-blight-on-leaf.jpg,field,0,1,8.516272e-05,0.9999114,3.5121868e-06
+plantdoc/train/Potato leaf early blight/Potato-earlyblight2.jpg,field,0,1,0.0009417145,0.9550186,0.044039723
+plantdoc/train/Potato leaf early blight/Potato_Blight_Leaf.jpg,field,0,1,8.273237e-05,0.9999168,5.2748817e-07
+plantdoc/train/Potato leaf early blight/Potato_Early_Blight_%26_Late_Blight.jpg,field,0,1,0.00460493,0.9870515,0.008343509
+plantdoc/train/Potato leaf early blight/a_solani.jpg,field,0,0,0.95740014,0.04259786,1.957278e-06
+plantdoc/train/Potato leaf early blight/agriculture-potato-early-blight-leaf-symptoms-on-a-potato-leaf-caused-picture-id586884353.jpg,field,0,1,0.0860953,0.9138141,9.056682e-05
+plantdoc/train/Potato leaf early blight/alternaria%20%2824%29.JPG.jpg,field,0,0,0.9996891,0.0003105254,4.0571098e-07
+plantdoc/train/Potato leaf early blight/backus-045-potato-blight.jpg,field,0,1,0.00083671935,0.999114,4.9310285e-05
+plantdoc/train/Potato leaf early blight/blight-2x.jpg,field,0,1,0.0094770165,0.99051595,7.1418613e-06
+plantdoc/train/Potato leaf early blight/blight-leaf-top.jpg,field,0,0,0.5522762,0.44772363,1.6943146e-07
+plantdoc/train/Potato leaf early blight/blighted-potatoe-leave.jpg,field,0,0,0.9711487,0.02884633,4.9774117e-06
+plantdoc/train/Potato leaf early blight/cq5dam.web.16-9.8.jpg,field,0,0,0.99997365,2.6326894e-05,1.5387536e-09
+plantdoc/train/Potato leaf early blight/early%20blight.tom_.jpg,field,0,0,0.9882139,0.011769531,1.6526401e-05
+plantdoc/train/Potato leaf early blight/early-blight-2.jpg,field,0,0,0.99999213,6.9824905e-06,8.146066e-07
+plantdoc/train/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-ACG5WF.jpg,field,0,0,0.7572751,0.24272367,1.2986168e-06
+plantdoc/train/Potato leaf early blight/early-blight-closeup-NCSU.jpg,field,0,0,0.9681862,0.031810954,2.8746874e-06
+plantdoc/train/Potato leaf early blight/early-blight-cmyk-opt.jpeg.jpg,field,0,1,0.073087245,0.9267215,0.00019125719
+plantdoc/train/Potato leaf early blight/early-blight-courtesy-Melanson-MS-State-U-Ext-Bugwood.jpg,field,0,0,0.9240408,0.075178795,0.00078027864
+plantdoc/train/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-by9j8r.jpg,field,0,0,0.9939855,0.0037294845,0.0022851725
+plantdoc/train/Potato leaf early blight/early-blight-or-targfet-spot-alternaria-solani-lesions-on-a-tomato-ACG8W6.jpg,field,0,1,1.5075276e-06,0.99996483,3.3607022e-05
+plantdoc/train/Potato leaf early blight/early-blight-potatoes.jpg,field,0,0,0.9995658,0.00023254986,0.00020161974
+plantdoc/train/Potato leaf early blight/early-blight-septoria-ls-fig-1.jpg,field,0,0,0.505119,0.4901785,0.004702443
+plantdoc/train/Potato leaf early blight/early_blight1.jpg,field,0,1,0.0017939033,0.9977247,0.00048131644
+plantdoc/train/Potato leaf early blight/earlyblight21.jpg,field,0,0,0.970355,0.029639246,5.7293128e-06
+plantdoc/train/Potato leaf early blight/eb2.jpg,field,0,0,0.9032345,0.08907355,0.007691934
+plantdoc/train/Potato leaf early blight/f1078eef6945e3430829706f84bf70c0.jpg,field,0,1,0.002472274,0.9967123,0.00081545534
+plantdoc/train/Potato leaf early blight/f204d9b6516c961f48502e0b7ae3f746.jpg,field,0,0,0.9955218,0.0044772574,1.0069001e-06
+plantdoc/train/Potato leaf early blight/fac66s01a.jpg,field,0,1,0.03318481,0.9638045,0.0030106567
+plantdoc/train/Potato leaf early blight/fac66s01h.jpg,field,0,1,0.17600189,0.8221551,0.0018429569
+plantdoc/train/Potato leaf early blight/fi000294.jpg,field,0,1,0.18699232,0.8119004,0.0011073737
+plantdoc/train/Potato leaf early blight/home-design.jpg,field,0,0,0.9993376,0.0006624184,2.5209006e-09
+plantdoc/train/Potato leaf early blight/maxresdefault.jpg,field,0,1,0.04677759,0.94055784,0.012664599
+plantdoc/train/Potato leaf early blight/pe-mi-lateblightleaf.jpg,field,0,0,0.61829513,0.3514879,0.030216916
+plantdoc/train/Potato leaf early blight/potato-blight-damage-on-leaves-caused-by-fungus-phytophthora-picture-id505322893.jpg,field,0,0,0.8270239,0.17240645,0.00056969054
+plantdoc/train/Potato leaf early blight/potato-blight-leaf.jpg,field,0,1,5.144749e-05,0.9995629,0.00038558047
+plantdoc/train/Potato leaf early blight/potato-blight-phytophora-infestans-close-up-of-infected-leaf-showing-A60HXN.jpg,field,0,0,0.9953093,0.004690142,5.539666e-07
+plantdoc/train/Potato leaf early blight/potato-blight-phytophora-infestans-close-up-of-infected-leaf-showing-a60hxn.jpg,field,0,0,0.9977697,0.0022267262,3.6050747e-06
+plantdoc/train/Potato leaf early blight/potato-blight-phytophora-infestans-close-up-of-infected-leaf-top-surface-a60hxg.jpg,field,0,0,0.81149054,0.18844551,6.3909705e-05
+plantdoc/train/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-bmmrxd.jpg,field,0,1,0.045457486,0.88914657,0.06539595
+plantdoc/train/Potato leaf early blight/potato-blight-phytophthora-infestans-showing-infected-leaf-top-surface-bmmrtd.jpg,field,0,1,0.0060965614,0.99378335,0.00011995777
+plantdoc/train/Potato leaf early blight/potato-blight-showing-on-potato-plant-leaves-KJ70DB.jpg,field,0,1,0.4219243,0.577953,0.00012269804
+plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-discreet-lesions-on-a-potato-BY651F.jpg,field,0,1,0.0066612074,0.99046516,0.0028736265
+plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-X96EFD.jpg,field,0,0,0.98669225,0.013183942,0.00012374605
+plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesions-on-a-potato-leaf-by650f.jpg,field,0,0,0.6534076,0.3465484,4.4024535e-05
+plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesions-on-potato-leaf-XDF64E.jpg,field,0,1,0.00080045586,0.9991897,9.876385e-06
+plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-target-spot-lesion-on-a-potato-leaf-x63fwh.jpg,field,0,1,0.0014325728,0.9950293,0.003538266
+plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-target-spot-lesions-on-a-by64yw.jpg,field,0,0,0.7252834,0.27464107,7.554033e-05
+plantdoc/train/Potato leaf early blight/potato-early-blight-lesion-on-a-potato-leaf-picture-id81781211.jpg,field,0,1,0.012901959,0.9644915,0.0226065
+plantdoc/train/Potato leaf early blight/potato_alternaria_03_zoom.jpg,field,0,0,0.9999198,8.013742e-05,1.0733511e-07
+plantdoc/train/Potato leaf early blight/potato_alternaria_04_zoom.jpg,field,0,1,0.16078651,0.8391921,2.1377642e-05
+plantdoc/train/Potato leaf early blight/potato_early-blight_01_zoom.jpg,field,0,0,0.5031623,0.49683672,9.317624e-07
+plantdoc/train/Potato leaf early blight/potato_early-blight_02_zoom.jpg,field,0,1,0.009784917,0.97108454,0.019130534
+plantdoc/train/Potato leaf early blight/potato_early-blight_03_zoom.jpg,field,0,0,0.98365456,0.016006837,0.00033862595
+plantdoc/train/Potato leaf early blight/potato_early-blight_04_zoom.jpg,field,0,1,0.006441778,0.96448994,0.029068245
+plantdoc/train/Potato leaf early blight/potato_early-blight_05_zoom.jpg,field,0,0,0.9997899,0.00017549835,3.4695382e-05
+plantdoc/train/Potato leaf early blight/potato_early-blight_06_zoom.jpg,field,0,0,0.9993224,0.0006773554,2.8221416e-07
+plantdoc/train/Potato leaf early blight/potatoaltkc.jpg,field,0,1,0.047238126,0.95276165,2.1798601e-07
+plantdoc/train/Potato leaf early blight/potatoearlyblight.jpg,field,0,0,0.72439253,0.27517143,0.00043607905
+plantdoc/train/Potato leaf early blight/potatoearlyblightcloseup_pdc.jpg,field,0,0,0.56867737,0.431318,4.6529735e-06
+plantdoc/train/Potato leaf early blight/potatolb_full_leafx1200.jpg,field,0,1,1.2396317e-05,0.9927914,0.007196161
+plantdoc/train/Potato leaf early blight/potatolb_small_leaf_lesionx1200.jpg,field,0,1,0.0026616666,0.995105,0.0022332126
+plantdoc/train/Potato leaf late blight/22-late%20blight-advanced%20symptoms%20potato.jpg,field,1,1,0.15339424,0.8429985,0.0036073183
+plantdoc/train/Potato leaf late blight/24847793510_7859b46a3d.jpg,field,1,0,0.90059245,0.09833261,0.001075034
+plantdoc/train/Potato leaf late blight/2619_600.jpg,field,1,1,0.0036634535,0.8861733,0.11016316
+plantdoc/train/Potato leaf late blight/286_1600.jpg,field,1,1,0.031727836,0.9659294,0.0023428274
+plantdoc/train/Potato leaf late blight/2976_1600.jpg,field,1,1,0.086299196,0.904531,0.009169733
+plantdoc/train/Potato leaf late blight/3720946948_339251cc94_z.jpg,field,1,1,0.0015456262,0.9984511,3.2568075e-06
+plantdoc/train/Potato leaf late blight/3782849713_398f3a1086_b.jpg,field,1,0,0.9988292,0.0010780679,9.273761e-05
+plantdoc/train/Potato leaf late blight/39-late-blight-mold.jpg,field,1,1,0.00019481436,0.9995778,0.00022737712
+plantdoc/train/Potato leaf late blight/4-late-blight-cmyk-opt.jpeg.jpg,field,1,1,0.30967844,0.382449,0.30787253
+plantdoc/train/Potato leaf late blight/4442_1600.jpg,field,1,1,0.00042884552,0.9995689,2.224244e-06
+plantdoc/train/Potato leaf late blight/460_1600.jpg,field,1,1,4.6745067e-06,0.99999523,6.0258785e-08
+plantdoc/train/Potato leaf late blight/6-13lateblightleavesMARY.jpg,field,1,0,0.91250694,0.08698529,0.0005078185
+plantdoc/train/Potato leaf late blight/6a00d8341c4fe353ef011571354632970c-800wi.jpg,field,1,1,0.13962407,0.8519144,0.008461517
+plantdoc/train/Potato leaf late blight/B2650062-Potato_late_blight-SPL.jpg,field,1,1,2.4934752e-06,0.9999975,3.4386187e-09
+plantdoc/train/Potato leaf late blight/B2750121-Potato_late_blight-SPL.jpg,field,1,1,5.829224e-08,1.0,1.8914109e-12
+plantdoc/train/Potato leaf late blight/Blog-3.jpg,field,1,1,0.0328878,0.8247372,0.14237499
+plantdoc/train/Potato leaf late blight/CzFxqKtWEAA4U3g.jpg,field,1,1,0.00013664541,0.9997584,0.000104844934
+plantdoc/train/Potato leaf late blight/IMG_0019.jpg,field,1,1,1.9638635e-06,0.99875665,0.0012415065
+plantdoc/train/Potato leaf late blight/IMG_5358.jpg,field,1,1,3.5319463e-05,0.9999497,1.5078692e-05
+plantdoc/train/Potato leaf late blight/IMG_5390.jpg,field,1,0,0.6087053,0.36499894,0.026295796
+plantdoc/train/Potato leaf late blight/IMG_5813-1024x768.jpg,field,1,1,8.314294e-05,0.9999167,9.596539e-08
+plantdoc/train/Potato leaf late blight/Jessore-potato-late-blight-8-2h2fdkl.jpg,field,1,1,0.22421308,0.7757761,1.084546e-05
+plantdoc/train/Potato leaf late blight/LB_potato_leaf_topside.jpg,field,1,1,0.0893909,0.9090761,0.0015330027
+plantdoc/train/Potato leaf late blight/Late+Blight+of+Potato+and+Tomato.jpg,field,1,1,0.0004289164,0.9995701,1.0075191e-06
+plantdoc/train/Potato leaf late blight/Late-Blight-336x437.jpg,field,1,1,0.0087027475,0.9889759,0.0023212957
+plantdoc/train/Potato leaf late blight/Late-Blight-56a34bc55f9b58b7d0d15210.jpg,field,1,1,2.8273225e-05,0.99993074,4.0968054e-05
+plantdoc/train/Potato leaf late blight/Late-blight-infected-potato-plants_2.jpg,field,1,0,0.9295478,0.06919329,0.0012589265
+plantdoc/train/Potato leaf late blight/Late-blight-leaves_261x240.jpg,field,1,0,0.9105543,0.07433999,0.0151056135
+plantdoc/train/Potato leaf late blight/Late-blight-on-leaf-email.jpg,field,1,0,0.96633685,0.031343557,0.0023196219
+plantdoc/train/Potato leaf late blight/Late-blight.jpg,field,1,1,0.12374033,0.73699063,0.13926901
+plantdoc/train/Potato leaf late blight/LateBlight02.jpg,field,1,0,0.85157317,0.14839563,3.1115742e-05
+plantdoc/train/Potato leaf late blight/LateBlight03.jpg,field,1,1,0.004026974,0.99570435,0.00026869788
+plantdoc/train/Potato leaf late blight/LateBlight13.jpg,field,1,1,0.018631516,0.9747867,0.006581815
+plantdoc/train/Potato leaf late blight/LateBlightFig3new.jpg,field,1,1,0.0040662694,0.9959312,2.4934407e-06
+plantdoc/train/Potato leaf late blight/Late_blight_on_potato_leaf.jpg,field,1,1,0.00013567597,0.999856,8.398342e-06
+plantdoc/train/Potato leaf late blight/Late_blight_on_potato_leaf_3-58bcf5055f9b58af5c27bf74.jpg,field,1,1,0.017682979,0.98231655,5.252332e-07
+plantdoc/train/Potato leaf late blight/Lateblight.jpg,field,1,0,0.9762798,0.021476343,0.0022438166
+plantdoc/train/Potato leaf late blight/Potato-Late-Blight-3-06202014.jpeg.jpg,field,1,1,0.035374016,0.9574986,0.0071273968
+plantdoc/train/Potato leaf late blight/Potato-late-blight-008.jpg,field,1,1,4.780472e-05,0.9999304,2.18476e-05
+plantdoc/train/Potato leaf late blight/Potato-late-blight-caused-by-Phytophthora-infestans_Q320.jpg,field,1,1,0.10294529,0.8925386,0.004516118
+plantdoc/train/Potato leaf late blight/Potato-late-blight-in-field-trial-1.jpg,field,1,1,0.43563822,0.56436145,3.2182447e-07
+plantdoc/train/Potato leaf late blight/Symptom_potato_late_blight.jpg,field,1,1,0.42585605,0.5736774,0.00046649808
+plantdoc/train/Potato leaf late blight/White-mould-potato-blight.jpg,field,1,1,0.004234587,0.995644,0.0001214354
+plantdoc/train/Potato leaf late blight/b3a52d4eda0deedc34260c4dee847a5b.jpg,field,1,0,0.9754067,0.024362179,0.00023119524
+plantdoc/train/Potato leaf late blight/blight-on-potato-leaves.jpg,field,1,1,0.106599756,0.88483363,0.008566627
+plantdoc/train/Potato leaf late blight/cropped-symptom_potato_late_blight.jpg,field,1,1,0.0019781326,0.9978543,0.00016754781
+plantdoc/train/Potato leaf late blight/d4fc0f56-da2e-4d7e-9a22-2430b562eeee.jpeg.jpg,field,1,0,0.9851526,0.012548931,0.0022984433
+plantdoc/train/Potato leaf late blight/dsc_8151s.jpg,field,1,1,0.016863666,0.9768072,0.006329161
+plantdoc/train/Potato leaf late blight/fi000293.jpg,field,1,1,0.008138558,0.9918194,4.2145202e-05
+plantdoc/train/Potato leaf late blight/fig1a_500.jpg,field,1,1,0.0077255853,0.94908226,0.04319207
+plantdoc/train/Potato leaf late blight/figure-7-gudmestad-opt.jpeg.jpg,field,1,1,0.09648323,0.89781636,0.005700373
+plantdoc/train/Potato leaf late blight/foliar_late_blight.jpg,field,1,1,0.11720249,0.87731695,0.005480515
+plantdoc/train/Potato leaf late blight/gcp_A-2_Late_Blight_of_potatoes_callout1.jpg,field,1,1,0.21048698,0.7879281,0.0015849709
+plantdoc/train/Potato leaf late blight/late-blight-leaf-figure1.jpg,field,1,1,0.015506064,0.9844544,3.9551167e-05
+plantdoc/train/Potato leaf late blight/late-blight-leaf.jpg,field,1,1,0.3517345,0.6480704,0.00019511791
+plantdoc/train/Potato leaf late blight/late-blight-leaves.jpg,field,1,1,0.025578046,0.9664596,0.0079623
+plantdoc/train/Potato leaf late blight/late-blight-lesions-potato-leaf-miller-research-809.jpg,field,1,1,0.008366957,0.9916015,3.1486034e-05
+plantdoc/train/Potato leaf late blight/late-blight-midwest_twitter.jpg,field,1,1,0.005422982,0.985986,0.008590979
+plantdoc/train/Potato leaf late blight/late-blight-on-potato-leaf-550.jpg,field,1,0,0.9746362,0.02525067,0.0001131166
+plantdoc/train/Potato leaf late blight/late-blight-potato.jpg,field,1,1,0.045090664,0.9530467,0.0018626242
+plantdoc/train/Potato leaf late blight/late.jpg,field,1,1,0.001685545,0.99827623,3.821559e-05
+plantdoc/train/Potato leaf late blight/late_blight.jpg,field,1,1,0.019201638,0.9789348,0.0018636024
+plantdoc/train/Potato leaf late blight/late_blight_potato_leaf_500.jpg,field,1,1,0.021067133,0.97592473,0.0030080627
+plantdoc/train/Potato leaf late blight/lateblight1.JPG.jpg,field,1,1,3.37271e-05,0.9996319,0.0003344015
+plantdoc/train/Potato leaf late blight/lateblight2.JPG.jpg,field,1,1,0.00014887165,0.99984324,7.810456e-06
+plantdoc/train/Potato leaf late blight/lateblight8.jpg,field,1,1,0.38486442,0.6151254,1.0101263e-05
+plantdoc/train/Potato leaf late blight/lateblightleaf.jpg,field,1,1,0.031113056,0.9673295,0.0015574215
+plantdoc/train/Potato leaf late blight/lateblightlesions_1.jpg,field,1,0,0.998451,0.0014674633,8.1578044e-05
+plantdoc/train/Potato leaf late blight/lb4_l.jpg,field,1,1,0.0024692002,0.99748397,4.6838464e-05
+plantdoc/train/Potato leaf late blight/lb7_l.jpg,field,1,1,0.0007028969,0.99929476,2.4303376e-06
+plantdoc/train/Potato leaf late blight/phytophthora-infestans-late-blight-or-potato-blight-on-the-haulm-of-E29H6G.jpg,field,1,1,0.0027416458,0.9972264,3.184161e-05
+plantdoc/train/Potato leaf late blight/phytophthora-infestans-late-blight-or-potato-blight-on-the-haulm-of-EHW1RD.jpg,field,1,1,0.0001402972,0.9998592,5.333283e-07
+plantdoc/train/Potato leaf late blight/phytophthora-infestans-potato-blight-first-foliar-symptoms-on-solanum-EJKRCK.jpg,field,1,1,0.17752998,0.8195909,0.0028791288
+plantdoc/train/Potato leaf late blight/potato-blight-phytophora-infestans-close-up-of-infected-leaf-top-surface-A60HXG.jpg,field,1,1,0.17920409,0.82068574,0.00011013273
+plantdoc/train/Potato leaf late blight/potato-late-blight-phytophthora-infestans-lesions-on-potato-foliage-X4XJF4.jpg,field,1,1,0.015288793,0.98420656,0.00050461746
+plantdoc/train/Potato leaf late blight/potato-late-blight-phytophthora-infestans-lesions-on-potato-foliage-a1w19k.jpg,field,1,1,0.089948215,0.90795785,0.0020939265
+plantdoc/train/Potato leaf late blight/potato-late-blight-phytophthora-infestans-necrotic-disease-lesions-B7DEW3.jpg,field,1,1,1.8179973e-05,0.9999788,2.9375144e-06
+plantdoc/train/Potato leaf late blight/potato-late-blight-phytophthora-infestans-necrotic-disease-lesions-B7G2EC.jpg,field,1,1,0.27109402,0.5732971,0.15560885
+plantdoc/train/Potato leaf late blight/potato-late-blight-symptom-on-leaves-PGB5H9.jpg,field,1,1,0.30806687,0.68912953,0.0028035955
+plantdoc/train/Potato leaf late blight/potato-late-blight-symptom-on-leaves-PGB5NJ.jpg,field,1,0,0.8673347,0.13216135,0.00050395867
+plantdoc/train/Potato leaf late blight/potato-solanum-tuberosum-late-blight.jpg,field,1,1,0.1966582,0.8030797,0.00026197985
+plantdoc/train/Potato leaf late blight/potato_late-blight_02_zoom.jpg,field,1,0,0.84398234,0.14520189,0.010815745
+plantdoc/train/Potato leaf late blight/potato_late-blight_05_zoom.jpg,field,1,1,0.005461006,0.99452305,1.5911759e-05
+plantdoc/train/Potato leaf late blight/potato_late-blight_07_zoom.jpg,field,1,1,0.00010324315,0.9997036,0.00019315732
+plantdoc/train/Potato leaf late blight/potato_late-blight_08_zoom.jpg,field,1,1,4.9674643e-05,0.9999496,7.209835e-07
+plantdoc/train/Potato leaf late blight/potato_ocw_botrytis-lateblight.jpg,field,1,1,0.012676178,0.98731685,7.026444e-06
+plantdoc/train/Potato leaf late blight/potato_ocw_lateblight-earlyblight.jpg,field,1,1,0.007897895,0.9921014,6.8571387e-07
+plantdoc/train/Potato leaf late blight/potatolb_branchx500.jpg,field,1,1,0.02526374,0.9660193,0.008717016
+plantdoc/train/Potato leaf late blight/potatolb_symptoms_meg-cornell_300x225.jpg,field,1,1,0.0036561303,0.99571484,0.0006289799
+plantdoc/train/Potato leaf late blight/potatolb_upper_leafcux1200.jpg,field,1,1,2.928699e-07,0.99999976,8.425065e-09
+plantdoc/train/Potato leaf late blight/wur-late-blight-in-potato-809.jpg,field,1,0,0.99923265,0.0006941588,7.330746e-05
+plantdoc/test/Potato leaf early blight/3023.jpg,field,0,1,0.016415356,0.9833788,0.00020589566
+plantdoc/test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg,field,0,1,6.333354e-05,0.99988043,5.6310248e-05
+plantdoc/test/Potato leaf early blight/earlyblightpotato.jpg,field,0,1,0.24021985,0.75951105,0.00026906337
+plantdoc/test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg,field,0,1,3.6638405e-05,0.95013416,0.049829245
+plantdoc/test/Potato leaf early blight/potatobd001.jpg,field,0,0,0.5417466,0.4494631,0.008790283
+plantdoc/test/Potato leaf late blight/20090710-lateblight.jpg,field,1,1,0.0016777285,0.9939872,0.0043350803
+plantdoc/test/Potato leaf late blight/2540_600.jpg,field,1,1,0.13501942,0.8629006,0.002079983
+plantdoc/test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg,field,1,1,0.22488776,0.77254754,0.0025646477
+plantdoc/test/Potato leaf late blight/LateBlight04.jpg,field,1,1,0.007964636,0.9726793,0.019356096
+plantdoc/test/Potato leaf late blight/potato-late-blight.jpg,field,1,1,0.00036386112,0.98869854,0.010937635

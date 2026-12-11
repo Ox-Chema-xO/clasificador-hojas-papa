@@ -1,0 +1,29 @@
+[project]
+name = "clasificador-hojas-papa"
+version = "0.1.0"
+description = "Clasificación de enfermedades en hojas de papa: del laboratorio (PlantVillage) al campo (PlantDoc)"
+readme = "README.md"
+requires-python = ">=3.10"
+# Sin TensorFlow: Colab ya lo trae con su CUDA, y reinstalarlo con pip puede romper la GPU.
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "pillow",
+    "imagehash",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+# Solo para la máquina local: `uv sync --extra local`.
+local = ["tensorflow>=2.16"]
+
+[dependency-groups]
+dev = ["jupytext"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/papa"]

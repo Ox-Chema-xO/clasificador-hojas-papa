@@ -67,25 +67,27 @@ Semillas: `utils.set_seed(seed)` fija `random`, `numpy` y el backend de Keras (`
 
 ## 3. Métricas (`metrics.py`)
 
-`evaluate(y_true, y_pred, labels) -> dict` con `accuracy, macro_f1, f1_<clase>, recall_<clase>, precision_<clase>, pct_pred_healthy`.
+`evaluate(y_true, y_pred, labels) -> dict` con `accuracy, macro_f1, macro_f1_2c, f1_<clase>, recall_<clase>, precision_<clase>, pct_pred_healthy`.
 
 - **Laboratorio (`test`):** `labels=[0, 1, 2]`.
-- **Campo (`field`):** `labels=[0, 1]`. El modelo sigue prediciendo 3 clases; si dice "sana" ante una hoja enferma, es un error. `pct_pred_healthy` = fracción de hojas enfermas predichas como sanas (el error más grave en agronomía).
-- **Caída** = macro-F1 de `test` restringida a {0, 1} − macro-F1 de `field`. Se comparan las mismas 2 clases.
-- Se reporta media ± desviación estándar sobre las 3 semillas.
+- **Campo (`field`):** `labels=[0, 1]`. El modelo sigue prediciendo 3 clases; si dice "sana" ante una hoja enferma, es un falso negativo de su clase. Las métricas de "sana" quedan en NaN.
+- `macro_f1_2c`: macro-F1 solo de {temprano, tardío}, calculada igual en todas las particiones.
+- `pct_pred_healthy`: fracción de hojas enfermas predichas como sanas (el error más grave en agronomía).
+- **Caída** = `macro_f1_2c(test) − macro_f1_2c(field)`, **por semilla**, y luego media ± desviación.
 
-## 4. Tabla de experimentos: `results/experiments.csv`
+## 4. Tabla de experimentos: `results/experiments/<exp_id>.csv`
 
-Una fila por (experimento, semilla, partición), escrita en modo append con `experiments.log_result(row)`:
+**Un CSV por experimento** (A y B nunca escriben el mismo archivo → sin conflictos de git). Una fila por (semilla, partición), en modo append, con `experiments.log_result(row)`; rechaza columnas desconocidas. Columnas (`experiments.COLUMNS`):
 
 ```
 timestamp, exp_id, etapa, modelo, input_size, augment, seed, split,
-accuracy, macro_f1, f1_early_blight, f1_late_blight, f1_healthy,
-recall_early_blight, recall_late_blight, recall_healthy, pct_pred_healthy,
-n_params, train_time_s, epochs_run, quick, notas
+accuracy, macro_f1, macro_f1_2c, f1_*, recall_*, precision_* (por clase),
+pct_pred_healthy, n_params, train_time_s, epochs_run, quick, notas
 ```
 
-`experiments.summary()` agrupa por `exp_id, split` → media ± desviación. Es la tabla del informe. Las filas con `quick=True` se excluyen del resumen.
+- `load_results()`: junta todos los CSV, excluye `quick` y, si un (exp, semilla, partición) se corrió varias veces, se queda con la última.
+- `summary()`: media y desviación por `exp_id, split` + número de semillas.
+- `results_table()`: **la tabla del informe**: F1 de prueba (3 y 2 clases), F1 de campo, caída y enfermas → sana, en formato "media ± desv.".
 
 ## 5. Figuras (`results/figures/`)
 
@@ -104,7 +106,7 @@ n_params, train_time_s, epochs_run, quick, notas
 # config.py (A)
 CLASSES, CLASS_TO_IDX, CLASS_NAMES_ES, CLASS_COLORS, FIELD_LABELS, PV_FOLDERS, PD_FOLDERS
 SEEDS, ACTIVE_SEEDS, SPLIT_SEED, SPLIT_FRACTIONS, PHASH_MAX_DIST, QUICK
-PROJECT_ROOT, DATA_DIR, RESULTS_DIR, FIG_DIR, MODELS_DIR, SPLITS_CSV, EXPERIMENTS_CSV
+PROJECT_ROOT, DATA_DIR, RESULTS_DIR, FIG_DIR, MODELS_DIR, SPLITS_CSV, EXPERIMENTS_DIR
 
 # utils.py (A)
 set_seed(seed: int) -> None
@@ -121,8 +123,10 @@ load_arrays(df, size: int) -> tuple[np.ndarray, np.ndarray]
 evaluate(y_true, y_pred, labels) -> dict
 
 # experiments.py (A)
-log_result(row: dict) -> None
+log_result(row: dict) -> None            # → results/experiments/<exp_id>.csv
+load_results(include_quick=False) -> pd.DataFrame
 summary() -> pd.DataFrame
+results_table() -> pd.DataFrame
 
 # baselines.py (A)
 border_pixels(X) -> np.ndarray           # [N, 24]

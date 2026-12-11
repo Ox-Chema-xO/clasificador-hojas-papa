@@ -9,7 +9,7 @@ Equipo de 2 personas (A y B), cada una con su propio Claude Code. Las tareas est
 - El issue que estás resolviendo: `gh issue view <n>`.
 
 ## Stack
-- Python ≥ 3.10, TensorFlow/Keras 3, scikit-learn, numpy, pandas, Pillow, imagehash, matplotlib; jupytext para el notebook.
+- Python 3.12 (como Colab; fijado en `.python-version`), TensorFlow/Keras 3, scikit-learn, numpy, pandas, Pillow, imagehash, matplotlib; jupytext para el notebook.
 - Entorno local con **uv**: `uv sync` (liviano, sin TensorFlow) o `uv sync --extra local` (con TensorFlow, para probar modelos en CPU).
 - Se entrena en **Colab (T4)**. En local solo se programa y se prueba con `PAPA_QUICK=1`.
 - Código en `src/papa/`. El notebook es delgado: solo llama a funciones de `papa`. Se edita `notebooks/proyecto_papa.py` (jupytext) y luego se regenera el `.ipynb`; no se edita el `.ipynb` a mano.
@@ -19,7 +19,7 @@ Equipo de 2 personas (A y B), cada una con su propio Claude Code. Las tareas est
 2. **PlantDoc (`field`) es solo prueba:** nunca se usa para entrenar, ajustar hiperparámetros ni hacer early stopping.
 3. Se selecciona con `val` y se reporta en `test` y `field`. Nunca se decide mirando `test`.
 4. **3 semillas** (`config.ACTIVE_SEEDS`) en cada experimento; se reporta media ± desviación.
-5. Cada resultado se registra con `experiments.log_result()`. Ningún número del informe sale de otro lado.
+5. Cada resultado se registra con `experiments.log_result()` (un CSV por experimento en `results/experiments/`). Ningún número del informe sale de otro lado.
 6. Métrica principal: macro-F1 y F1 por clase. La accuracy sola no basta, porque hay desbalance.
 7. Los modelos Keras reciben píxeles en [0, 255]; el preprocesamiento y la augmentation van **dentro** del modelo (SPEC §2).
 8. Todo dataset, modelo preentrenado o código ajeno se cita (SPEC §9).
@@ -48,7 +48,7 @@ Si necesitas tocar un archivo del otro, coméntalo antes en el issue.
 ```bash
 uv sync                                   # dependencias livianas
 uv sync --extra local                     # + TensorFlow (CPU) para probar modelos
-uv run python -c "import papa"            # comprobación rápida
-PAPA_QUICK=1 uv run python -m papa.data   # (issue #3) índice + dedupe + splits.csv
+uv run pytest -q                          # pruebas
+uv run python -m papa.data                # descarga + splits.csv + figuras 01–02
 uv run jupytext --to ipynb notebooks/proyecto_papa.py
 ```

@@ -17,6 +17,14 @@ FIG_DIR = RESULTS_DIR / "figures"
 MODELS_DIR = RESULTS_DIR / "models"
 SPLITS_CSV = RESULTS_DIR / "splits.csv"
 EXPERIMENTS_CSV = RESULTS_DIR / "experiments.csv"
+DATA_SOURCES_JSON = RESULTS_DIR / "data_sources.json"
+
+# --- Fuentes de datos ----------------------------------------------------------
+PV_REPO = "https://github.com/spMohanty/PlantVillage-Dataset"
+PD_REPO = "https://github.com/pratikkayal/PlantDoc-Dataset"
+PV_DIR = DATA_DIR / "plantvillage"
+PD_DIR = DATA_DIR / "plantdoc"
+IMG_EXTS = {".jpg", ".jpeg", ".png"}
 
 # --- Clases ----------------------------------------------------------------
 # El orden define los índices de las etiquetas: no cambiarlo.
@@ -32,7 +40,7 @@ PV_FOLDERS = {
     "Potato___Late_blight": "late_blight",
     "Potato___healthy": "healthy",
 }
-PD_FOLDERS = {  # nombres por confirmar al descargar (issue #2)
+PD_FOLDERS = {
     "Potato leaf early blight": "early_blight",
     "Potato leaf late blight": "late_blight",
 }

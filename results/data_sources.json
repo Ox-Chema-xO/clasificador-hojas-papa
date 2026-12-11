@@ -1,0 +1,74 @@
+{
+  "plantvillage": {
+    "repo": "https://github.com/spMohanty/PlantVillage-Dataset",
+    "commit": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+    "licencia": "CC BY-SA 3.0"
+  },
+  "plantdoc": {
+    "repo": "https://github.com/pratikkayal/PlantDoc-Dataset",
+    "commit": "5467f6012d78d1c446145d5f582da6096f852ae8",
+    "licencia": "CC BY 4.0"
+  },
+  "conteos": [
+    {
+      "fuente": "pv_color",
+      "carpeta": "Potato___Early_blight",
+      "clase": "early_blight",
+      "n": 1000
+    },
+    {
+      "fuente": "pv_color",
+      "carpeta": "Potato___Late_blight",
+      "clase": "late_blight",
+      "n": 1000
+    },
+    {
+      "fuente": "pv_color",
+      "carpeta": "Potato___healthy",
+      "clase": "healthy",
+      "n": 152
+    },
+    {
+      "fuente": "pv_segmented",
+      "carpeta": "Potato___Early_blight",
+      "clase": "early_blight",
+      "n": 1000
+    },
+    {
+      "fuente": "pv_segmented",
+      "carpeta": "Potato___Late_blight",
+      "clase": "late_blight",
+      "n": 1000
+    },
+    {
+      "fuente": "pv_segmented",
+      "carpeta": "Potato___healthy",
+      "clase": "healthy",
+      "n": 152
+    },
+    {
+      "fuente": "pd_train",
+      "carpeta": "Potato leaf early blight",
+      "clase": "early_blight",
+      "n": 109
+    },
+    {
+      "fuente": "pd_train",
+      "carpeta": "Potato leaf late blight",
+      "clase": "late_blight",
+      "n": 97
+    },
+    {
+      "fuente": "pd_test",
+      "carpeta": "Potato leaf early blight",
+      "clase": "early_blight",
+      "n": 8
+    },
+    {
+      "fuente": "pd_test",
+      "carpeta": "Potato leaf late blight",
+      "clase": "late_blight",
+      "n": 8
+    }
+  ]
+}

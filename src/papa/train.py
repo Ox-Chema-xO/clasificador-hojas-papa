@@ -46,7 +46,19 @@ EXPERIMENTS: dict[str, ExpConfig] = {
     "E2": ExpConfig(builder=lambda: models.build_mlp(64), input_size=64,
                     etapa="MLP", modelo="MLP (512-128)", lr=1e-4, epochs=50,
                     notas="lr=1e-4 elegido con val (1e-3 inestable)"),
-    # E3–E6: issue #7 y #12 (B).
+    "E3": ExpConfig(builder=lambda: models.build_cnn(128, augment=False), input_size=128,
+                    etapa="CNN propia", modelo="CNN 4 bloques"),
+    "E4": ExpConfig(builder=lambda: models.build_cnn(128, augment=True), input_size=128,
+                    etapa="Augmentation", modelo="CNN 4 bloques + augmentation", augment=True),
+    # Fase 1 (10 épocas): solo la cabeza. Fase 2 (10): últimas 30 capas con lr bajo,
+    # para ajustar sin destruir lo aprendido en ImageNet.
+    "E5": ExpConfig(builder=lambda: models.build_mobilenet(224, augment=True), input_size=224,
+                    etapa="Transfer learning", modelo="MobileNetV2 (ImageNet) + augmentation",
+                    augment=True, epochs=10, finetune_epochs=10),
+    # Extra (#12): igual que E5, pero entrenado con las hojas sin fondo.
+    "E6": ExpConfig(builder=lambda: models.build_mobilenet(224, augment=True), input_size=224,
+                    etapa="Sesgo de fondo", modelo="MobileNetV2 entrenada sin fondo",
+                    augment=True, epochs=10, finetune_epochs=10, segmented=True),
 }
 
 

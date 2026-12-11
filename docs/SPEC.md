@@ -49,7 +49,7 @@ Particiones fijas (`splits.csv`). **Semillas de modelo `SEEDS = [0, 1, 2]`**: ca
 | Id | Etapa | Modelo | Entrada | Detalle |
 |---|---|---|---|---|
 | E0 | Sesgo | Regresión logística | 8 píxeles del borde (4 esquinas + 4 puntos medios de los lados) = 24 valores, imagen 256×256 | Réplica de Noyan (2022). Si supera claramente el azar (33 %), el fondo delata la clase |
-| E1a | Línea base | Regresión logística | Píxeles 32×32×3 aplanados y estandarizados | `max_iter=2000`, `class_weight='balanced'` |
+| E1a | Línea base | Regresión logística | Píxeles 32×32×3 aplanados y estandarizados (escalador ajustado solo con train) | `max_iter=2000`, `class_weight='balanced'`; C elegido con val entre {0.01, 0.1, 1} (también en E0). Su optimizador es determinista: las 3 semillas dan el mismo resultado (desv. 0) |
 | E1b | Línea base | Random forest | ídem | 300 árboles, `class_weight='balanced'` |
 | E2 | MLP | MLP (Keras) | 64×64 | Flatten → Dense 512 ReLU → Dropout 0.3 → Dense 128 ReLU → Dropout 0.3 → softmax 3 |
 | E3 | CNN propia | CNN desde cero | 128×128 | 4 bloques [Conv3×3 → BN → ReLU → MaxPool], 32-64-128-128 filtros → GAP → Dropout 0.4 → softmax 3 |

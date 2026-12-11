@@ -16,7 +16,9 @@ RESULTS_DIR = PROJECT_ROOT / "results"
 FIG_DIR = RESULTS_DIR / "figures"
 MODELS_DIR = RESULTS_DIR / "models"
 SPLITS_CSV = RESULTS_DIR / "splits.csv"
-EXPERIMENTS_CSV = RESULTS_DIR / "experiments.csv"
+# Un CSV por experimento (E0.csv, E3.csv…): A y B corren experimentos distintos
+# y así nunca editan el mismo archivo (sin conflictos de git).
+EXPERIMENTS_DIR = RESULTS_DIR / "experiments"
 DATA_SOURCES_JSON = RESULTS_DIR / "data_sources.json"
 
 # --- Fuentes de datos ----------------------------------------------------------

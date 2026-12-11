@@ -277,6 +277,17 @@ def load_splits() -> pd.DataFrame:
     return pd.read_csv(config.SPLITS_CSV)
 
 
+def to_segmented(df: pd.DataFrame) -> pd.DataFrame:
+    """Misma partición, pero con la versión sin fondo de cada foto de PV (E6).
+
+    raw/color/<clase>/<x>.JPG → raw/segmented/<clase>/<x>_final_masked.jpg
+    """
+    df = df.copy()
+    df["path"] = [str(Path(p.replace("/raw/color/", "/raw/segmented/", 1)).with_suffix("")) + "_final_masked.jpg"
+                  for p in df["path"]]
+    return df
+
+
 def load_arrays(df: pd.DataFrame, size: int) -> tuple[np.ndarray, np.ndarray]:
     """Imágenes de `df` como uint8 [N, size, size, 3] y etiquetas int64 [N].
 

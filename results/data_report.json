@@ -1,0 +1,66 @@
+{
+  "pv_fotos": 2152,
+  "pv_hojas": 538,
+  "phash_pares_misma_hoja_detectados": "1/3228",
+  "phash_pares_entre_hojas_distintas": 13,
+  "pd_fotos": 222,
+  "pd_excluidas_por_estar_en_pv": 0,
+  "pd_excluidas_por_duplicado_misma_etiqueta": 4,
+  "pd_excluidas_por_etiquetas_en_conflicto": 14,
+  "pd_rutas_en_conflicto": [
+    "plantdoc/test/Potato leaf early blight/backus-056-potato-blight.jpg",
+    "plantdoc/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg",
+    "plantdoc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg",
+    "plantdoc/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg",
+    "plantdoc/train/Potato leaf early blight/1421_0.jpeg?itok=FMtmgePj.jpg",
+    "plantdoc/train/Potato leaf early blight/14321627273_58d893c3e2_potato-plant.jpg",
+    "plantdoc/train/Potato leaf early blight/18028_1.jpg",
+    "plantdoc/train/Potato leaf early blight/45035_1.jpg",
+    "plantdoc/train/Potato leaf early blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg",
+    "plantdoc/train/Potato leaf early blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg",
+    "plantdoc/train/Potato leaf late blight/14321627273_58d893c3e2_b.jpg",
+    "plantdoc/train/Potato leaf late blight/24064_1.jpg",
+    "plantdoc/train/Potato leaf late blight/Late+blight+on+potato.jpg",
+    "plantdoc/train/Potato leaf late blight/backus-056-potato-blight.jpg"
+  ],
+  "pd_fotos_finales": 204,
+  "fotos_por_particion": {
+    "field": {
+      "early_blight": 108,
+      "healthy": 0,
+      "late_blight": 96
+    },
+    "test": {
+      "early_blight": 148,
+      "healthy": 20,
+      "late_blight": 148
+    },
+    "train": {
+      "early_blight": 700,
+      "healthy": 108,
+      "late_blight": 700
+    },
+    "val": {
+      "early_blight": 152,
+      "healthy": 24,
+      "late_blight": 152
+    }
+  },
+  "hojas_por_particion": {
+    "test": {
+      "early_blight": 37,
+      "healthy": 5,
+      "late_blight": 37
+    },
+    "train": {
+      "early_blight": 175,
+      "healthy": 27,
+      "late_blight": 175
+    },
+    "val": {
+      "early_blight": 38,
+      "healthy": 6,
+      "late_blight": 38
+    }
+  }
+}

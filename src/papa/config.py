@@ -34,6 +34,11 @@ CLASS_TO_IDX = {name: i for i, name in enumerate(CLASSES)}
 # PlantDoc no tiene hojas sanas: en campo solo se evalúan estas etiquetas.
 FIELD_LABELS = [CLASS_TO_IDX["early_blight"], CLASS_TO_IDX["late_blight"]]
 
+# Nombres para figuras e informe, y un color fijo por clase (paleta categórica
+# validada para daltonismo). Toda figura usa estos mismos colores.
+CLASS_NAMES_ES = {"early_blight": "Tizón temprano", "late_blight": "Tizón tardío", "healthy": "Sana"}
+CLASS_COLORS = {"early_blight": "#257de0", "late_blight": "#f47230", "healthy": "#00b894"}
+
 # Carpeta original de cada dataset → nombre interno.
 PV_FOLDERS = {
     "Potato___Early_blight": "early_blight",

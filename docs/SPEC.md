@@ -172,7 +172,7 @@ predict_and_explain(model, image_path) -> tuple[str, np.ndarray, np.ndarray]  # 
 
 Es delgado: solo llama a `papa.*`. Se edita `notebooks/proyecto_papa.py` (jupytext percent) y se genera el `.ipynb`.
 
-0. Configuración: `QUICK`, clonar el repo, `pip install -e .`, mostrar la GPU.
+0. Configuración: `QUICK`, clonar el repo, `pip install -e .`, **`sys.path.insert(0, "/content/clasificador-hojas-papa/src")`** (sin esto `import papa` falla hasta reiniciar el kernel: la instalación editable usa un `.pth` que Python solo lee al iniciar), mostrar la GPU.
 1. Planteamiento T, E, P.
 2. Datos: descarga, dedupe, particiones, figuras 01–02.
 3. Línea base y sesgo: E0, E1a, E1b.
@@ -185,7 +185,9 @@ Es delgado: solo llama a `papa.*`. Se edita `notebooks/proyecto_papa.py` (jupyte
 10. Demo.
 11. Conclusiones, limitaciones, referencias y declaración de uso de IA.
 
-En Colab **no se reinstala TensorFlow**: `pip install -e .` solo agrega las dependencias livianas.
+En Colab **no se reinstala TensorFlow**: `pip install -e .` solo agrega las dependencias livianas. Probado (11-12-2026) con Colab: Python 3.13, TF 2.21, Keras 3.15, sklearn 1.6.1, pandas 2.2.3, numpy 2.4.6: `splits.csv` sale idéntico y las pruebas pasan.
+
+Las corridas con `PAPA_QUICK=1` escriben en `results/experiments/<exp>_quick.csv` (ignorado por git) y nunca se mezclan con las reales; `results_table(quick=True)` las muestra.
 
 ## 8. Criterios de aceptación
 

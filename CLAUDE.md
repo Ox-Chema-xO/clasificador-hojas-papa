@@ -9,7 +9,7 @@ Equipo de 2 personas (A y B), cada una con su propio Claude Code. Las tareas est
 - El issue que estás resolviendo: `gh issue view <n>`.
 
 ## Stack
-- Python 3.12 (como Colab; fijado en `.python-version`), TensorFlow/Keras 3, scikit-learn, numpy, pandas, Pillow, imagehash, matplotlib; jupytext para el notebook.
+- Python 3.12 en local (`.python-version`); Colab usa 3.13 y está probado, TensorFlow/Keras 3, scikit-learn, numpy, pandas, Pillow, imagehash, matplotlib; jupytext para el notebook.
 - Entorno local con **uv**: `uv sync` (liviano, sin TensorFlow) o `uv sync --extra local` (con TensorFlow, para probar modelos en CPU).
 - Se entrena en **Colab (T4)**. En local solo se programa y se prueba con `PAPA_QUICK=1`.
 - Código en `src/papa/`. El notebook es delgado: solo llama a funciones de `papa`. Se edita `notebooks/proyecto_papa.py` (jupytext) y luego se regenera el `.ipynb`; no se edita el `.ipynb` a mano.

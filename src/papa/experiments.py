@@ -52,22 +52,22 @@ def load_results(include_quick: bool = False) -> pd.DataFrame:
     return df.drop_duplicates(_KEY, keep="last").reset_index(drop=True)
 
 
-def summary() -> pd.DataFrame:
+def summary(include_quick: bool = False) -> pd.DataFrame:
     """Media, desviación estándar y número de semillas por experimento y partición."""
-    df = load_results()
+    df = load_results(include_quick)
     out = df.groupby(["exp_id", "split"])[METRICS].agg(["mean", "std"])
     out[("n_seeds", "")] = df.groupby(["exp_id", "split"])["seed"].nunique()
     return out
 
 
-def results_table() -> pd.DataFrame:
+def results_table(include_quick: bool = False) -> pd.DataFrame:
     """Tabla principal del informe: laboratorio frente a campo, por experimento.
 
     La caída se calcula por semilla (test − campo, en macro-F1 de 2 clases) y
     luego se promedia, para que su desviación refleje la variación real entre
-    semillas.
+    semillas. `include_quick=True` sirve para revisar corridas de prueba.
     """
-    df = load_results()
+    df = load_results(include_quick)
     wide = df.pivot_table(index=["exp_id", "seed"], columns="split", values=["macro_f1", "macro_f1_2c", "pct_pred_healthy"])
     per_seed = pd.DataFrame({
         "F1 macro (prueba, 3 clases)": wide[("macro_f1", "test")],
@@ -78,6 +78,12 @@ def results_table() -> pd.DataFrame:
     })
     grouped = per_seed.groupby("exp_id")
     mean, std = grouped.mean(), grouped.std()
-    table = mean.round(3).astype(str) + " ± " + std.round(3).astype(str)
+    table = pd.DataFrame({col: [_fmt(m, s) for m, s in zip(mean[col], std[col])]
+                          for col in mean.columns}, index=mean.index)
     table["Semillas"] = grouped.size()
     return table
+
+
+def _fmt(mean: float, std: float) -> str:
+    """'0.912 ± 0.010'; con una sola semilla la desviación no existe y se omite."""
+    return f"{mean:.3f}" if pd.isna(std) else f"{mean:.3f} ± {std:.3f}"

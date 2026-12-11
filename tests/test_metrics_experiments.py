@@ -62,7 +62,7 @@ def test_tabla_resume_semillas_y_calcula_la_caida(tmp_experiments):
 
     t = experiments.results_table()
     # Caída por semilla: 0.4, 0.2, 0.6 → media 0.4, desviación 0.2
-    assert t.loc["E9", "Caída"] == "0.4 ± 0.2"
+    assert t.loc["E9", "Caída"] == "0.400 ± 0.200"
     assert t.loc["E9", "Semillas"] == 3
 
 

@@ -51,7 +51,7 @@ Particiones fijas (`splits.csv`). **Semillas de modelo `SEEDS = [0, 1, 2]`**: ca
 | E0 | Sesgo | Regresión logística | 8 píxeles del borde (4 esquinas + 4 puntos medios de los lados) = 24 valores, imagen 256×256 | Réplica de Noyan (2022). Si supera claramente el azar (33 %), el fondo delata la clase |
 | E1a | Línea base | Regresión logística | Píxeles 32×32×3 aplanados y estandarizados (escalador ajustado solo con train) | `max_iter=2000`, `class_weight='balanced'`; C elegido con val entre {0.01, 0.1, 1} (también en E0). Su optimizador es determinista: las 3 semillas dan el mismo resultado (desv. 0) |
 | E1b | Línea base | Random forest | ídem | 300 árboles, `class_weight='balanced'` |
-| E2 | MLP | MLP (Keras) | 64×64 | Flatten → Dense 512 ReLU → Dropout 0.3 → Dense 128 ReLU → Dropout 0.3 → softmax 3 |
+| E2 | MLP | MLP (Keras) | 64×64 | Flatten → Dense 512 ReLU → Dropout 0.3 → Dense 128 ReLU → Dropout 0.3 → softmax 3. **lr = 1e-4, hasta 50 épocas** (elegido con val: con 1e-3 la val_loss oscilaba) |
 | E3 | CNN propia | CNN desde cero | 128×128 | 4 bloques [Conv3×3 → BN → ReLU → MaxPool], 32-64-128-128 filtros → GAP → Dropout 0.4 → softmax 3 |
 | E4 | Augmentation | E3 + augmentation | 128×128 | RandomFlip("horizontal_and_vertical"), RandomRotation(0.2), RandomZoom(0.15), RandomContrast(0.2), RandomBrightness(0.2) |
 | E5 | Transfer learning | MobileNetV2 (ImageNet) + augmentation | 224×224 | Fase 1: base congelada, GAP → Dropout 0.3 → softmax, lr 1e-3. Fase 2: descongelar las últimas 30 capas (las BatchNorm se quedan congeladas), lr 1e-5 |
@@ -59,7 +59,7 @@ Particiones fijas (`splits.csv`). **Semillas de modelo `SEEDS = [0, 1, 2]`**: ca
 
 **Contrato de entrada de los modelos Keras:** reciben `float32` en **[0, 255]**, sin preprocesar, con forma `(size, size, 3)`. Cada modelo hace su propio preprocesamiento dentro (Rescaling 1/255, o `[-1, 1]` en MobileNetV2) y su augmentation (solo activa en entrenamiento). Así `train`, `gradcam` y `demo` tratan igual a todos los modelos.
 
-Entrenamiento (E2–E6): Adam, `sparse_categorical_crossentropy`, batch 32, `class_weight` balanceado, `EarlyStopping(monitor='val_loss', patience=5, restore_best_weights=True)`. Máximo de épocas: E2 30, E3/E4 30, E5/E6 10 + 10. Con `QUICK`: 2 épocas y 1 semilla.
+Entrenamiento (E2–E6): Adam, `sparse_categorical_crossentropy`, batch 32, `class_weight` balanceado, `EarlyStopping(monitor='val_loss', patience=5, restore_best_weights=True)`. Máximo de épocas: E2 50, E3/E4 30, E5/E6 10 + 10. Con `QUICK`: 2 épocas y 1 semilla.
 
 Augmentation: voltear y rotar **sí** se permite, porque una hoja no tiene una orientación canónica.
 
@@ -132,16 +132,29 @@ results_table() -> pd.DataFrame
 border_pixels(X) -> np.ndarray           # [N, 24]
 run_baselines(splits, seeds) -> None     # E0, E1a, E1b
 
+# data.py (cont.)
+to_segmented(df) -> pd.DataFrame          # misma partición con las fotos sin fondo (E6)
+
 # models.py (A: build_mlp · B: build_cnn, build_mobilenet)
+# build_mobilenet: llamar a la base con training=False → sus BatchNorm quedan en
+# modo inferencia también durante el fine-tuning (Chollet, 2021, cap. 8).
 build_mlp(input_size: int) -> keras.Model
 build_cnn(input_size: int, augment: bool) -> keras.Model
 build_mobilenet(input_size: int = 224, augment: bool = True) -> tuple[keras.Model, keras.Model]  # (modelo, base)
 
 # train.py (A; B agrega E3–E6 al registro)
-EXPERIMENTS: dict[str, ExpConfig]       # exp_id → builder, input_size, épocas, lr, fine-tuning
-run_experiment(exp_id: str, splits, seeds) -> None
-#   por semilla: set_seed → construir → entrenar con val → evaluar val/test/field → log_result
-#   guarda results/models/<exp_id>_s<seed>.keras
+ExpConfig(builder, input_size, etapa, modelo, augment=False, epochs=30, lr=1e-3,
+          finetune_epochs=0, finetune_lr=1e-5, finetune_layers=30, segmented=False, notas="")
+#   builder: () -> modelo, o () -> (modelo, base) si finetune_epochs > 0
+EXPERIMENTS: dict[str, ExpConfig]       # agregar un experimento = una entrada aquí
+run_experiment(exp_id: str, splits, seeds=None) -> None
+#   por semilla: clear_session → set_seed → construir → fit (EarlyStopping con val,
+#   class_weight balanceado) → [fase 2: descongela las últimas capas salvo BatchNorm]
+#   → evalúa val/test/field → log_result. Guarda:
+#     results/models/<exp>_s<seed>.keras       (no va a git)
+#     results/predictions/<exp>_s<seed>.csv    path, split, y_true, y_pred, prob_<clase>
+#     results/histories/<exp>_s<seed>.json     curvas de entrenamiento
+#   Uso: python -m papa.train <exp_id>
 
 # gradcam.py (B)
 gradcam(model, img: np.ndarray, layer_name: str | None = None) -> np.ndarray  # [H, W] en [0, 1]

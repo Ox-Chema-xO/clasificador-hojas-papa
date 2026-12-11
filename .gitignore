@@ -1,0 +1,19 @@
+# Datos y modelos: pesados y regenerables
+data/
+results/models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Sistema y editores
+.DS_Store
+.vscode/
+.idea/

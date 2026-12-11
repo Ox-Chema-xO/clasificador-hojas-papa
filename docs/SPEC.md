@@ -1,0 +1,189 @@
+# SPEC — Especificación técnica
+
+> Fuente de verdad del código. Si el código y este documento no coinciden, se corrige uno de los dos **a propósito** y se avisa en el issue correspondiente.
+> Estado: **borrador vivo**. Los valores "(por confirmar)" se reemplazan por los reales en el issue #2.
+
+## 1. Datos
+
+### 1.1 Fuentes
+
+| Id | Dataset | Uso | Carpetas de papa | Imágenes | Licencia | Descarga |
+|---|---|---|---|---|---|---|
+| `pv` | PlantVillage (Hughes y Salathé, 2015; Mohanty et al., 2016), `raw/color` | Entrenamiento, validación y prueba (laboratorio) | `Potato___Early_blight`, `Potato___Late_blight`, `Potato___healthy` | 1000 / 1000 / 152 (por confirmar) | CC0 1.0 (por confirmar) | GitHub `spMohanty/PlantVillage-Dataset`, sparse checkout |
+| `pv_seg` | PlantVillage, `raw/segmented` (sin fondo) | Solo E6 (extra) | ídem | ídem | ídem | ídem |
+| `pd` | PlantDoc (Singh et al., 2020) | **Solo prueba** (campo). Nunca se entrena con él. | `Potato leaf early blight`, `Potato leaf late blight` (no hay hoja sana) | ~117 / ~105 (por confirmar) | CC BY 4.0 (por confirmar) | GitHub `pratikkayal/PlantDoc-Dataset`, carpetas `train/` y `test/` (se usan ambas) |
+
+Etiquetas internas (`config.CLASSES`, en este orden fijo):
+
+```
+0 early_blight  ← Potato___Early_blight | Potato leaf early blight
+1 late_blight   ← Potato___Late_blight  | Potato leaf late blight
+2 healthy       ← Potato___healthy      | (no existe en PlantDoc)
+```
+
+La descarga es idempotente: si los datos ya existen, no se descarga nada. Por defecto se guardan en `<repo>/data/` (cambiable con la variable de entorno `PAPA_DATA`).
+
+### 1.2 Índice
+
+`data.build_index()` devuelve un DataFrame con `path, label (int), label_name, source ('pv'|'pd'), phash (str), group (int)`.
+
+### 1.3 Deduplicación y particiones (sin fuga)
+
+1. Calcular el hash perceptual (`imagehash.phash`, 64 bits) de cada imagen.
+2. **Dentro de PV:** unir en un mismo `group` las imágenes con distancia de Hamming ≤ `PHASH_MAX_DIST` (4), con union-find. Los casi-duplicados quedan juntos en la misma partición.
+3. **Entre PV y PD:** se **excluye de PD** toda imagen a distancia ≤ 4 de alguna de PV. Se reporta cuántas se excluyeron.
+4. Partición de PV 70/15/15, estratificada por clase y respetando los grupos, con `SPLIT_SEED = 42`.
+5. Resultado: `results/splits.csv` (`path, label, source, group, split ∈ {train, val, test, field}`), **que se sube al repo**. Ningún otro código vuelve a particionar.
+6. Hay un `assert` que verifica que ningún `group` aparezca en dos particiones.
+
+### 1.4 Carga
+
+`data.load_arrays(df, size) -> (X uint8 [N,size,size,3], y int64 [N])`: RGB, redimensionado con PIL bilinear. Todo cabe en RAM (2 150 × 224² × 3 ≈ 320 MB).
+
+## 2. Experimentos
+
+Particiones fijas (`splits.csv`). **Semillas de modelo `SEEDS = [0, 1, 2]`**: cada experimento se corre 3 veces y la semilla solo cambia la inicialización y el orden de los lotes. Se selecciona con `val` y se reporta en `test` (laboratorio) y `field` (PlantDoc).
+
+| Id | Etapa | Modelo | Entrada | Detalle |
+|---|---|---|---|---|
+| E0 | Sesgo | Regresión logística | 8 píxeles del borde (4 esquinas + 4 puntos medios de los lados) = 24 valores, imagen 256×256 | Réplica de Noyan (2022). Si supera claramente el azar (33 %), el fondo delata la clase |
+| E1a | Línea base | Regresión logística | Píxeles 32×32×3 aplanados y estandarizados | `max_iter=2000`, `class_weight='balanced'` |
+| E1b | Línea base | Random forest | ídem | 300 árboles, `class_weight='balanced'` |
+| E2 | MLP | MLP (Keras) | 64×64 | Flatten → Dense 512 ReLU → Dropout 0.3 → Dense 128 ReLU → Dropout 0.3 → softmax 3 |
+| E3 | CNN propia | CNN desde cero | 128×128 | 4 bloques [Conv3×3 → BN → ReLU → MaxPool], 32-64-128-128 filtros → GAP → Dropout 0.4 → softmax 3 |
+| E4 | Augmentation | E3 + augmentation | 128×128 | RandomFlip("horizontal_and_vertical"), RandomRotation(0.2), RandomZoom(0.15), RandomContrast(0.2), RandomBrightness(0.2) |
+| E5 | Transfer learning | MobileNetV2 (ImageNet) + augmentation | 224×224 | Fase 1: base congelada, GAP → Dropout 0.3 → softmax, lr 1e-3. Fase 2: descongelar las últimas 30 capas (las BatchNorm se quedan congeladas), lr 1e-5 |
+| E6* | Extra | Igual que E5 | PV **segmentado** | ¿Quitar el fondo al entrenar mejora en campo? |
+
+**Contrato de entrada de los modelos Keras:** reciben `float32` en **[0, 255]**, sin preprocesar, con forma `(size, size, 3)`. Cada modelo hace su propio preprocesamiento dentro (Rescaling 1/255, o `[-1, 1]` en MobileNetV2) y su augmentation (solo activa en entrenamiento). Así `train`, `gradcam` y `demo` tratan igual a todos los modelos.
+
+Entrenamiento (E2–E6): Adam, `sparse_categorical_crossentropy`, batch 32, `class_weight` balanceado, `EarlyStopping(monitor='val_loss', patience=5, restore_best_weights=True)`. Máximo de épocas: E2 30, E3/E4 30, E5/E6 10 + 10. Con `QUICK`: 2 épocas y 1 semilla.
+
+Augmentation: voltear y rotar **sí** se permite, porque una hoja no tiene una orientación canónica.
+
+Semillas: `utils.set_seed(seed)` fija `random`, `numpy` y el backend de Keras (`keras.utils.set_random_seed`). No se activa `enable_op_determinism` porque es lento; en GPU puede quedar una variación no determinista pequeña, que se declara.
+
+## 3. Métricas (`metrics.py`)
+
+`evaluate(y_true, y_pred, labels) -> dict` con `accuracy, macro_f1, f1_<clase>, recall_<clase>, precision_<clase>, pct_pred_healthy`.
+
+- **Laboratorio (`test`):** `labels=[0, 1, 2]`.
+- **Campo (`field`):** `labels=[0, 1]`. El modelo sigue prediciendo 3 clases; si dice "sana" ante una hoja enferma, es un error. `pct_pred_healthy` = fracción de hojas enfermas predichas como sanas (el error más grave en agronomía).
+- **Caída** = macro-F1 de `test` restringida a {0, 1} − macro-F1 de `field`. Se comparan las mismas 2 clases.
+- Se reporta media ± desviación estándar sobre las 3 semillas.
+
+## 4. Tabla de experimentos: `results/experiments.csv`
+
+Una fila por (experimento, semilla, partición), escrita en modo append con `experiments.log_result(row)`:
+
+```
+timestamp, exp_id, etapa, modelo, input_size, augment, seed, split,
+accuracy, macro_f1, f1_early_blight, f1_late_blight, f1_healthy,
+recall_early_blight, recall_late_blight, recall_healthy, pct_pred_healthy,
+n_params, train_time_s, epochs_run, quick, notas
+```
+
+`experiments.summary()` agrupa por `exp_id, split` → media ± desviación. Es la tabla del informe. Las filas con `quick=True` se excluyen del resumen.
+
+## 5. Figuras (`results/figures/`)
+
+| Archivo | Contenido | Issue |
+|---|---|---|
+| `01_clases.png` | Distribución de clases por partición y fuente | #3 |
+| `02_ejemplos.png` | 4 ejemplos por clase, laboratorio frente a campo | #3 |
+| `03_f1_por_etapa.png` | Macro-F1 por experimento (test frente a field) con barras de error | #9 |
+| `04_confusion_<exp>.png` | Matrices de confusión del mejor modelo, test y field | #9 |
+| `05_gradcam_<exp>.png` | Grad-CAM: aciertos y errores × laboratorio y campo | #8 |
+| `06_errores.png` | Galería de errores en campo, con predicción y confianza | #9 |
+
+## 6. Interfaces entre módulos (contrato)
+
+```python
+# config.py (A)
+CLASSES, CLASS_TO_IDX, FIELD_LABELS, PV_FOLDERS, PD_FOLDERS
+SEEDS, ACTIVE_SEEDS, SPLIT_SEED, SPLIT_FRACTIONS, PHASH_MAX_DIST, QUICK
+PROJECT_ROOT, DATA_DIR, RESULTS_DIR, FIG_DIR, MODELS_DIR, SPLITS_CSV, EXPERIMENTS_CSV
+
+# utils.py (A)
+set_seed(seed: int) -> None
+ensure_dirs() -> None
+
+# data.py (A)
+download_all() -> None
+build_index() -> pd.DataFrame
+make_splits(df) -> pd.DataFrame          # escribe results/splits.csv
+load_splits() -> pd.DataFrame
+load_arrays(df, size: int) -> tuple[np.ndarray, np.ndarray]
+
+# metrics.py (A)
+evaluate(y_true, y_pred, labels) -> dict
+
+# experiments.py (A)
+log_result(row: dict) -> None
+summary() -> pd.DataFrame
+
+# baselines.py (A)
+border_pixels(X) -> np.ndarray           # [N, 24]
+run_baselines(splits, seeds) -> None     # E0, E1a, E1b
+
+# models.py (A: build_mlp · B: build_cnn, build_mobilenet)
+build_mlp(input_size: int) -> keras.Model
+build_cnn(input_size: int, augment: bool) -> keras.Model
+build_mobilenet(input_size: int = 224, augment: bool = True) -> tuple[keras.Model, keras.Model]  # (modelo, base)
+
+# train.py (A; B agrega E3–E6 al registro)
+EXPERIMENTS: dict[str, ExpConfig]       # exp_id → builder, input_size, épocas, lr, fine-tuning
+run_experiment(exp_id: str, splits, seeds) -> None
+#   por semilla: set_seed → construir → entrenar con val → evaluar val/test/field → log_result
+#   guarda results/models/<exp_id>_s<seed>.keras
+
+# gradcam.py (B)
+gradcam(model, img: np.ndarray, layer_name: str | None = None) -> np.ndarray  # [H, W] en [0, 1]
+overlay(img, cam) -> np.ndarray
+plot_gradcam_grid(model, splits, exp_id) -> None
+
+# analysis.py (B)
+plot_f1_by_stage(), plot_confusions(exp_id), plot_error_gallery(exp_id)
+
+# demo.py (B)
+predict_and_explain(model, image_path) -> tuple[str, np.ndarray, np.ndarray]  # (clase, probs, overlay)
+```
+
+## 7. Notebook `notebooks/proyecto_papa.ipynb` (B, issue #11)
+
+Es delgado: solo llama a `papa.*`. Se edita `notebooks/proyecto_papa.py` (jupytext percent) y se genera el `.ipynb`.
+
+0. Configuración: `QUICK`, clonar el repo, `pip install -e .`, mostrar la GPU.
+1. Planteamiento T, E, P.
+2. Datos: descarga, dedupe, particiones, figuras 01–02.
+3. Línea base y sesgo: E0, E1a, E1b.
+4. MLP: E2.
+5. CNN propia: E3.
+6. Augmentation y transfer learning: E4, E5 (y E6).
+7. Tabla de experimentos y figura 03.
+8. Análisis de errores: figuras 04 y 06.
+9. Interpretación: Grad-CAM (05) y sesgos.
+10. Demo.
+11. Conclusiones, limitaciones, referencias y declaración de uso de IA.
+
+En Colab **no se reinstala TensorFlow**: `pip install -e .` solo agrega las dependencias livianas.
+
+## 8. Criterios de aceptación
+
+- **Planteamiento y datos:** T, E y P explícitos; `splits.csv` sin solapes (assert); dedupe y exclusión entre datasets reportadas; fuentes citadas.
+- **Método:** E0 → E5 en orden; cada paso justificado en una línea.
+- **Evaluación:** línea base, macro-F1 y F1 por clase, 3 semillas (media ± desv.), caída laboratorio → campo, matrices de confusión, galería de errores.
+- **Interpretación:** Grad-CAM interpretado (¿lesión o fondo?), E0 discutido; límites declarados (2 clases en campo, origen de las imágenes).
+- **Reproducibilidad:** Colab limpio → "Ejecutar todo" sin errores, con `QUICK=False`, en menos de ~45 min en una T4.
+
+## 9. Referencias (APA 7)
+
+- Chollet, F. (2021). *Deep learning with Python* (2.ª ed.). Manning.
+- Hughes, D. P. y Salathé, M. (2015). *An open access repository of images on plant health to enable the development of mobile disease diagnostics*. arXiv. https://arxiv.org/abs/1511.08060
+- Mitchell, T. M. (1997). *Machine learning*. McGraw-Hill.
+- Mohanty, S. P., Hughes, D. P. y Salathé, M. (2016). Using deep learning for image-based plant disease detection. *Frontiers in Plant Science, 7*, 1419. https://doi.org/10.3389/fpls.2016.01419
+- Noyan, M. A. (2022). *Uncovering bias in the PlantVillage dataset*. arXiv. https://arxiv.org/abs/2206.04374
+- Sandler, M., Howard, A., Zhu, M., Zhmoginov, A. y Chen, L.-C. (2018). MobileNetV2: Inverted residuals and linear bottlenecks. En *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)* (pp. 4510–4520).
+- Selvaraju, R. R., Cogswell, M., Das, A., Vedantam, R., Parikh, D. y Batra, D. (2017). Grad-CAM: Visual explanations from deep networks via gradient-based localization. En *IEEE International Conference on Computer Vision (ICCV)* (pp. 618–626).
+- Shorten, C. y Khoshgoftaar, T. M. (2019). A survey on image data augmentation for deep learning. *Journal of Big Data, 6*, 60.
+- Singh, D., Jain, N., Jain, P., Kayal, P., Kumawat, S. y Batra, N. (2020). PlantDoc: A dataset for visual plant disease detection. En *Proceedings of the 7th ACM IKDD CoDS and 25th COMAD* (pp. 249–253). https://doi.org/10.1145/3371158.3371196

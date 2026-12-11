@@ -27,16 +27,16 @@ La descarga es idempotente: si los datos ya existen, no se descarga nada. Por de
 
 ### 1.2 Índice
 
-`data.build_index()` devuelve un DataFrame con `path, label (int), label_name, source ('pv'|'pd'), leaf_id (str, solo PV), phash (str), group (int)`.
+`data.build_index()` devuelve un DataFrame con `path, label (int), label_name, source ('pv'|'pd'), leaf_id (str, solo PV), phash (hex), phash8 (8 hex: original + 7 rotaciones/volteos)`.
 
 ### 1.3 Deduplicación y particiones (sin fuga)
 
 1. **Grupo = hoja física.** PlantVillage tiene **4 fotos de cada hoja** (`leaf_grouping/filtered_leafmaps/<clase>.csv`: nombre original → `Leaf #`; el nombre original es el sufijo tras `___` en el archivo de `raw/color`). Particionar por foto filtraría la misma hoja a train y test; por eso se particiona por hoja.
-2. **Control adicional con pHash** (`imagehash.phash`, 64 bits, invariante a las 8 rotaciones y volteos): si dos fotos de grupos distintos quedan a distancia de Hamming ≤ `PHASH_MAX_DIST` (4), se unen sus grupos (union-find). Se reporta cuántas uniones extra hubo.
-3. **Entre PV y PD:** se **excluye de PD** toda imagen a distancia ≤ 4 de alguna de PV. Se reporta cuántas se excluyeron.
-4. Partición de PV 70/15/15 **por hojas**, estratificada por clase, con `SPLIT_SEED = 42`. Ojo: la clase sana tiene solo 38 hojas → ~6 hojas (~24 fotos) en val y en test; su F1 será ruidosa, y se declara.
-5. Resultado: `results/splits.csv` (`path, label, source, group, split ∈ {train, val, test, field}`), **que se sube al repo**. Ningún otro código vuelve a particionar.
-6. Hay un `assert` que verifica que ningún `group` aparezca en dos particiones.
+2. **pHash solo como diagnóstico en PV** (`imagehash.phash`, 64 bits, invariante a las 8 rotaciones y volteos, distancia de Hamming ≤ `PHASH_MAX_DIST` = 4): detecta **1 de 3 228** pares de la misma hoja y une **13 pares de hojas distintas** (revisados a mano: falsos positivos). No sirve para agrupar aquí; el mapa oficial sí.
+3. **PlantDoc depurado** (pHash, mismo criterio): se excluyen las fotos que también estén en PV (0); de los duplicados internos con la misma etiqueta se conserva una (−4); los duplicados con **etiquetas opuestas** (la misma foto como temprano y como tardío: 7 pares) se descartan todos (−14). Quedan **204** fotos (108 temprano, 96 tardío).
+4. Partición de PV 70/15/15 **por hojas**, estratificada por clase, con `SPLIT_SEED = 42`: hojas train/val/test = 175/38/37 (temprano), 175/38/37 (tardío), 27/6/5 (sana). La clase sana tiene muy pocas hojas en val y test: su F1 será ruidosa, y se declara.
+5. Resultado: `results/splits.csv` (`path` relativa a `DATA_DIR`, `label, label_name, source, leaf_id, group, split ∈ {train, val, test, field}`) y `results/data_report.json` (todas las cifras de esta sección). **Se suben al repo.** Ningún otro código vuelve a particionar.
+6. Hay un `assert` que verifica que ninguna hoja aparezca en dos particiones.
 
 ### 1.4 Carga
 
@@ -102,7 +102,7 @@ n_params, train_time_s, epochs_run, quick, notas
 
 ```python
 # config.py (A)
-CLASSES, CLASS_TO_IDX, FIELD_LABELS, PV_FOLDERS, PD_FOLDERS
+CLASSES, CLASS_TO_IDX, CLASS_NAMES_ES, CLASS_COLORS, FIELD_LABELS, PV_FOLDERS, PD_FOLDERS
 SEEDS, ACTIVE_SEEDS, SPLIT_SEED, SPLIT_FRACTIONS, PHASH_MAX_DIST, QUICK
 PROJECT_ROOT, DATA_DIR, RESULTS_DIR, FIG_DIR, MODELS_DIR, SPLITS_CSV, EXPERIMENTS_CSV
 
@@ -113,7 +113,7 @@ ensure_dirs() -> None
 # data.py (A)
 download_all() -> None
 build_index() -> pd.DataFrame
-make_splits(df) -> pd.DataFrame          # escribe results/splits.csv
+make_splits(df) -> tuple[pd.DataFrame, dict]   # escribe results/splits.csv y data_report.json
 load_splits() -> pd.DataFrame
 load_arrays(df, size: int) -> tuple[np.ndarray, np.ndarray]
 

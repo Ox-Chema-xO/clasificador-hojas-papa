@@ -20,7 +20,7 @@ dependencies = [
 local = ["tensorflow>=2.16"]
 
 [dependency-groups]
-dev = ["jupytext"]
+dev = ["jupytext", "pytest"]
 
 [build-system]
 requires = ["hatchling"]

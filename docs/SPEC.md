@@ -52,9 +52,9 @@ Particiones fijas (`splits.csv`). **Semillas de modelo `SEEDS = [0, 1, 2]`**: ca
 | E1a | Línea base | Regresión logística | Píxeles 32×32×3 aplanados y estandarizados (escalador ajustado solo con train) | `max_iter=2000`, `class_weight='balanced'`; C elegido con val entre {0.01, 0.1, 1} (también en E0). Su optimizador es determinista: las 3 semillas dan el mismo resultado (desv. 0) |
 | E1b | Línea base | Random forest | ídem | 300 árboles, `class_weight='balanced'` |
 | E2 | MLP | MLP (Keras) | 64×64 | Flatten → Dense 512 ReLU → Dropout 0.3 → Dense 128 ReLU → Dropout 0.3 → softmax 3. **lr = 1e-4, hasta 50 épocas** (elegido con val: con 1e-3 la val_loss oscilaba) |
-| E3 | CNN propia | CNN desde cero | 128×128 | 4 bloques [Conv3×3 → BN → ReLU → MaxPool], 32-64-128-128 filtros → GAP → Dropout 0.4 → softmax 3 |
+| E3 | CNN propia | CNN desde cero | 128×128 | 4 bloques [Conv3×3 → BN → ReLU → MaxPool], 32-64-128-128 filtros → GAP → Dropout 0.4 → softmax 3. BatchNorm con `momentum=0.9`: con el 0.99 por defecto, tras 2 épocas (96 pasos) el modelo predecía una sola clase en val porque las medias móviles aún no se estabilizaban |
 | E4 | Augmentation | E3 + augmentation | 128×128 | RandomFlip("horizontal_and_vertical"), RandomRotation(0.2), RandomZoom(0.15), RandomContrast(0.2), RandomBrightness(0.2) |
-| E5 | Transfer learning | MobileNetV2 (ImageNet) + augmentation | 224×224 | Fase 1: base congelada, GAP → Dropout 0.3 → softmax, lr 1e-3. Fase 2: descongelar las últimas 30 capas (las BatchNorm se quedan congeladas), lr 1e-5 |
+| E5 | Transfer learning | MobileNetV2 (ImageNet) + augmentation | 224×224 | Fase 1: base congelada, GAP → Dropout 0.3 → softmax, lr 1e-3. Fase 2: descongelar las últimas 30 capas (las BatchNorm se quedan congeladas → modo inferencia), lr 1e-5. La base se construye con `input_tensor` (no anidada) para que Grad-CAM acceda a `out_relu` |
 | E6* | Extra | Igual que E5 | PV **segmentado** | ¿Quitar el fondo al entrenar mejora en campo? |
 
 **Contrato de entrada de los modelos Keras:** reciben `float32` en **[0, 255]**, sin preprocesar, con forma `(size, size, 3)`. Cada modelo hace su propio preprocesamiento dentro (Rescaling 1/255, o `[-1, 1]` en MobileNetV2) y su augmentation (solo activa en entrenamiento). Así `train`, `gradcam` y `demo` tratan igual a todos los modelos.
@@ -135,14 +135,15 @@ run_baselines(splits, seeds) -> None     # E0, E1a, E1b
 # data.py (cont.)
 to_segmented(df) -> pd.DataFrame          # misma partición con las fotos sin fondo (E6)
 
-# models.py (A: build_mlp · B: build_cnn, build_mobilenet)
-# build_mobilenet: llamar a la base con training=False → sus BatchNorm quedan en
-# modo inferencia también durante el fine-tuning (Chollet, 2021, cap. 8).
+# models.py (A)
+# build_mobilenet: base construida con input_tensor (capas en el mismo grafo);
+# sus BatchNorm siempre congeladas → modo inferencia (Chollet, 2021, cap. 8).
+GRADCAM_LAYER = {"cnn": "relu_4", "mobilenet": "out_relu"}   # última capa conv
 build_mlp(input_size: int) -> keras.Model
 build_cnn(input_size: int, augment: bool) -> keras.Model
 build_mobilenet(input_size: int = 224, augment: bool = True) -> tuple[keras.Model, keras.Model]  # (modelo, base)
 
-# train.py (A; B agrega E3–E6 al registro)
+# train.py (A) — E2–E6 ya registrados
 ExpConfig(builder, input_size, etapa, modelo, augment=False, epochs=30, lr=1e-3,
           finetune_epochs=0, finetune_lr=1e-5, finetune_layers=30, segmented=False, notas="")
 #   builder: () -> modelo, o () -> (modelo, base) si finetune_epochs > 0

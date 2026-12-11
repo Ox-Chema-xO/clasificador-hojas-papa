@@ -28,7 +28,7 @@ Equipo de 2 personas (A y B), cada una con su propio Claude Code. Las tareas est
 | Archivo | Dueño |
 |---|---|
 | `config.py`, `utils.py`, `data.py`, `metrics.py`, `experiments.py`, `baselines.py`, `train.py`, `scripts/` | A |
-| `models.py` | A: `build_mlp` · B: `build_cnn`, `build_mobilenet` |
+| `models.py` | A (el #7 pasó a A) |
 | `gradcam.py`, `analysis.py`, `demo.py`, `notebooks/` | B |
 | `docs/SPEC.md`, `CLAUDE.md`, `README.md` | Ambos (avisar en el issue) |
 

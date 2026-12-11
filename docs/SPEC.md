@@ -1,7 +1,7 @@
 # SPEC — Especificación técnica
 
 > Fuente de verdad del código. Si el código y este documento no coinciden, se corrige uno de los dos **a propósito** y se avisa en el issue correspondiente.
-> Estado: **borrador vivo**. Los valores "(por confirmar)" se reemplazan por los reales en el issue #2.
+> Estado: **borrador vivo**. Conteos y licencias confirmados al descargar (issue #2, `results/data_sources.json`).
 
 ## 1. Datos
 
@@ -9,9 +9,9 @@
 
 | Id | Dataset | Uso | Carpetas de papa | Imágenes | Licencia | Descarga |
 |---|---|---|---|---|---|---|
-| `pv` | PlantVillage (Hughes y Salathé, 2015; Mohanty et al., 2016), `raw/color` | Entrenamiento, validación y prueba (laboratorio) | `Potato___Early_blight`, `Potato___Late_blight`, `Potato___healthy` | 1000 / 1000 / 152 (por confirmar) | CC0 1.0 (por confirmar) | GitHub `spMohanty/PlantVillage-Dataset`, sparse checkout |
+| `pv` | PlantVillage (Hughes y Salathé, 2015; Mohanty et al., 2016), `raw/color`, 256×256 | Entrenamiento, validación y prueba (laboratorio) | `Potato___Early_blight`, `Potato___Late_blight`, `Potato___healthy` | 1000 / 1000 / 152 fotos = **250 / 250 / 38 hojas** (4 fotos por hoja) | CC BY-SA 3.0 (`README_HF.md` del repo) | GitHub `spMohanty/PlantVillage-Dataset`, sparse checkout |
 | `pv_seg` | PlantVillage, `raw/segmented` (sin fondo) | Solo E6 (extra) | ídem | ídem | ídem | ídem |
-| `pd` | PlantDoc (Singh et al., 2020) | **Solo prueba** (campo). Nunca se entrena con él. | `Potato leaf early blight`, `Potato leaf late blight` (no hay hoja sana) | ~117 / ~105 (por confirmar) | CC BY 4.0 (por confirmar) | GitHub `pratikkayal/PlantDoc-Dataset`, carpetas `train/` y `test/` (se usan ambas) |
+| `pd` | PlantDoc (Singh et al., 2020) | **Solo prueba** (campo). Nunca se entrena con él. | `Potato leaf early blight`, `Potato leaf late blight` (no hay hoja sana) | 117 / 105 (train + test del repo) | CC BY 4.0 (`LICENSE.txt`) | GitHub `pratikkayal/PlantDoc-Dataset`, carpetas `train/` y `test/` (se usan ambas) |
 
 Etiquetas internas (`config.CLASSES`, en este orden fijo):
 
@@ -21,18 +21,20 @@ Etiquetas internas (`config.CLASSES`, en este orden fijo):
 2 healthy       ← Potato___healthy      | (no existe en PlantDoc)
 ```
 
+**Ojo con PlantDoc:** aunque su README habla de "Cropped-PlantDoc", el repo contiene las ~2 600 **fotos completas** de internet (de 500×333 a 3071×2016), con fondo y a veces varias hojas. Se redimensionan completas a cuadrado: es una prueba de campo exigente, y así se declara.
+
 La descarga es idempotente: si los datos ya existen, no se descarga nada. Por defecto se guardan en `<repo>/data/` (cambiable con la variable de entorno `PAPA_DATA`).
 
 ### 1.2 Índice
 
-`data.build_index()` devuelve un DataFrame con `path, label (int), label_name, source ('pv'|'pd'), phash (str), group (int)`.
+`data.build_index()` devuelve un DataFrame con `path, label (int), label_name, source ('pv'|'pd'), leaf_id (str, solo PV), phash (str), group (int)`.
 
 ### 1.3 Deduplicación y particiones (sin fuga)
 
-1. Calcular el hash perceptual (`imagehash.phash`, 64 bits) de cada imagen.
-2. **Dentro de PV:** unir en un mismo `group` las imágenes con distancia de Hamming ≤ `PHASH_MAX_DIST` (4), con union-find. Los casi-duplicados quedan juntos en la misma partición.
+1. **Grupo = hoja física.** PlantVillage tiene **4 fotos de cada hoja** (`leaf_grouping/filtered_leafmaps/<clase>.csv`: nombre original → `Leaf #`; el nombre original es el sufijo tras `___` en el archivo de `raw/color`). Particionar por foto filtraría la misma hoja a train y test; por eso se particiona por hoja.
+2. **Control adicional con pHash** (`imagehash.phash`, 64 bits, invariante a las 8 rotaciones y volteos): si dos fotos de grupos distintos quedan a distancia de Hamming ≤ `PHASH_MAX_DIST` (4), se unen sus grupos (union-find). Se reporta cuántas uniones extra hubo.
 3. **Entre PV y PD:** se **excluye de PD** toda imagen a distancia ≤ 4 de alguna de PV. Se reporta cuántas se excluyeron.
-4. Partición de PV 70/15/15, estratificada por clase y respetando los grupos, con `SPLIT_SEED = 42`.
+4. Partición de PV 70/15/15 **por hojas**, estratificada por clase, con `SPLIT_SEED = 42`. Ojo: la clase sana tiene solo 38 hojas → ~6 hojas (~24 fotos) en val y en test; su F1 será ruidosa, y se declara.
 5. Resultado: `results/splits.csv` (`path, label, source, group, split ∈ {train, val, test, field}`), **que se sube al repo**. Ningún otro código vuelve a particionar.
 6. Hay un `assert` que verifica que ningún `group` aparezca en dos particiones.
 

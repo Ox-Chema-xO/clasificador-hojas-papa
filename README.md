@@ -48,7 +48,7 @@ docs/         especificación técnica
 
 ## Datos y licencias
 
-- PlantVillage: Hughes y Salathé (2015); Mohanty et al. (2016).
+- PlantVillage: Hughes y Salathé (2015); Mohanty et al. (2016), CC BY-SA 3.0.
 - PlantDoc: Singh et al. (2020), CC BY 4.0.
 
-Las licencias se confirman al descargar los datos. Los datos no se incluyen en el repositorio.
+Los datos no se incluyen en el repositorio: se descargan con `scripts/download_data.sh` (el commit exacto de cada fuente queda en `results/data_sources.json`).

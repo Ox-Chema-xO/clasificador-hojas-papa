@@ -16,7 +16,7 @@
 # Proyecto académico de visión artificial. Este cuaderno es **delgado**: solo llama a funciones del
 # paquete `papa` (`src/papa/`). La especificación completa está en `docs/SPEC.md`.
 #
-# Cómo usarlo en Colab: *Entorno de ejecución → Cambiar tipo → GPU (T4)* y luego *Ejecutar todo*.
+# Cómo usarlo en Colab: *Ejecutar todo*. La GPU (T4) solo es necesaria si reentrenas (`ENTRENAR = True`).
 # Dos interruptores en la sección 0:
 #
 # - `ENTRENAR = False` (por defecto): **no reentrena**. Usa los resultados oficiales del repositorio
@@ -45,8 +45,10 @@ sys.path.insert(0, "/content/clasificador-hojas-papa/src")
 
 import tensorflow as tf
 
-assert tf.config.list_physical_devices("GPU"), "Activa la GPU: Entorno de ejecución → T4"
-print("GPU:", tf.config.list_physical_devices("GPU")[0].name)
+gpus = tf.config.list_physical_devices("GPU")
+# Sin reentrenar no hace falta GPU (solo Grad-CAM y la demo, que corren bien en CPU); para entrenar sí.
+assert gpus or not ENTRENAR, "Activa la GPU: Entorno de ejecución → Cambiar tipo de entorno → GPU (T4)"
+print("GPU:", gpus[0].name if gpus else "no disponible (no hace falta con ENTRENAR = False)")
 
 from papa import analysis, baselines, config, data, demo, experiments, gradcam, train
 

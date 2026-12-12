@@ -24,7 +24,7 @@
 # ## 0. Configuración
 
 # %%
-QUICK = True  # False para la corrida final
+QUICK = False  # True para una prueba rápida (2 épocas, 1 semilla)
 
 import os, sys
 
@@ -156,11 +156,12 @@ for exp in ("E3", "E5"):
 # %% [markdown]
 # **Lectura de los mapas** *(escrita con los modelos entrenados de la corrida final; revisar si cambian)*
 #
-# - **E3 (CNN propia):** en laboratorio una parte importante del calor cae en las **esquinas y el fondo**, no
-#   en la lesión. Esto es coherente con E0, donde 8 píxeles del borde ya superan el azar: el modelo aprende
-#   en parte el fondo de PlantVillage.
-# - **E5 (MobileNetV2):** en laboratorio el calor se concentra en la **lesión**; en campo suele seguir
-#   manchas de la hoja, pero con fondo cargado y varias hojas también se dispersa por el follaje.
+# - **E3 (CNN propia):** en laboratorio el calor cae sobre el **contorno de la hoja y el fondo** (bordes y
+#   esquinas) más que sobre las manchas. Es coherente con E0, donde 8 píxeles del borde ya dan F1 = 0,74 con
+#   3 clases (el azar es 0,33): el modelo aprende en parte el fondo de PlantVillage.
+# - **E5 (MobileNetV2):** en laboratorio el calor se concentra en la **hoja y sus lesiones**; en campo suele
+#   seguir hojas con manchas, pero con fondo cargado y varias hojas se dispersa por el follaje. Además se
+#   equivoca con mucha confianza: en el 66 % de sus errores en campo supera el 90 %.
 # - **Laboratorio frente a campo:** el cambio de dominio (fondo, luz, varias hojas) explica buena parte de
 #   la caída. Es una lectura cualitativa de 4 imágenes por celda, no una medición.
 
@@ -182,11 +183,17 @@ if photo:
 # %% [markdown]
 # ## 11. Conclusiones, limitaciones y referencias
 #
-# **Conclusiones** *(completar con la tabla de la corrida final)*
+# **Conclusiones** (tabla de la sección 7, 3 semillas; F1 macro de 2 clases)
 #
-# - Todos los modelos pierden rendimiento al pasar de laboratorio a campo.
-# - El fondo de PlantVillage delata la clase (E0) y la CNN propia lo usa parcialmente (Grad-CAM de E3).
-# - El transfer learning (E5) es el que mejor generaliza, pero sigue lejos de su rendimiento en laboratorio.
+# - **Todos los modelos pierden rendimiento al pasar a campo:** la caída va de 0,37 a 0,54. En campo, E2, E3 y E4
+#   (0,36 a 0,41) quedan por debajo del azar de 2 clases (0,5).
+# - **El fondo de PlantVillage delata la clase:** E0, con 8 píxeles del borde, ya da F1 = 0,74 con 3 clases, y el
+#   Grad-CAM de E3 se apoya en el contorno y el fondo.
+# - **El transfer learning (E5) es el mejor con fotos completas:** 0,985 en prueba y 0,532 en campo (caída 0,453),
+#   pero en campo apenas supera el azar.
+# - **Quitar el fondo al entrenar (E6) ayuda en campo:** 0,593 y una caída menor (0,389), aunque sigue cerca del azar.
+# - **El error más grave** (enferma → «sana») es raro en E5 y E6 (≈ 0 %), pero frecuente en E3 (38 %) y E4 (20 %).
+# - La augmentation (E4 frente a E3) mejora poco: 0,926 → 0,949 en prueba y 0,387 → 0,411 en campo.
 #
 # **Limitaciones**
 #

@@ -140,6 +140,34 @@ if ENTRENAR:
         train.run_experiment(exp, splits)
 
 # %% [markdown]
+# ### Arquitecturas: capas y parámetros
+#
+# Cada tabla sale del mismo registro con el que se entrena (`train.EXPERIMENTS`): es exactamente la red de los resultados, y no entrena nada (corre igual con `ENTRENAR = False`).
+#
+# - **Salida**: forma del tensor que sale de la capa (`lote` = tamaño del lote).
+# - **Entrenables**: lo que ajusta el optimizador. En BatchNorm se entrenan 2 de sus 4 parámetros por canal (escala y desplazamiento); la media y la varianza móviles no.
+# - En MobileNetV2, sus 153 capas preentrenadas se resumen en una fila. E6 tiene la misma arquitectura que E5: solo cambian las fotos de entrenamiento (sin fondo).
+# - E0 y E1 no son redes: 75 parámetros (E0), 9 219 (E1a) y un bosque de 59 166 nodos (E1b).
+
+# %%
+import keras
+from papa import models
+
+n = lambda x: f"{x:,}".replace(",", " ")     # 2261827 → "2 261 827"
+for exp in ("E2", "E3", "E4", "E5"):
+    keras.backend.clear_session()             # nombres de capa sin sufijos (_1, _2…)
+    built = train.EXPERIMENTS[exp].builder()
+    model, base = built if isinstance(built, tuple) else (built, None)
+    tabla = models.describe(model, base)
+    print(f"\n{exp} · {train.EXPERIMENTS[exp].modelo}: {n(model.count_params())} parámetros, "
+          f"{n(tabla['entrenables'].sum())} entrenables")
+    display(tabla)
+
+# E5/E6, fase 2 (fine-tuning): se descongelan las últimas 30 capas de la base, salvo BatchNorm.
+train._unfreeze_top(base, train.EXPERIMENTS["E5"].finetune_layers)
+print(f"\nE5/E6 en la fase 2: {n(models.describe(model, base)['entrenables'].sum())} entrenables")
+
+# %% [markdown]
 # ## 7. Tabla de experimentos y figura 03
 #
 # Todos los números salen de `results/experiments/*.csv` (un archivo por experimento). La **caída** es

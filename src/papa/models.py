@@ -7,6 +7,8 @@ todos los modelos.
 """
 
 import keras
+import numpy as np
+import pandas as pd
 from keras import layers
 
 from papa import config
@@ -90,3 +92,35 @@ def build_mobilenet(input_size: int = 224, augment: bool = True) -> tuple[keras.
     x = layers.Dropout(0.3)(x)
     outputs = layers.Dense(N_CLASSES, activation="softmax")(x)
     return keras.Model(inputs, outputs, name="mobilenetv2"), base
+
+
+def _n_weights(weights) -> int:
+    return int(sum(np.prod(w.shape) for w in weights))
+
+
+def describe(model: keras.Model, base: keras.Model | None = None) -> pd.DataFrame:
+    """Arquitectura en una tabla: capa, tipo, forma de salida y parámetros.
+
+    Si se pasa `base` (MobileNetV2), sus 153 capas se resumen en una sola fila
+    para que la tabla se pueda leer. La base incluye también la entrada, la
+    augmentation y el Rescaling (se construyó con `input_tensor`): esas capas
+    son nuestras y se muestran aparte.
+    """
+    ours = (keras.layers.InputLayer, keras.layers.Rescaling, keras.Sequential)
+    folded = [l for l in base.layers if not isinstance(l, ours)] if base is not None else []
+    folded_names = {l.name for l in folded}
+
+    def row(name, kind, shape, group):
+        return {"capa": name, "tipo": kind, "salida": str(tuple(shape)).replace("None", "lote"),
+                "parámetros": _n_weights(sum((l.weights for l in group), [])),
+                "entrenables": _n_weights(sum((l.trainable_weights for l in group), []))}
+
+    rows = []
+    for layer in model.layers:
+        if layer.name in folded_names:
+            if layer is folded[0]:
+                rows.append(row(f"{base.name} ({len(folded)} capas)", "base preentrenada",
+                                folded[-1].output.shape, folded))
+            continue
+        rows.append(row(layer.name, type(layer).__name__, layer.output.shape, [layer]))
+    return pd.DataFrame(rows)

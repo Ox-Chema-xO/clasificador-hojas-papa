@@ -144,6 +144,7 @@ GRADCAM_LAYER = {"cnn": "relu_4", "mobilenet": "out_relu"}   # última capa conv
 build_mlp(input_size: int) -> keras.Model
 build_cnn(input_size: int, augment: bool) -> keras.Model
 build_mobilenet(input_size: int = 224, augment: bool = True) -> tuple[keras.Model, keras.Model]  # (modelo, base)
+describe(model, base=None) -> DataFrame   # capa, tipo, salida, parámetros, entrenables; con base, MobileNetV2 en una fila
 
 # train.py (A) — E2–E6 ya registrados
 ExpConfig(builder, input_size, etapa, modelo, augment=False, epochs=30, lr=1e-3,

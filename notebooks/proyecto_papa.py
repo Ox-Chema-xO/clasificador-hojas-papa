@@ -1,0 +1,204 @@
+# ---
+# jupyter:
+#   jupytext:
+#     text_representation:
+#       extension: .py
+#       format_name: percent
+#   kernelspec:
+#     display_name: Python 3
+#     language: python
+#     name: python3
+# ---
+
+# %% [markdown]
+# # Clasificador de enfermedades en hojas de papa: del laboratorio al campo
+#
+# Proyecto académico de visión artificial. Este cuaderno es **delgado**: solo llama a funciones del
+# paquete `papa` (`src/papa/`). La especificación completa está en `docs/SPEC.md`.
+#
+# Cómo usarlo en Colab: *Entorno de ejecución → Cambiar tipo → GPU (T4)* y luego *Ejecutar todo*.
+# Con `QUICK = True` recorre todo el flujo en pocos minutos (2 épocas, 1 semilla) para comprobar que
+# funciona; con `QUICK = False` es la corrida final (3 semillas).
+
+# %% [markdown]
+# ## 0. Configuración
+
+# %%
+QUICK = True  # False para la corrida final
+
+import os, sys
+
+os.environ["PAPA_QUICK"] = "1" if QUICK else "0"  # antes de importar papa: se lee al importar
+
+# !git clone -q https://github.com/Ox-Chema-xO/clasificador-hojas-papa.git
+# %cd /content/clasificador-hojas-papa
+# !pip install -q -e .
+# La instalación editable usa un .pth que Python solo lee al iniciar: sin esta línea
+# `import papa` falla en este mismo kernel.
+sys.path.insert(0, "/content/clasificador-hojas-papa/src")
+
+import tensorflow as tf
+
+assert tf.config.list_physical_devices("GPU"), "Activa la GPU: Entorno de ejecución → T4"
+print("GPU:", tf.config.list_physical_devices("GPU")[0].name)
+
+from papa import analysis, baselines, config, data, demo, experiments, gradcam, train
+
+# %% [markdown]
+# ## 1. Planteamiento (Mitchell, 1997)
+#
+# - **Tarea (T):** clasificar una imagen de hoja de papa en {tizón temprano, tizón tardío, sana}.
+# - **Experiencia (E):** PlantVillage-papa, particionado 70/15/15 **por hoja física** (sin fuga);
+#   PlantDoc-papa se usa **solo como prueba externa** (campo), nunca para entrenar ni para elegir nada.
+# - **Medida (P):** macro-F1 y F1 por clase en laboratorio y en campo, la caída entre ambos y la
+#   media ± desviación sobre 3 semillas. La *accuracy* sola no basta porque las clases están desbalanceadas.
+#
+# La pregunta no es «¿qué tan alto llega el F1 en laboratorio?», sino **¿cuánto se pierde al pasar al campo y por qué?**
+
+# %% [markdown]
+# ## 2. Datos
+#
+# Se descargan PlantVillage y PlantDoc (solo papa), se arma el índice y se crea `results/splits.csv`.
+# La partición es determinista (`SPLIT_SEED = 42`): sale idéntica en cualquier máquina.
+# Las figuras 01 y 02 muestran las clases por partición y ejemplos de laboratorio frente a campo.
+
+# %%
+print(data.download_all().to_string(index=False))
+splits, report = data.make_splits(data.build_index())
+data.plot_class_distribution(splits)
+data.plot_examples(splits);
+
+# %% [markdown]
+# ## 3. Línea base y sesgo: E0, E1a, E1b
+#
+# - **E0** usa solo 8 píxeles del borde de la imagen (réplica de Noyan, 2022). Si supera el azar (33 %),
+#   el **fondo** delata la clase y el dataset tiene sesgo.
+# - **E1a / E1b** son regresión logística y random forest sobre píxeles: la línea base a superar.
+
+# %%
+baselines.run_baselines(splits, config.ACTIVE_SEEDS)
+
+# %% [markdown]
+# ## 4. MLP: E2
+#
+# Un perceptrón multicapa sobre los píxeles aplanados (64×64). No usa la estructura espacial de la imagen.
+
+# %%
+train.run_experiment("E2", splits)
+
+# %% [markdown]
+# ## 5. CNN propia: E3
+#
+# Cuatro bloques convolucionales desde cero (128×128). Las convoluciones sí aprovechan la estructura espacial.
+
+# %%
+train.run_experiment("E3", splits)
+
+# %% [markdown]
+# ## 6. Augmentation y transfer learning: E4, E5 (y E6)
+#
+# - **E4:** E3 + augmentation (voltear, rotar, zoom, contraste, brillo): una hoja no tiene orientación canónica.
+# - **E5:** MobileNetV2 preentrenada en ImageNet (Sandler et al., 2018): primero se entrena la cabeza y luego se ajustan las últimas capas.
+# - **E6 (extra):** igual que E5 pero entrenada con hojas **sin fondo**: ¿mejora en campo si no puede usar el fondo?
+
+# %%
+for exp in ("E4", "E5", "E6"):
+    train.run_experiment(exp, splits)
+
+# %% [markdown]
+# ## 7. Tabla de experimentos y figura 03
+#
+# Todos los números salen de `results/experiments/*.csv` (un archivo por experimento). La **caída** es
+# macro-F1(prueba) − macro-F1(campo), calculada por semilla y luego promediada, en 2 clases porque
+# PlantDoc no tiene hojas sanas.
+
+# %%
+experiments.results_table(quick=config.QUICK)
+
+# %%
+analysis.plot_f1_by_stage();
+
+# %% [markdown]
+# ## 8. Análisis de errores: figuras 04 y 06
+#
+# El «mejor modelo» se elige **con validación** (nunca con prueba ni campo) entre los modelos de imágenes
+# completas E3, E4 y E5. E6 queda fuera porque su validación usa fotos sin fondo y no es comparable.
+
+# %%
+val = experiments.load_results(config.QUICK).query("split == 'val' and exp_id in ['E3', 'E4', 'E5']")
+BEST = val.groupby("exp_id")["macro_f1"].mean().idxmax()
+print("Mejor modelo según validación:", BEST)
+
+analysis.plot_confusions(BEST)
+analysis.error_patterns(BEST).round(3)
+
+# %%
+analysis.plot_error_gallery(BEST);
+
+# %% [markdown]
+# ## 9. Interpretación: Grad-CAM y sesgos
+#
+# Grad-CAM (Selvaraju et al., 2017) marca en rojo las zonas que más empujan al modelo hacia su predicción.
+# Se compara la CNN propia (E3) con MobileNetV2 (E5). Cada celda muestra 4 imágenes **sorteadas** con
+# semilla fija (no escogidas a mano) y con la semilla del modelo elegida con validación.
+
+# %%
+for exp in ("E3", "E5"):
+    gradcam.plot_gradcam_grid(gradcam.load_model(exp, analysis.best_seed(exp)), splits, exp)
+
+# %% [markdown]
+# **Lectura de los mapas** *(escrita con los modelos entrenados de la corrida final; revisar si cambian)*
+#
+# - **E3 (CNN propia):** en laboratorio una parte importante del calor cae en las **esquinas y el fondo**, no
+#   en la lesión. Esto es coherente con E0, donde 8 píxeles del borde ya superan el azar: el modelo aprende
+#   en parte el fondo de PlantVillage.
+# - **E5 (MobileNetV2):** en laboratorio el calor se concentra en la **lesión**; en campo suele seguir
+#   manchas de la hoja, pero con fondo cargado y varias hojas también se dispersa por el follaje.
+# - **Laboratorio frente a campo:** el cambio de dominio (fondo, luz, varias hojas) explica buena parte de
+#   la caída. Es una lectura cualitativa de 4 imágenes por celda, no una medición.
+
+# %% [markdown]
+# ## 10. Demo: predicción y Grad-CAM de una foto
+#
+# Sube una foto (por ejemplo, tomada con el celular). Se usa el mejor modelo elegido con validación.
+
+# %%
+model = gradcam.load_model(BEST, analysis.best_seed(BEST))
+try:
+    from google.colab import files
+    photo = next(iter(files.upload()))
+except ImportError:
+    photo = None  # fuera de Colab: poner aquí la ruta de una foto
+if photo:
+    demo.show(model, photo);
+
+# %% [markdown]
+# ## 11. Conclusiones, limitaciones y referencias
+#
+# **Conclusiones** *(completar con la tabla de la corrida final)*
+#
+# - Todos los modelos pierden rendimiento al pasar de laboratorio a campo.
+# - El fondo de PlantVillage delata la clase (E0) y la CNN propia lo usa parcialmente (Grad-CAM de E3).
+# - El transfer learning (E5) es el que mejor generaliza, pero sigue lejos de su rendimiento en laboratorio.
+#
+# **Limitaciones**
+#
+# - En campo solo hay 2 clases: PlantDoc no tiene hojas sanas, así que el F1 de «sana» solo existe en laboratorio.
+# - La clase «sana» tiene muy pocas hojas en validación y prueba: su F1 es ruidoso.
+# - PlantDoc son fotos completas de internet con fondo y varias hojas, y sus etiquetas pueden tener ruido.
+# - Grad-CAM es una explicación cualitativa y aproximada, no una prueba de causalidad.
+#
+# **Declaración de uso de IA:** *(completar por el equipo)*
+#
+# **Referencias**
+#
+# - Chollet, F. (2021). *Deep learning with Python* (2.ª ed.). Manning.
+# - Hughes, D. P. y Salathé, M. (2015). *An open access repository of images on plant health to enable the development of mobile disease diagnostics*. arXiv. https://arxiv.org/abs/1511.08060
+# - Mitchell, T. M. (1997). *Machine learning*. McGraw-Hill.
+# - Mohanty, S. P., Hughes, D. P. y Salathé, M. (2016). Using deep learning for image-based plant disease detection. *Frontiers in Plant Science, 7*, 1419. https://doi.org/10.3389/fpls.2016.01419
+# - Noyan, M. A. (2022). *Uncovering bias in the PlantVillage dataset*. arXiv. https://arxiv.org/abs/2206.04374
+# - Sandler, M., Howard, A., Zhu, M., Zhmoginov, A. y Chen, L.-C. (2018). MobileNetV2: Inverted residuals and linear bottlenecks. En *IEEE/CVF CVPR* (pp. 4510–4520).
+# - Selvaraju, R. R., Cogswell, M., Das, A., Vedantam, R., Parikh, D. y Batra, D. (2017). Grad-CAM: Visual explanations from deep networks via gradient-based localization. En *IEEE ICCV* (pp. 618–626).
+# - Shorten, C. y Khoshgoftaar, T. M. (2019). A survey on image data augmentation for deep learning. *Journal of Big Data, 6*, 60.
+# - Singh, D., Jain, N., Jain, P., Kayal, P., Kumawat, S. y Batra, N. (2020). PlantDoc: A dataset for visual plant disease detection. En *Proceedings of the 7th ACM IKDD CoDS and 25th COMAD* (pp. 249–253). https://doi.org/10.1145/3371158.3371196
+# - Datos: PlantVillage (CC BY-SA 3.0) y PlantDoc (CC BY 4.0).

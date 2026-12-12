@@ -17,14 +17,20 @@
 # paquete `papa` (`src/papa/`). La especificación completa está en `docs/SPEC.md`.
 #
 # Cómo usarlo en Colab: *Entorno de ejecución → Cambiar tipo → GPU (T4)* y luego *Ejecutar todo*.
-# Con `QUICK = True` recorre todo el flujo en pocos minutos (2 épocas, 1 semilla) para comprobar que
-# funciona; con `QUICK = False` es la corrida final (3 semillas).
+# Dos interruptores en la sección 0:
+#
+# - `ENTRENAR = False` (por defecto): **no reentrena**. Usa los resultados oficiales del repositorio
+#   (`results/experiments/*.csv`) y los modelos entrenados del Release `modelos-v1`. Es rápido y las cifras
+#   coinciden con las figuras y el informe.
+# - `ENTRENAR = True`: reentrena todo desde cero (3 semillas con `QUICK = False`; con `QUICK = True`, solo una
+#   prueba rápida de 2 épocas y 1 semilla).
 
 # %% [markdown]
 # ## 0. Configuración
 
 # %%
-QUICK = False  # True para una prueba rápida (2 épocas, 1 semilla)
+ENTRENAR = False  # False: usa los CSV del repo y los modelos del Release (rápido, cifras oficiales). True: reentrena todo
+QUICK = False     # solo con ENTRENAR = True: True = prueba rápida (2 épocas, 1 semilla)
 
 import os, sys
 
@@ -49,7 +55,20 @@ from papa import analysis, baselines, config, data, demo, experiments, gradcam, 
 assert config.QUICK == QUICK, (
     f"QUICK={QUICK}, pero papa quedó en modo {'rápido' if config.QUICK else 'final'}. "
     "Entorno de ejecución → Reiniciar sesión, y Ejecutar todo.")
-print("Modo:", "RÁPIDO (2 épocas, 1 semilla)" if QUICK else "FINAL (3 semillas)")
+# Sin reentrenar se leen los CSV del repo, que son de la corrida final: no existen versiones `_quick`.
+assert ENTRENAR or not QUICK, "Con ENTRENAR = False hay que usar QUICK = False."
+print("Modo:", "usa los resultados y modelos del repo (sin reentrenar)" if not ENTRENAR
+      else "reentrena: " + ("RÁPIDO (2 épocas, 1 semilla)" if QUICK else "FINAL (3 semillas)"))
+
+if not ENTRENAR and not (config.MODELS_DIR / "E5_s2.keras").exists():
+    import urllib.request, zipfile
+    zip_path = config.PROJECT_ROOT / "modelos-v1.zip"
+    urllib.request.urlretrieve(
+        "https://github.com/Ox-Chema-xO/clasificador-hojas-papa/releases/download/modelos-v1/modelos-v1.zip", zip_path)
+    with zipfile.ZipFile(zip_path) as z:  # solo los .keras esperados, en results/models/
+        z.extractall(config.PROJECT_ROOT, members=[m for m in z.namelist()
+                                                    if m.startswith("results/models/") and m.endswith(".keras")])
+    zip_path.unlink()
 
 # %% [markdown]
 # ## 1. Planteamiento (Mitchell, 1997)
@@ -78,12 +97,15 @@ data.plot_examples(splits);
 # %% [markdown]
 # ## 3. Línea base y sesgo: E0, E1a, E1b
 #
+# *(Las secciones 3 a 6 solo entrenan si `ENTRENAR = True`; si no, sus resultados ya están en `results/experiments/`.)*
+#
 # - **E0** usa solo 8 píxeles del borde de la imagen (réplica de Noyan, 2022). Si supera el azar (33 %),
 #   el **fondo** delata la clase y el dataset tiene sesgo.
 # - **E1a / E1b** son regresión logística y random forest sobre píxeles: la línea base a superar.
 
 # %%
-baselines.run_baselines(splits, config.ACTIVE_SEEDS)
+if ENTRENAR:
+    baselines.run_baselines(splits, config.ACTIVE_SEEDS)
 
 # %% [markdown]
 # ## 4. MLP: E2
@@ -91,7 +113,8 @@ baselines.run_baselines(splits, config.ACTIVE_SEEDS)
 # Un perceptrón multicapa sobre los píxeles aplanados (64×64). No usa la estructura espacial de la imagen.
 
 # %%
-train.run_experiment("E2", splits)
+if ENTRENAR:
+    train.run_experiment("E2", splits)
 
 # %% [markdown]
 # ## 5. CNN propia: E3
@@ -99,7 +122,8 @@ train.run_experiment("E2", splits)
 # Cuatro bloques convolucionales desde cero (128×128). Las convoluciones sí aprovechan la estructura espacial.
 
 # %%
-train.run_experiment("E3", splits)
+if ENTRENAR:
+    train.run_experiment("E3", splits)
 
 # %% [markdown]
 # ## 6. Augmentation y transfer learning: E4, E5 (y E6)
@@ -109,8 +133,9 @@ train.run_experiment("E3", splits)
 # - **E6 (extra):** igual que E5 pero entrenada con hojas **sin fondo**: ¿mejora en campo si no puede usar el fondo?
 
 # %%
-for exp in ("E4", "E5", "E6"):
-    train.run_experiment(exp, splits)
+if ENTRENAR:
+    for exp in ("E4", "E5", "E6"):
+        train.run_experiment(exp, splits)
 
 # %% [markdown]
 # ## 7. Tabla de experimentos y figura 03
@@ -118,6 +143,10 @@ for exp in ("E4", "E5", "E6"):
 # Todos los números salen de `results/experiments/*.csv` (un archivo por experimento). La **caída** es
 # macro-F1(prueba) − macro-F1(campo), calculada por semilla y luego promediada, en 2 clases porque
 # PlantDoc no tiene hojas sanas.
+#
+# Las cifras oficiales son las de `results/experiments/*.csv`. Si se reentrena (`ENTRENAR = True`), E2 a E4 y E6
+# varían unas centésimas porque la GPU no es determinista, y E1b cambia con la versión de scikit-learn
+# (1.10 en local frente a 1.6.1 en Colab). Las conclusiones no cambian.
 
 # %%
 experiments.results_table(quick=config.QUICK)
@@ -185,15 +214,15 @@ if photo:
 #
 # **Conclusiones** (tabla de la sección 7, 3 semillas; F1 macro de 2 clases)
 #
-# - **Todos los modelos pierden rendimiento al pasar a campo:** la caída va de 0,37 a 0,54. En campo, E2, E3 y E4
-#   (0,36 a 0,41) quedan por debajo del azar de 2 clases (0,5).
+# - **Todos los modelos pierden rendimiento al pasar a campo:** la caída va de 0,37 a 0,52. En campo, E2, E3 y E4
+#   (0,36 a 0,44) quedan por debajo del azar de 2 clases (0,5).
 # - **El fondo de PlantVillage delata la clase:** E0, con 8 píxeles del borde, ya da F1 = 0,74 con 3 clases, y el
 #   Grad-CAM de E3 se apoya en el contorno y el fondo.
 # - **El transfer learning (E5) es el mejor con fotos completas:** 0,985 en prueba y 0,532 en campo (caída 0,453),
 #   pero en campo apenas supera el azar.
-# - **Quitar el fondo al entrenar (E6) ayuda en campo:** 0,593 y una caída menor (0,389), aunque sigue cerca del azar.
-# - **El error más grave** (enferma → «sana») es raro en E5 y E6 (≈ 0 %), pero frecuente en E3 (38 %) y E4 (20 %).
-# - La augmentation (E4 frente a E3) mejora poco: 0,926 → 0,949 en prueba y 0,387 → 0,411 en campo.
+# - **Quitar el fondo al entrenar (E6) ayuda en campo:** 0,595 y una caída menor (0,388), aunque sigue cerca del azar.
+# - **El error más grave** (enferma → «sana») es raro en E5 y E6 (≈ 0 %), pero frecuente en E3 (36 %) y E4 (16 %).
+# - La augmentation (E4 frente a E3) mejora poco: 0,898 → 0,940 en prueba y 0,399 → 0,436 en campo.
 #
 # **Limitaciones**
 #

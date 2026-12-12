@@ -100,6 +100,8 @@ pct_pred_healthy, n_params, train_time_s, epochs_run, quick, notas
 | `05_gradcam_<exp>.png` | Grad-CAM: aciertos y errores × laboratorio y campo | #8 |
 | `06_errores.png` | Galería de errores en campo, con predicción y confianza | #9 |
 
+Con `PAPA_QUICK=1` las figuras 03 a 06 se guardan con el sufijo `_quick` (ignorado por git), igual que los CSV y los modelos de las corridas rápidas.
+
 ## 6. Interfaces entre módulos (contrato)
 
 ```python
@@ -158,15 +160,25 @@ run_experiment(exp_id: str, splits, seeds=None) -> None
 #   Uso: python -m papa.train <exp_id>
 
 # gradcam.py (B)
-gradcam(model, img: np.ndarray, layer_name: str | None = None) -> np.ndarray  # [H, W] en [0, 1]
-overlay(img, cam) -> np.ndarray
-plot_gradcam_grid(model, splits, exp_id) -> None
+gradcam(model, img: np.ndarray, layer_name: str | None = None, class_idx: int | None = None) -> np.ndarray  # [H, W] en [0, 1]
+#   layer_name=None → última capa convolucional (last_conv_layer); class_idx=None → clase predicha
+overlay(img, cam, alpha=0.45) -> np.ndarray
+plot_gradcam_grid(model, splits, exp_id, per_cell=4) -> Figure   # 05_gradcam_<exp>.png; ejemplos sorteados con SPLIT_SEED
+last_conv_layer(model) -> str
+load_model(exp_id, seed=0) -> keras.Model        # results/models/<exp>_s<seed>.keras (Release modelos-v1)
 
 # analysis.py (B)
-plot_f1_by_stage(), plot_confusions(exp_id), plot_error_gallery(exp_id)
+best_seed(exp_id) -> int                         # semilla con mayor macro-F1 en val
+load_predictions(exp_id, seed=None) -> DataFrame
+plot_f1_by_stage() -> Figure                     # 03_f1_por_etapa.png
+plot_confusions(exp_id) -> Figure                # 04_confusion_<exp>.png (mejor semilla según val)
+error_patterns(exp_id) -> DataFrame              # qué clase se confunde con cuál, por partición
+plot_error_gallery(exp_id, n=12, cols=4) -> Figure   # 06_errores.png: los n errores más seguros en campo
 
 # demo.py (B)
+load_photo(image_path, size) -> np.ndarray       # corrige la orientación EXIF de fotos de celular
 predict_and_explain(model, image_path) -> tuple[str, np.ndarray, np.ndarray]  # (clase, probs, overlay)
+show(model, image_path) -> Figure                # foto + Grad-CAM + probabilidades
 ```
 
 ## 7. Notebook `notebooks/proyecto_papa.ipynb` (B, issue #11)

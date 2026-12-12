@@ -2,7 +2,7 @@
 
 Proyecto académico de visión artificial. Se entrenan clasificadores de hojas de papa (**tizón temprano**, **tizón tardío**, **sana**) con fotos de laboratorio (PlantVillage) y se mide cuánto empeoran con fotos de campo (PlantDoc). Grad-CAM y un experimento de "solo fondo" ayudan a explicar por qué.
 
-> Estado: en desarrollo.
+> Estado: experimentos E0 a E6, análisis de errores, Grad-CAM, demo y notebook listos. Pendiente del equipo: la declaración de uso de IA.
 
 ## Planteamiento
 
@@ -34,7 +34,7 @@ cd clasificador-hojas-papa
 uv sync --extra local
 ```
 
-Colab: abrir `notebooks/proyecto_papa.ipynb` y ejecutar todo (disponible próximamente).
+Colab: [abrir el notebook](https://colab.research.google.com/github/Ox-Chema-xO/clasificador-hojas-papa/blob/main/notebooks/proyecto_papa.ipynb), activar la GPU (T4) y *Ejecutar todo*. Con `QUICK = True` prueba el flujo en pocos minutos; con `QUICK = False` es la corrida final (3 semillas). Si cambias `QUICK` después de una corrida, reinicia la sesión.
 
 ## Estructura
 

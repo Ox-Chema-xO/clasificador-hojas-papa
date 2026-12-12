@@ -44,6 +44,13 @@ print("GPU:", tf.config.list_physical_devices("GPU")[0].name)
 
 from papa import analysis, baselines, config, data, demo, experiments, gradcam, train
 
+# `papa.config` lee PAPA_QUICK al importarse y Python no lo reimporta en la misma sesión:
+# si cambiaste QUICK después de una corrida, hay que reiniciar para que surta efecto.
+assert config.QUICK == QUICK, (
+    f"QUICK={QUICK}, pero papa quedó en modo {'rápido' if config.QUICK else 'final'}. "
+    "Entorno de ejecución → Reiniciar sesión, y Ejecutar todo.")
+print("Modo:", "RÁPIDO (2 épocas, 1 semilla)" if QUICK else "FINAL (3 semillas)")
+
 # %% [markdown]
 # ## 1. Planteamiento (Mitchell, 1997)
 #
